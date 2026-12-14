@@ -555,10 +555,10 @@
     "importedExistingNotes": 65,
     "importedArchetypeLinks": 81,
     "importedComboLinks": 42,
-    "independentNumericRatings": 311,
+    "independentNumericRatings": 348,
     "fullOracleVerification": 0,
-    "deepDraftAnalyses": 311,
-    "oracleReviewNeeded": 79,
+    "deepDraftAnalyses": 348,
+    "oracleReviewNeeded": 97,
     "whiteSection": {
       "total": 64,
       "independentRatings": 48,
@@ -596,6 +596,12 @@
       "independentRatings": 58,
       "analyses": 66,
       "oracleReviewNeeded": 8
+    },
+    "multicolorSection": {
+      "total": 55,
+      "independentRatings": 37,
+      "analyses": 55,
+      "oracleReviewNeeded": 18
     }
   },
   "cards": [
@@ -13780,10 +13786,10 @@
     {
       "name": "Aang, Swift Savior",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -13795,34 +13801,44 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Aragorn, King of Gondor",
       "section": "Multicolor",
-      "researchStatus": "pending",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Starker mehrfarbiger Midrange-Payoff mit Monarch- und Combat-Kontrolle"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Starker mehrfarbiger Midrange-Payoff mit Monarch- und Combat-Kontrolle. Kann Angriffe absichern und den Gegner in ungünstige Blocks zwingen. Vier Farben sind ein echter Deckbaupreis; mit gutem Fixing aber ein hochwertiger Threat.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Atraxa, Grand Unifier",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.4,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -13834,22 +13850,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Einer der besten Reanimator- und Cheat-Payoffs: beim Eintritt werden mehrere Kartentypen aufgedeckt und die Hand stark aufgefüllt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Einer der besten Reanimator- und Cheat-Payoffs: beim Eintritt werden mehrere Kartentypen aufgedeckt und die Hand stark aufgefüllt. Fair zu wirken ist wegen der vier Farben schwierig; mit Reanimation oder Sneak-Effekten hervorragend.",
       "sourceIds": [
-        "REDDIT-POWERED-FEB26"
+        "REDDIT-POWERED-FEB26",
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
       ],
       "historicalCubeEvidence": "Frühere Powered-Cube-Daten/Community-Diskussion liefern Kontext zu Archetypen und Konsistenz. Nicht als aktuelle Einzelkartenbewertung übernehmen."
     },
     {
       "name": "Baleful Strix",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -13861,34 +13882,44 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Zwei-Mana-Flieger, der sich ersetzt und gegnerische Angriffe gut aufhält"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Zwei-Mana-Flieger, der sich ersetzt und gegnerische Angriffe gut aufhält. Sehr effizient in Dimir-Control und Artefakt-Synergien; kein aggressiver Threat, aber ein starker stabilisierender Value-Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Bloodbraid Challenger",
       "section": "Multicolor",
-      "researchStatus": "pending",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Bloodtithe Harvester",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.3,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -13900,49 +13931,63 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Effiziente Rakdos-Kreatur, die früh angreift und später eine Kreatur schwächen kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Effiziente Rakdos-Kreatur, die früh angreift und später eine Kreatur schwächen kann. Gute Kurvenkarte für Aggro/Midrange; benötigt Blut-Token und ist weniger flexibel als einfarbiges Premium-Removal.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Brightglass Gearhulk",
       "section": "Multicolor",
-      "researchStatus": "pending",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Carnage Interpreter",
       "section": "Multicolor",
-      "researchStatus": "pending",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Cloak and Dagger, Entwined",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -13954,19 +13999,23 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Dack Fayden",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -13978,19 +14027,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Bietet Kartenfilterung und kann gegnerische Artefakte übernehmen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Bietet Kartenfilterung und kann gegnerische Artefakte übernehmen. Besonders stark in Artefakt- und Spells-Decks; drei Mana und die Abhängigkeit von lohnenden Artefaktzielen begrenzen ihn.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Damn",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14002,19 +14057,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Flexibles Removal, das früh eine Kreatur beseitigt und später als Sweeper dienen kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Flexibles Removal, das früh eine Kreatur beseitigt und später als Sweeper dienen kann. Gute Dimir/Orzhov/Esper-Interaktion; die Doppelrolle macht den Pick wertvoll, auch wenn der Sweeper-Modus teuer ist.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Expressive Iteration",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14026,19 +14087,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Sehr effizienter Kartenvorteil für Izzet-Spells und Tempo"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Sehr effizienter Kartenvorteil für Izzet-Spells und Tempo. Findet zwei Karten und kann die Kurve glätten; die Farbanforderungen und der Bedarf an passender Deckstruktur machen sie weniger universell.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Fallen Shinobi",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14050,34 +14117,46 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Evasiver Ninjutsu-Payoff, der bei Kampfschaden gegnerische Karten ins Spiel bringen kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Evasiver Ninjutsu-Payoff, der bei Kampfschaden gegnerische Karten ins Spiel bringen kann. Stark in Dimir-Tempo mit kleinen evasiven Kreaturen; ohne zuverlässigen Angriff ist der Fünf-Mana-Körper zu langsam.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Figure of Destiny",
       "section": "Multicolor",
-      "researchStatus": "pending",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Günstiger Aggro-Drop, der überschüssiges Mana in einen größeren Threat umwandelt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Günstiger Aggro-Drop, der überschüssiges Mana in einen größeren Threat umwandelt. Passt in Boros und aggressive Mehrfarbendecks, aber die Aktivierungskosten konkurrieren mit weiteren Plays.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Fire Covenant",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14089,19 +14168,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Sehr effiziente Instant-Speed-Board-Interaktion, die mehrere Kreaturen gleichzeitig beseitigen kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Sehr effiziente Instant-Speed-Board-Interaktion, die mehrere Kreaturen gleichzeitig beseitigen kann. Lebenspunkte sind ein hoher, aber kontrollierbarer Preis. Besonders stark gegen go-wide und in Jund-/Grixis-Decks.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Fractured Identity",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.2,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14113,19 +14198,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kann ein problematisches gegnerisches Permanent entfernen und allen Spielern eine Kopie geben"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kann ein problematisches gegnerisches Permanent entfernen und allen Spielern eine Kopie geben. Besonders stark gegen einzelne große Threats oder wertvolle Planeswalker; fünf Mana und die symmetrische Kopie sind die Kosten.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Grist, the Hunger Tide",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.6,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14137,7 +14228,9 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Erzeugt Kreaturen, kontrolliert kleine Threats und kann im langen Spiel den Friedhof füllen"
+      ],
       "synergies": [
         {
           "name": "Agatha's Soul Cauldron + Ability-Kreaturen",
@@ -14151,9 +14244,11 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Erzeugt Kreaturen, kontrolliert kleine Threats und kann im langen Spiel den Friedhof füllen. Zusätzlich nennt Wizards Grist als möglichen Partner für Agatha's Soul Cauldron. Starker Golgari-Value, aber drei Farben sind nicht nötig – zwei Farben sind die Hürde.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
       ],
       "existingRole": "Planeswalker-/Ability-Synergie",
       "existingTags": [
@@ -14166,10 +14261,10 @@
     {
       "name": "Kaito, Bane of Nightmares",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14181,34 +14276,46 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Planeswalker mit Tempo- und Kartenvorteil, der besonders in Dimir-Tempo und Ninja-Synergien glänzt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Planeswalker mit Tempo- und Kartenvorteil, der besonders in Dimir-Tempo und Ninja-Synergien glänzt. Braucht ein Board und passende Angriffe, kann dann aber schwer zu handeln sein.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Kolaghan's Command",
       "section": "Multicolor",
-      "researchStatus": "pending",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.6,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Flexibler Rakdos-Value-Spell: kann Artefakte zerstören, Kreaturen zurückholen und Hand oder Board beeinflussen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Flexibler Rakdos-Value-Spell: kann Artefakte zerstören, Kreaturen zurückholen und Hand oder Board beeinflussen. Gute Karte in längeren Spielen, aber drei Mana und die situativen Modi machen sie kein Premium-Tempo-Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Leovold, Emissary of Trest",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14220,19 +14327,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Dreifarbiger Value- und Störungs-Payoff, der gegnerische Kartenzieh-Effekte einschränkt und eigene Interaktion belohnt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Dreifarbiger Value- und Störungs-Payoff, der gegnerische Kartenzieh-Effekte einschränkt und eigene Interaktion belohnt. Sehr stark gegen bestimmte Draw-Engines, aber die Manakosten und die Anfälligkeit für Removal sind relevant.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Lightning Helix",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.6,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14244,19 +14357,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Effizientes Removal mit Lifegain, das Aggro stabilisiert und gegnerische kleine Kreaturen beantwortet"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Effizientes Removal mit Lifegain, das Aggro stabilisiert und gegnerische kleine Kreaturen beantwortet. Besonders gut in Boros-Aggro und Midrange; drei Schaden reichen nicht gegen alle Powered-Cube-Bedrohungen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Loot, the Pathfinder",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14268,19 +14387,23 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Lurrus of the Dream-Den",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14292,19 +14415,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kann billige Permanents aus dem Friedhof wiederverwerten und so langen Value erzeugen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kann billige Permanents aus dem Friedhof wiederverwerten und so langen Value erzeugen. Die Deckbau-Beschränkung ist im Cube ein realer Preis, aber viele günstige Kreaturen und Artefakte passen gut in den Plan.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Minsc & Boo, Timeless Heroes",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 9,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14327,7 +14456,9 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Sehr starker Gruul-Payoff, der sofort einen Hamplet erzeugt und danach Druck, Karten oder direkten Schaden liefert"
+      ],
       "synergies": [
         {
           "name": "Minsc & Boo + Ancient Tomb / Mana Crypt",
@@ -14341,9 +14472,11 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Sehr starker Gruul-Payoff, der sofort einen Hamplet erzeugt und danach Druck, Karten oder direkten Schaden liefert. Wizards nennt frühe Beschleunigung wie Ancient Tomb oder Mana Crypt ausdrücklich als Verstärker. Hoher Pick trotz Doppel-Farbkosten.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
       ],
       "existingRole": "Grüner/roter Power-Payoff",
       "existingTags": [
@@ -14356,25 +14489,31 @@
     {
       "name": "Nadu, Winged Wisdom",
       "section": "Multicolor",
-      "researchStatus": "pending",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kann mit gezielten Kreaturen- und Ausrüstungsinteraktionen wiederholt Karten und Länder erzeugen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kann mit gezielten Kreaturen- und Ausrüstungsinteraktionen wiederholt Karten und Länder erzeugen. Das Ceiling ist hoch, aber die Karte verlangt passende Aktivierungen und kann in einem normalen Tempo-Deck zu wenig tun.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "No More Lies",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [
         {
@@ -14388,19 +14527,25 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Effizienter Counterspell für Azorius-Decks, der gegnerische frühe Plays beantwortet und den eigenen Tempo-Plan schützt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Effizienter Counterspell für Azorius-Decks, der gegnerische frühe Plays beantwortet und den eigenen Tempo-Plan schützt. Die Farbanforderung ist eng und der zusätzliche Token ist meist nur Nebeneffekt.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Nog, Ambitious Cadet",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14412,10 +14557,12 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
       "sourceIds": [
         "WIZ-DEC26",
         "VICE-DEC26"
@@ -14433,10 +14580,10 @@
     {
       "name": "Oko, Thief of Crowns",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.3,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14448,19 +14595,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Sehr vielseitiger Planeswalker, der gegnerische Bedrohungen neutralisiert und selbst Food oder große Kreaturen erzeugt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Sehr vielseitiger Planeswalker, der gegnerische Bedrohungen neutralisiert und selbst Food oder große Kreaturen erzeugt. Kann Spiele allein übernehmen; drei Mana und drei Farben sind die Hauptkosten.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Okoye, Mighty and Adored",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14472,49 +14625,67 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kann in kreaturenreichen grünen/weißen Decks einen großen Combat-Payoff darstellen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kann in kreaturenreichen grünen/weißen Decks einen großen Combat-Payoff darstellen. Die exakte Rolle hängt von der verfügbaren Board-Präsenz ab; eher ein Synergie-Pick als eine universelle Antwort.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Omnath, Locus of Creation",
       "section": "Multicolor",
-      "researchStatus": "pending",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Starker Landfall-Value mit Karten, Mana und Lebenspunkten"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Starker Landfall-Value mit Karten, Mana und Lebenspunkten. Besonders gut mit Fetchlands und zusätzlichen Landdrops; vier Farben verlangen aber viel Fixing und der Effekt ist am besten in einem echten Land-Engine-Deck.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Orcish Lumberjack",
       "section": "Multicolor",
-      "researchStatus": "pending",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.9,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein explosiver Ramp-Drop, der einen Wald opfert, um mehrere Mana zu erzeugen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein explosiver Ramp-Drop, der einen Wald opfert, um mehrere Mana zu erzeugen. Ermöglicht sehr frühe große Spells, kostet aber eine Landressource und braucht ein Waldziel; hoher Pick in grünen Ramp-Decks.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Phlage, Titan of Fire's Fury",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14526,19 +14697,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Stabilisiert durch Removal und Lifegain und kann später wiederkommen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Stabilisiert durch Removal und Lifegain und kann später wiederkommen. Sehr stark in Boros/Jeskai-Midrange mit Friedhofs-Futter; Escape verlangt mehrere Karten und Mana.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Pillage the Bog",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14550,19 +14727,23 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Pinnacle Emissary",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14574,19 +14755,23 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Psychic Frog",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14598,34 +14783,46 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Günstiger Dimir-Threat, der Karten filtert, wächst und im langen Spiel schwer zu überrennen sein kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Günstiger Dimir-Threat, der Karten filtert, wächst und im langen Spiel schwer zu überrennen sein kann. Passt zu Tempo, Reanimator und Graveyard-Value; braucht Angriffe und Abwürfe, um das volle Potenzial zu erreichen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Qasali Pridemage",
       "section": "Multicolor",
-      "researchStatus": "pending",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Frühe Kreatur mit eingebauter Antwort auf Artefakte oder Verzauberungen und Exalted-Bonus"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Frühe Kreatur mit eingebauter Antwort auf Artefakte oder Verzauberungen und Exalted-Bonus. Nützlich in aggressiven Selesnya-/Bant-Decks, aber der Effekt ist situativ und der Body fair.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Raph & Mikey, Troublemakers",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14648,7 +14845,9 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [
         {
           "name": "Raph & Mikey, Troublemakers + Oath of Druids",
@@ -14662,7 +14861,7 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
       "sourceIds": [
         "WIZ-DEC26",
         "VICE-DEC26"
@@ -14678,10 +14877,10 @@
     {
       "name": "Showdown of the Skalds",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14693,19 +14892,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Bietet mehrere Kartenimpulse und belohnt anschließend Kreaturen mit +1/+1-Marken"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Bietet mehrere Kartenimpulse und belohnt anschließend Kreaturen mit +1/+1-Marken. Gut in Boros- und Naya-Aggro/Midrange, aber vier Mana und die Saga-Zeitstruktur sind langsam.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Superior Spider-Man",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14728,10 +14933,12 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
       "sourceIds": [
         "WIZ-DEC26",
         "VICE-DEC26"
@@ -14747,10 +14954,10 @@
     {
       "name": "Tamiyo, Collector of Tales",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14762,19 +14969,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Schützt vor bestimmten gegnerischen Effekten und kann Karten aus dem Friedhof zurückholen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Schützt vor bestimmten gegnerischen Effekten und kann Karten aus dem Friedhof zurückholen. Solider Value-Permanent für Sultai, aber vier Mana und die eher langsame Aktivierung begrenzen die Pick-Priorität.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Teferi, Hero of Dominaria",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14797,19 +15010,25 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Starker Control-Finisher, der Karten zieht, Permanents enttappt und gegnerische Bedrohungen beantwortet"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Starker Control-Finisher, der Karten zieht, Permanents enttappt und gegnerische Bedrohungen beantwortet. Fünf Mana und zwei Farben verlangen ein echtes Control-Deck; dort ist er ein sehr guter Top-End-Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Teferi, Time Raveler",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.4,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14821,19 +15040,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Drei-Mana-Planeswalker, der gegnerisches Instant-Speed-Spiel einschränkt, Karten ersetzt und Permanents temporär beantwortet"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Drei-Mana-Planeswalker, der gegnerisches Instant-Speed-Spiel einschränkt, Karten ersetzt und Permanents temporär beantwortet. Sehr stark in Control und Tempo; die Farbanforderung ist überschaubar für Azorius.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Theorix Charm",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14845,10 +15070,12 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
       "sourceIds": [
         "WIZ-DEC26"
       ],
@@ -14862,10 +15089,10 @@
     {
       "name": "Third Path Iconoclast",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14877,19 +15104,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Erzeugt durch Nichtkreatur-Zauber zusätzliche Artefaktkörper und unterstützt Spells-/Artifact-Aggro"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Erzeugt durch Nichtkreatur-Zauber zusätzliche Artefaktkörper und unterstützt Spells-/Artifact-Aggro. Mit vielen Cantrips und Interaktion sehr gut, ohne Spell-Dichte nur eine kleine Kreatur.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Tidehollow Sculler",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14911,12 +15144,16 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Frühe Handstörung auf einem aggressiven Körper"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Frühe Handstörung auf einem aggressiven Körper. Wizards nennt solche Karten als günstige Stör-Kreaturen, die gleichzeitig Druck ausüben. Der Effekt ist temporär und die Manakosten verlangen Orzhov.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
       ],
       "existingRole": "Günstige Handstörung mit Druck",
       "existingTags": [
@@ -14928,25 +15165,29 @@
     {
       "name": "Torsten, Founder of Benalia",
       "section": "Multicolor",
-      "researchStatus": "pending",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Traumatic Critique",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14958,19 +15199,23 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Uro, Titan of Nature's Wrath",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14982,7 +15227,9 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Value-Kreatur mit Kartenziehen, Lebenspunkten und zusätzlichem Landdrop; später kann sie als großer Threat zurückkehren"
+      ],
       "synergies": [
         {
           "name": "Dress Down + Uro, Titan of Nature's Wrath",
@@ -14997,9 +15244,11 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Value-Kreatur mit Kartenziehen, Lebenspunkten und zusätzlichem Landdrop; später kann sie als großer Threat zurückkehren. Sehr gut in Sultai-/Simic-Land-Value, aber Escape ist ressourcenintensiv.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
       ],
       "existingRole": "Value-Kreatur / ETB-Synergie",
       "existingTags": [
@@ -15012,10 +15261,10 @@
     {
       "name": "Vibrance",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15037,7 +15286,9 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Wizards nennt die Karte als Baustein der Landstrategie neben Crop Rotation und Sylvan Scrying"
+      ],
       "synergies": [
         {
           "name": "Crop Rotation / Sylvan Scrying + Strip Mine / Wasteland",
@@ -15051,9 +15302,11 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Wizards nennt die Karte als Baustein der Landstrategie neben Crop Rotation und Sylvan Scrying. Der Wert entsteht durch Utility-Land-Zugriff und nicht durch einen eigenständigen Combo-Kill; genaue Pick-Stärke hängt von den Landzielen ab.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
       ],
       "existingRole": "Landstrategie-Utility",
       "existingTags": [
@@ -15066,10 +15319,10 @@
     {
       "name": "Vicious Rivalry",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15081,19 +15334,23 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Vindicate",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15105,19 +15362,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Beantwortet praktisch jedes Permanent und ist damit sehr flexibel"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Beantwortet praktisch jedes Permanent und ist damit sehr flexibel. Drei Mana und Sorcery-Speed sind im schnellen Cube ein Nachteil; in Orzhov-Control oder Midrange aber eine zuverlässige Antwort.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Vivi Ornitier",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15129,7 +15392,9 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [
         {
           "name": "Agatha's Soul Cauldron + Ability-Kreaturen",
@@ -15143,7 +15408,7 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
       "sourceIds": [
         "WIZ-DEC26"
       ],
@@ -15158,10 +15423,10 @@
     {
       "name": "Witherbloom Apprentice",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15173,7 +15438,9 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [
         {
           "name": "Witherbloom Apprentice + Chain of Smog",
@@ -15188,7 +15455,7 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
       "sourceIds": [
         "WIZ-DEC26",
         "VICE-DEC26"
@@ -15204,10 +15471,10 @@
     {
       "name": "Wrenn and Six",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15219,19 +15486,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Wiederholt Länder aus dem Friedhof und kontrolliert kleine Kreaturen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Wiederholt Länder aus dem Friedhof und kontrolliert kleine Kreaturen. Besonders stark mit Fetchlands, Wasteland und Strip Mine; in Land-Engine-Decks ein sehr hoher Pick, außerhalb davon weiterhin solider Value.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Zero, Incorporeal Sensate",
       "section": "Multicolor",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15243,10 +15516,12 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
       "sourceIds": [
         "WIZ-DEC26",
         "VICE-DEC26"
