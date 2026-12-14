@@ -555,10 +555,10 @@
     "importedExistingNotes": 65,
     "importedArchetypeLinks": 81,
     "importedComboLinks": 42,
-    "independentNumericRatings": 464,
+    "independentNumericRatings": 475,
     "fullOracleVerification": 0,
-    "deepDraftAnalyses": 464,
-    "oracleReviewNeeded": 75,
+    "deepDraftAnalyses": 475,
+    "oracleReviewNeeded": 64,
     "whiteSection": {
       "total": 64,
       "independentRatings": 48,
@@ -8273,20 +8273,21 @@
     {
       "name": "Galvanic Discharge",
       "section": "Red",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.5,
+      "confidence": "high",
       "externalRatings": [],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Ein-Mana-Instant, der drei Energie erzeugt und beliebig viel Energie in Schaden gegen eine Kreatur oder einen Planeswalker umwandeln kann"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
+      "analysis": "Ein-Mana-Instant, der drei Energie erzeugt und beliebig viel Energie in Schaden gegen eine Kreatur oder einen Planeswalker umwandeln kann. Ohne weitere Energiequellen sind drei Schaden für ein Mana sehr effizient; mit zusätzlicher Energie skaliert die Karte weiter. Premium-Removal gegen viele frühe Ziele.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -8442,39 +8443,41 @@
     {
       "name": "Inti, Seneschal of the Sun",
       "section": "Red",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.6,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Zwei-Mana-2/2"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
+      "analysis": "Zwei-Mana-2/2. Beim Angriff kannst du eine Karte abwerfen, um einer angreifenden Kreatur eine +1/+1-Marke und Trample zu geben. Jeder Abwurf exiliert außerdem die oberste Bibliothekskarte, die du bis zum nächsten Endsegment spielen darfst. Starker Aggro-/Discard-Payoff mit Kartenqualität, besonders mit Blood- und Looting-Effekten.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
       "name": "Ivora, Insatiable Heir",
       "section": "Red",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Zwei-Mana-1/1 mit Trample"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
+      "analysis": "Zwei-Mana-1/1 mit Trample. Beim Eintritt und bei Kampfschaden erzeugt sie einen Blood-Token; jedes Abwerfen gibt ihr eine +1/+1-Marke. Sie kann in Looting-/Discard-Decks schnell wachsen und sich selbst versorgen, ist ohne Abwürfe und erfolgreiche Angriffe aber zunächst sehr klein.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -9556,20 +9559,21 @@
     {
       "name": "Bejeweled Warg",
       "section": "Green",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "2-Mana-3/2 mit Trample"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "analysis": "2-Mana-3/2 mit Trample. Wenn er einem Spieler Kampfschaden zufügt, kann er entweder einem Wolf eine +1/+1-Marke geben oder einen Treasure erzeugen. Ohne weitere Wölfe ist meist Treasure der relevante Modus. Solider aggressiver Zweier-Drop, aber der Value setzt einen erfolgreichen Angriff voraus.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -9637,20 +9641,21 @@
     {
       "name": "Cankerbloom",
       "section": "Green",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Zwei-Mana-3/2, die für ein weiteres Mana geopfert werden kann, um ein Artefakt oder eine Verzauberung zu zerstören oder zu proliferieren"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "analysis": "Zwei-Mana-3/2, die für ein weiteres Mana geopfert werden kann, um ein Artefakt oder eine Verzauberung zu zerstören oder zu proliferieren. Flexible Main-Deck-Interaktion mit brauchbarem Körper; der Effekt ist situativ, aber drei Modi machen sie vielseitig.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -10132,10 +10137,10 @@
     {
       "name": "Formidable Speaker",
       "section": "Green",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10148,41 +10153,43 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Drei-Mana-2/4"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "analysis": "Drei-Mana-2/4. Beim Eintritt kannst du eine Karte abwerfen, um eine Kreatur aus der Bibliothek zu suchen und auf die Hand zu nehmen. Für ein Mana und Tappen enttappt sie ein anderes Permanent. Das ist ein flexibler Creature-Tutor, der auch starke Mana-Artefakte oder Utility-Permanents enttappen kann; braucht jedoch eine Karte zum Abwerfen.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
       "name": "Garruk, Curse Breaker",
       "section": "Green",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.6,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Fünf-Mana-Planeswalker mit fünf Loyalität"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "analysis": "Fünf-Mana-Planeswalker mit fünf Loyalität. Immer wenn eine Kreatur mit Stärke 4 oder mehr ins Spiel kommt, ziehst du eine Karte. +2 enttappt bis zu zwei Länder, −3 erzeugt einen 4/4-Beast-Token mit Trample, −4 gibt angreifenden Kreaturen bis zum nächsten Zug +2/+2 und Trample. Starker Ramp-/Big-Creatures-Payoff, aber teuer und ohne großes Board langsamer.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
       "name": "Generous Ent",
       "section": "Green",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10195,13 +10202,14 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Sechs-Mana-5/7 mit Reach, erzeugt beim Eintritt einen Food-Token und hat Forestcycling für ein Mana"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "analysis": "Sechs-Mana-5/7 mit Reach, erzeugt beim Eintritt einen Food-Token und hat Forestcycling für ein Mana. Das ist ein flexibler Ramp-/Fixing-Slot: früh findet er einen Wald, spät stabilisiert er das Board. Kein explosiver Finisher, aber hohe Nutzbarkeit.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -10269,10 +10277,10 @@
     {
       "name": "Icetill Explorer",
       "section": "Green",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 8.1,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10285,7 +10293,7 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Vier-Mana-2/4 mit zusätzlichem Landdrop pro Zug, erlaubt Länder aus dem Friedhof zu spielen und millt bei jedem Landfall eine Karte"
       ],
       "synergies": [
         {
@@ -10300,9 +10308,10 @@
         }
       ],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "analysis": "Vier-Mana-2/4 mit zusätzlichem Landdrop pro Zug, erlaubt Länder aus dem Friedhof zu spielen und millt bei jedem Landfall eine Karte. Das ist eine echte Land-Engine: Fetchlands, Strip Mine/Wasteland und Land-Recursion werden deutlich stärker. Der Vier-Mana-Körper ist fair, aber der wiederholte Ressourcenwert ist hoch.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -10486,20 +10495,21 @@
     {
       "name": "Malevolent Rumble",
       "section": "Green",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.6,
+      "confidence": "high",
       "externalRatings": [],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Zwei-Mana-Sorcery: Sieh dir die obersten vier Karten an, nimm ein Permanent davon auf die Hand, lege den Rest in den Friedhof und erzeuge einen Eldrazi-Spawn für ein farbloses Mana"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "analysis": "Zwei-Mana-Sorcery: Sieh dir die obersten vier Karten an, nimm ein Permanent davon auf die Hand, lege den Rest in den Friedhof und erzeuge einen Eldrazi-Spawn für ein farbloses Mana. Sehr gute Kombination aus Auswahl, Selbstmill und Ramp-Futter; besonders stark in Land-, Reanimator- und Graveyard-Decks.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -11056,10 +11066,10 @@
     {
       "name": "Sowing Mycospawn",
       "section": "Green",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -11072,13 +11082,14 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Vier-Mana-3/3 mit Devoid und Kicker"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "analysis": "Vier-Mana-3/3 mit Devoid und Kicker. Schon beim Wirken sucht sie ein Land und bringt es direkt ins Spiel; mit Kicker kann sie zusätzlich ein gegnerisches Land ins Exil schicken. Das ist gleichzeitig Ramp, Fixing und im späten Spiel Land-Interaktion. Besonders stark mit Land-Engines und zusätzlichen Landdrops.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
