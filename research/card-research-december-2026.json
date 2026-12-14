@@ -555,10 +555,10 @@
     "importedExistingNotes": 65,
     "importedArchetypeLinks": 81,
     "importedComboLinks": 42,
-    "independentNumericRatings": 486,
+    "independentNumericRatings": 492,
     "fullOracleVerification": 0,
-    "deepDraftAnalyses": 486,
-    "oracleReviewNeeded": 53,
+    "deepDraftAnalyses": 492,
+    "oracleReviewNeeded": 47,
     "whiteSection": {
       "total": 64,
       "independentRatings": 60,
@@ -581,9 +581,9 @@
     },
     "redSection": {
       "total": 63,
-      "independentRatings": 52,
+      "independentRatings": 58,
       "analyses": 63,
-      "oracleReviewNeeded": 11
+      "oracleReviewNeeded": 5
     },
     "greenSection": {
       "total": 65,
@@ -8555,20 +8555,21 @@
     {
       "name": "Legion Extruder",
       "section": "Red",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.6,
+      "confidence": "high",
       "externalRatings": [],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Zwei-Mana-Artefakt, das beim Eintritt zwei Schaden auf ein beliebiges Ziel schießt"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
+      "analysis": "Zwei-Mana-Artefakt, das beim Eintritt zwei Schaden auf ein beliebiges Ziel schießt. Für zwei Mana, Tappen und das Opfern eines anderen Artefakts erzeugt es später einen 3/3-Golem. Sehr gute Kombination aus früher Interaktion und langfristigem Artifact-Value; besonders gut mit Treasure, Baubles und anderen entbehrlichen Artefakten.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -8705,20 +8706,21 @@
     {
       "name": "Mine Collapse",
       "section": "Red",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Vier-Mana-Instant, der fünf Schaden auf eine Kreatur oder einen Planeswalker schießt"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
+      "analysis": "Vier-Mana-Instant, der fünf Schaden auf eine Kreatur oder einen Planeswalker schießt. Während deines Zuges kannst du stattdessen einen Berg opfern. Die kostenlose Variante kann enorm viel Tempo erzeugen, kostet aber eine Landressource; als normaler Vier-Mana-Spell ist sie eher mittelmäßig.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -8934,20 +8936,21 @@
     {
       "name": "Samut, Hazoret's Champion",
       "section": "Red",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Zwei-Mana-2/2, durch die alle eigenen Kreaturen Eile haben"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
+      "analysis": "Zwei-Mana-2/2, durch die alle eigenen Kreaturen Eile haben. Besonders stark mit Token-Erzeugern, Kreaturen mit Eintrittseffekten und großen Kreaturen, die direkt angreifen sollen. Als Einzelkarte nur ein kleiner Körper; ihr Wert kommt aus dem gesamten Deckplan.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -9120,20 +9123,21 @@
     {
       "name": "Stingcaster Mage",
       "section": "Red",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Zwei-Mana-2/1 mit Eile"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
+      "analysis": "Zwei-Mana-2/1 mit Eile. Beim Eintritt erhält ein Instant oder eine Sorcery im eigenen Friedhof bis zum Ende des Zuges Flashback zu seinen normalen Manakosten. Ermöglicht einen zusätzlichen Einsatz von Removal, Draw oder Combo-Pieces; besonders gut in Spells- und Graveyard-Decks.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -9197,10 +9201,10 @@
     {
       "name": "The Naked Time",
       "section": "Red",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -9224,14 +9228,15 @@
         }
       ],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Zwei-Mana-Saga"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
+      "analysis": "Zwei-Mana-Saga. Kapitel I sucht einen Basic Mountain getappt ins Spiel; Kapitel II gibt allen Kreaturen, die du in diesem Zug ins Spiel bringst, eine +1/+1-Marke und Eile; Kapitel III opfert ein Land. Das ist Ramp plus ein kurzer Aggro-Push, aber der letzte Kapitelpreis ist real und der Effekt verlangt weitere Kreaturen.",
       "sourceIds": [
         "WIZ-DEC26",
-        "VICE-DEC26"
+        "VICE-DEC26",
+        "CARD-ORACLE-DEC26"
       ],
       "existingRole": "Rote Aggro-/Midrange-Option",
       "existingTags": [
@@ -9245,10 +9250,10 @@
     {
       "name": "The Wrath of Khan",
       "section": "Red",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -9272,14 +9277,15 @@
         }
       ],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Drei-Mana-Saga"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
+      "analysis": "Drei-Mana-Saga. Kapitel I fügt einer gegnerischen Kreatur vier Schaden zu, übernimmt sie für den nächsten Combat, enttappt sie und gibt ihr Eile. Kapitel II erlaubt Handfilterung; Kapitel III zwingt jeden Gegner, ein Nichttoken-Permanent zu opfern. Sehr hoher Value für drei Mana, mit Removal, temporärem Steal und späterem Sacrifice-Druck.",
       "sourceIds": [
         "WIZ-DEC26",
-        "VICE-DEC26"
+        "VICE-DEC26",
+        "CARD-ORACLE-DEC26"
       ],
       "existingRole": "Rote Aggro-/Midrange-Option",
       "existingTags": [
