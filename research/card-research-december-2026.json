@@ -555,10 +555,10 @@
     "importedExistingNotes": 65,
     "importedArchetypeLinks": 81,
     "importedComboLinks": 42,
-    "independentNumericRatings": 532,
+    "independentNumericRatings": 539,
     "fullOracleVerification": 0,
-    "deepDraftAnalyses": 532,
-    "oracleReviewNeeded": 7,
+    "deepDraftAnalyses": 539,
+    "oracleReviewNeeded": 1,
     "whiteSection": {
       "total": 64,
       "independentRatings": 64,
@@ -575,15 +575,15 @@
     },
     "blackSection": {
       "total": 62,
-      "independentRatings": 61,
-      "analyses": 61,
+      "independentRatings": 62,
+      "analyses": 62,
       "oracleReviewNeeded": 0
     },
     "redSection": {
       "total": 63,
-      "independentRatings": 60,
+      "independentRatings": 63,
       "analyses": 63,
-      "oracleReviewNeeded": 3
+      "oracleReviewNeeded": 0
     },
     "greenSection": {
       "total": 65,
@@ -593,15 +593,15 @@
     },
     "artifactSection": {
       "total": 66,
-      "independentRatings": 64,
+      "independentRatings": 66,
       "analyses": 66,
-      "oracleReviewNeeded": 2
+      "oracleReviewNeeded": 0
     },
     "multicolorSection": {
       "total": 55,
-      "independentRatings": 53,
+      "independentRatings": 54,
       "analyses": 55,
-      "oracleReviewNeeded": 2
+      "oracleReviewNeeded": 1
     },
     "landSection": {
       "total": 94,
@@ -5742,10 +5742,10 @@
     {
       "name": "Booster Tutor",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -5757,11 +5757,16 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein-Mana-Instant mit außergewöhnlich hohem Zufallsfaktor: Du öffnest einen versiegelten Magic-Booster, zeigst die Karten und nimmst eine davon auf die Hand"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein-Mana-Instant mit außergewöhnlich hohem Zufallsfaktor: Du öffnest einen versiegelten Magic-Booster, zeigst die Karten und nimmst eine davon auf die Hand. In Arena wird dieser Effekt digital umgesetzt. Die Karte kann einen sehr starken Zusatzspell liefern, aber die Qualität ist nicht planbar und hängt vom erzeugten Booster ab. Daher kein verlässlicher Premium-Pick, sondern ein variabler Value-Pick.",
+      "sourceIds": [
+        "CARD-ORACLE-DEC26",
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Caustic Bronco",
@@ -7938,20 +7943,21 @@
     {
       "name": "Embereth Shieldbreaker",
       "section": "Red",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 6.9,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Zwei-Mana-2/1-Kreatur mit Adventure-Modus: Für zwei Mana kannst du zuerst ein Artefakt zerstören und die Kreatur später aus dem Abenteuer wirken"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
+      "analysis": "Zwei-Mana-2/1-Kreatur mit Adventure-Modus: Für zwei Mana kannst du zuerst ein Artefakt zerstören und die Kreatur später aus dem Abenteuer wirken. Die Flexibilität ist gut, gerade gegen Fast Mana und Equipment; der Körper ist im Powered Cube klein und der Removal-Modus kostet zwei Mana.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -8197,10 +8203,10 @@
     {
       "name": "Flashback",
       "section": "Red",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.4,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8213,13 +8219,14 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Ein-Mana-Instant, der einem Instant oder einer Sorcery im eigenen Friedhof bis zum Ende des Zuges Flashback zu ihren normalen Manakosten gibt"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
+      "analysis": "Ein-Mana-Instant, der einem Instant oder einer Sorcery im eigenen Friedhof bis zum Ende des Zuges Flashback zu ihren normalen Manakosten gibt. Damit kann ein wichtiger Spell ein zweites Mal gewirkt werden. Besonders stark mit Underworld Breach, Looting und günstigen Spells; braucht aber bereits einen passenden Spell im Friedhof und erzeugt selbst keinen Kartenvorteil.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ],
       "existingRole": "Flexibler Utility-Spell",
       "existingTags": [
@@ -9151,10 +9158,10 @@
     {
       "name": "Suplex",
       "section": "Red",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -9167,13 +9174,14 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Zwei-Mana-Sorcery mit zwei Modi: drei Schaden an eine Kreatur, die in diesem Zug beim Sterben stattdessen ins Exil geht, oder ein Artefakt direkt ins Exil schicken"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
+      "analysis": "Zwei-Mana-Sorcery mit zwei Modi: drei Schaden an eine Kreatur, die in diesem Zug beim Sterben stattdessen ins Exil geht, oder ein Artefakt direkt ins Exil schicken. Flexible Interaktion gegen Kreaturen und Artefakte; Sorcery-Speed und nur drei Schaden begrenzen die Effizienz.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -13565,7 +13573,7 @@
       "researchStatus": "oracle-verified-provisional-rating",
       "oracleVerified": true,
       "ownRating": 7.2,
-      "confidence": "high",
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -13669,10 +13677,10 @@
     {
       "name": "Together as One",
       "section": "Colorless / Artifacts",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -13685,22 +13693,23 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Sechs-Mana-Converge-Sorcery"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Für diese Karte muss der vollständige Oracle-Text geprüft werden, bevor ihre Rolle und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "analysis": "Sechs-Mana-Converge-Sorcery. Für jede Manafarbe, mit der sie bezahlt wurde, zieht ein Spieler so viele Karten, ein beliebiges Ziel erhält ebenso viel Schaden und du gewinnst so viele Leben. In einem gut gefixten Mehrfarbendeck kann sie fünf Karten, fünf Schaden und fünf Leben liefern. Sehr starker Swing-Spell, aber verlangt fünf Farben und sechs Mana.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
       "name": "Ugin, Eye of the Storms",
       "section": "Colorless / Artifacts",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 8.2,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -13713,13 +13722,14 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Sieben-Mana-Planeswalker mit sieben Loyalität"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Für diese Karte muss der vollständige Oracle-Text geprüft werden, bevor ihre Rolle und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "analysis": "Sieben-Mana-Planeswalker mit sieben Loyalität. Beim Wirken exiliert Ugin ein farbiges Permanent; jeder weitere farblose Spell exiliert ebenfalls ein farbiges Permanent. +2 gibt drei Leben und eine Karte, 0 erzeugt drei farblose Mana, −11 sucht beliebig viele farblose Nichtlandkarten und erlaubt sie kostenlos zu wirken. Sehr starker Colorless-Ramp-/Artifact-Payoff, aber sieben Mana und die nötige Dichte farbloser Spells sind echte Bedingungen.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -15263,20 +15273,21 @@
     {
       "name": "Torsten, Founder of Benalia",
       "section": "Multicolor",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.6,
+      "confidence": "high",
       "externalRatings": [],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Sieben-Mana-7/7"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "analysis": "Sieben-Mana-7/7. Beim Eintritt deckst du sieben Karten auf und nimmst beliebig viele Kreaturen- und/oder Landkarten davon auf die Hand; beim Sterben erzeugt Torsten sieben 1/1-Soldaten. Starker Ramp- und Reanimator-Payoff mit sofortigem Kartenvorteil und widerstandsfähigem Death-Value, aber sieben Mana ist im Powered Cube sehr teuer.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
