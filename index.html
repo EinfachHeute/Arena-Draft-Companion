@@ -2,9 +2,11 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Arena Cube Companion – Kartendatenbank, Ratings, Synergien und Draft-Tracker für den Arena Powered Cube.">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#0b1020">
-<title>Arena Cube Companion — Dezember 2026</title>
+<title>Arena Cube Companion — Alpha 0.2</title>
 <style>
 :root{
  --bg:#0b1020;--panel:#111a2d;--panel2:#162139;--panel3:#1b2944;--line:#263652;
@@ -156,12 +158,12 @@ textarea.note-area{width:100%;min-height:90px;resize:vertical;background:#0d1729
 }
 @media(max-width:760px){
  .shell{display:block}
- .sidebar{position:relative;width:100%;height:auto;padding:12px 13px 10px;border-right:0;border-bottom:1px solid rgba(123,148,190,.14)}
+ .sidebar{position:sticky;top:0;width:100%;height:auto;padding:10px 13px 8px;border-right:0;border-bottom:1px solid rgba(123,148,190,.14);z-index:50;background:rgba(12,18,33,.96)}
  .brand{padding:0 5px 10px}
  .brand-mark{width:33px;height:33px}
  .side-status,.nav-label{display:none}
- .nav{display:flex;overflow:auto;gap:5px;padding-bottom:2px}
- .nav button{white-space:nowrap;padding:9px 11px;font-size:11px}
+ .nav{display:flex;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;gap:5px;padding-bottom:6px;max-height:none;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+ .nav button{flex:0 0 auto;white-space:nowrap;padding:10px 12px;font-size:11px;min-height:42px}
  .nav .ico{width:auto}
  .side-bottom{display:none}
  main{padding:17px 14px 35px}
@@ -169,27 +171,27 @@ textarea.note-area{width:100%;min-height:90px;resize:vertical;background:#0d1729
  .hero{padding:23px 19px;border-radius:19px}
  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
  .grid.two,.grid.three,.grid.four{grid-template-columns:1fr}
- .card-grid{grid-template-columns:1fr}
+ .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
  .detail{grid-template-columns:1fr}
  .detail-image,.detail-fallback{max-width:160px;min-height:180px}
  .columns,.rotate-lists{grid-template-columns:1fr}
  .two-col-list{columns:1}
- .field{min-width:120px}
+ .field{min-width:0;min-height:42px}
  .search-field{min-width:100%;width:100%}
  .modal-backdrop{padding:10px}
- .modal{padding:17px}
+ .modal{padding:17px;max-height:calc(100dvh - 20px);overflow:auto}
 }
 </style>
 <style>
-.field{width:100%;background:#0b1423;border:1px solid #293a55;color:#e8eef8;border-radius:9px;padding:11px 12px;font:inherit;outline:none}.field:focus,.note-area:focus{border-color:#9c95ff}.row-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.empty-state{padding:24px;color:#8fa1ba;text-align:center}.pick-row,.deck-row,.history-row{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:center;padding:11px 4px;border-bottom:1px solid #24334b}.pick-row:last-child,.deck-row:last-child,.history-row:last-child{border:0}.curve-bars{height:110px;display:flex;align-items:end;gap:7px;padding:10px 0}.curve-col{flex:1;display:grid;gap:5px;text-align:center;font-size:10px;color:#91a2ba}.curve-col i{display:block;background:linear-gradient(180deg,#a49bff,#5e6bd4);border-radius:5px 5px 0 0;min-height:3px}.compact{margin:12px 0}.compact .stat{padding:10px}.compact .num{font-size:23px}.pill.subtle{background:#1b2940;color:#aab8ca}.small-action{border:1px solid #344661;background:#152238;color:#cbd6e7;border-radius:7px;padding:4px 9px;cursor:pointer}.rating-chip{font-weight:700;color:#c7c2ff}.nav button{white-space:nowrap}@media(max-width:850px){.pick-row,.deck-row,.history-row{grid-template-columns:1fr auto}.shell{min-width:0}.sidebar{overflow:auto}.nav{max-height:42vh;overflow:auto}}
+.field{width:100%;background:#0b1423;border:1px solid #293a55;color:#e8eef8;border-radius:9px;padding:11px 12px;font:inherit;outline:none}.field:focus,.note-area:focus{border-color:#9c95ff}.row-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.empty-state{padding:24px;color:#8fa1ba;text-align:center}.pick-row,.deck-row,.history-row{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:center;padding:11px 4px;border-bottom:1px solid #24334b}.pick-row:last-child,.deck-row:last-child,.history-row:last-child{border:0}.curve-bars{height:110px;display:flex;align-items:end;gap:7px;padding:10px 0}.curve-col{flex:1;display:grid;gap:5px;text-align:center;font-size:10px;color:#91a2ba}.curve-col i{display:block;background:linear-gradient(180deg,#a49bff,#5e6bd4);border-radius:5px 5px 0 0;min-height:3px}.compact{margin:12px 0}.compact .stat{padding:10px}.compact .num{font-size:23px}.pill.subtle{background:#1b2940;color:#aab8ca}.small-action{border:1px solid #344661;background:#152238;color:#cbd6e7;border-radius:7px;padding:4px 9px;cursor:pointer}.rating-chip{font-weight:700;color:#c7c2ff}.nav button{white-space:nowrap}@media(max-width:850px){.pick-row,.deck-row,.history-row{grid-template-columns:1fr auto}.shell{min-width:0}.sidebar{overflow:visible}.nav{max-height:none;overflow-x:auto;overflow-y:hidden;flex-wrap:nowrap;scrollbar-width:thin}}
 </style>
-<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#111a2b"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Cube Companion"><link rel="apple-touch-icon" href="icons/icon-192.png"></head>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#111a2b"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Cube Companion"><link rel="icon" type="image/svg+xml" href="icons/icon.svg"></head>
 <body>
 <div class="shell">
 <aside class="sidebar">
  <div class="brand">
   <div class="brand-mark">AC</div>
-  <div><div class="brand-name">ARENA CUBE</div><div class="brand-sub">COMPANION · DEC 2026</div></div>
+  <div><div class="brand-name">ARENA CUBE</div><div class="brand-sub">COMPANION · ALPHA 0.2</div></div>
  </div>
  <div class="nav-label">Workspace</div>
  <nav class="nav">
@@ -374,7 +376,7 @@ textarea.note-area{width:100%;min-height:90px;resize:vertical;background:#0d1729
   <div class="panel" style="margin-top:18px"><h3>Daten & Privatsphäre</h3><p class="desc">Player.log wird im Browser verarbeitet. Decks, Picks und Statistiken bleiben lokal, bis ein Cloud-Backend verbunden wird. Über „Daten exportieren“ kannst du deine lokalen Daten sichern.</p><div class="row-actions"><button class="btn ghost" id="exportData">Meine Daten exportieren</button><button class="btn ghost" id="importData">Backup importieren</button><input id="backupFile" type="file" accept="application/json" hidden></div></div>
  </section>
 
- <div class="footer"><span>Arena Cube Companion · Forschungsstand 14.12.2026</span><span>Lokale Merkliste & Notizen · Kartenbilder nur bei Bedarf online</span></div>
+ <div class="footer"><span>Arena Cube Companion · Alpha 0.2</span><span>Lokale Merkliste & Notizen · Kartenbilder nur bei Bedarf online</span></div>
 </main>
 </div>
 
@@ -388,7 +390,7 @@ textarea.note-area{width:100%;min-height:90px;resize:vertical;background:#0d1729
     <div id="detailTags" class="tag-row"></div>
     <div id="detailRating"></div>
     <div class="panel detail-panel"><h3>Quellenbasierte Einordnung</h3><p class="desc" id="detailNote"></p><div id="detailSources" class="source-inline"></div></div>
-    <div class="panel detail-panel"><div class="panel-head"><h3>Deine Notiz</h3><button class="btn small ghost" id="saveNote">Speichern</button></div><textarea class="note-area" id="personalNote" placeholder="Eigene Draft-Erfahrung oder Pick-Beobachtung festhalten …"></textarea><div class="muted" style="font-size:10px;margin-top:7px">Wird lokal in diesem Browser gespeichert.</div></div>
+    <div class="panel detail-panel"><div class="panel-head"><h3>Deine Notiz</h3><button class="btn small ghost" id="saveNote">Speichern</button></div><textarea class="note-area" id="personalNote" placeholder="Eigene Draft-Erfahrung oder Pick-Beobachtung festhalten …"></textarea><div class="muted" style="font-size:10px;margin-top:7px">Wird lokal auf diesem Gerät gespeichert.</div></div>
    </div>
    <div>
     <div id="detailImageWrap" class="detail-fallback">✦</div>
