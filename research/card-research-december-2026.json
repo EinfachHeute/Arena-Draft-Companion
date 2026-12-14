@@ -555,41 +555,41 @@
     "importedExistingNotes": 65,
     "importedArchetypeLinks": 81,
     "importedComboLinks": 42,
-    "independentNumericRatings": 475,
+    "independentNumericRatings": 481,
     "fullOracleVerification": 0,
-    "deepDraftAnalyses": 475,
-    "oracleReviewNeeded": 64,
+    "deepDraftAnalyses": 481,
+    "oracleReviewNeeded": 58,
     "whiteSection": {
       "total": 64,
-      "independentRatings": 48,
+      "independentRatings": 55,
       "analyses": 64,
-      "oracleReviewNeeded": 16
+      "oracleReviewNeeded": 9
     },
     "historicalSources": 2,
     "historicalCardContext": 19,
     "blueSection": {
       "total": 71,
-      "independentRatings": 61,
+      "independentRatings": 69,
       "analyses": 71,
-      "oracleReviewNeeded": 10
+      "oracleReviewNeeded": 2
     },
     "blackSection": {
       "total": 62,
-      "independentRatings": 53,
+      "independentRatings": 61,
       "analyses": 61,
-      "oracleReviewNeeded": 8
+      "oracleReviewNeeded": 0
     },
     "redSection": {
       "total": 63,
-      "independentRatings": 48,
+      "independentRatings": 52,
       "analyses": 63,
-      "oracleReviewNeeded": 15
+      "oracleReviewNeeded": 11
     },
     "greenSection": {
       "total": 65,
-      "independentRatings": 48,
+      "independentRatings": 56,
       "analyses": 65,
-      "oracleReviewNeeded": 17
+      "oracleReviewNeeded": 9
     },
     "artifactSection": {
       "total": 66,
@@ -620,10 +620,10 @@
     {
       "name": "Aang's Iceberg",
       "section": "White",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.6,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -636,16 +636,17 @@
       ],
       "archetypes": [],
       "roles": [
-        "Ungeklärte Karte / Oracle-Text nötig"
+        "Drei-Mana-Verzauberung mit Flash"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Untapped ordnet sie niedrig ein; ohne verifizierten Kartentext keine eigene Punktzahl. Vor Bewertung müssen Kosten, Typ, Effekt und die Frage geklärt werden, ob die Karte im Draftpool eine echte Rolle oder nur einen engen Synergie-Slot erfüllt.",
+      "analysis": "Drei-Mana-Verzauberung mit Flash. Beim Eintritt exiliert sie bis zu ein anderes Nichtland-Permanent, bis Aang's Iceberg das Spielfeld verlässt. Für drei Mana ist das eine flexible temporäre Antwort auf fast jeden problematischen Permanent-Typ; der Gegner kann den Permanent zurückbekommen, wenn das Iceberg entfernt wird. Die Waterbend-Opferfähigkeit erlaubt zusätzlich Scry 2.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
         "UNTAPPED-DEC26",
-        "LIMITEDGRADES-DEC26"
+        "LIMITEDGRADES-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -682,10 +683,10 @@
     {
       "name": "Agent Bishop, Man in Black",
       "section": "White",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -698,16 +699,17 @@
       ],
       "archetypes": [],
       "roles": [
-        "Aggro-Kreatur / Rolle im Trophy-Boros bestätigt"
+        "Drei-Mana-1/2"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Taucht in zwei aktuellen Trophy-Boros-Listen auf, darunter ein 7–0-Deck und ein 7–1-Deck. Das ist ein echtes Signal für Spielbarkeit, aber ohne verifizierten Oracle-Text bewerte ich weder Kurve noch Ceiling und vergebe noch keinen eigenen Score.",
+      "analysis": "Drei-Mana-1/2. Zu Beginn deines Kampfes legst du jeweils eine +1/+1-Marke auf bis zu zwei Kreaturen. Der Effekt skaliert mit Tokens und einem breiten Board und macht jede Runde Druck; ohne weitere Kreaturen ist der Körper allein schwach.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
         "UNTAPPED-DEC26",
-        "LIMITEDGRADES-DEC26"
+        "LIMITEDGRADES-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -948,10 +950,10 @@
     {
       "name": "Clarion Conqueror",
       "section": "White",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.4,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -964,16 +966,17 @@
       ],
       "archetypes": [],
       "roles": [
-        "Oracle-Text und Einsatzbedingungen prüfen"
+        "Drei-Mana-3/3 mit Flying"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Externe Tier-Einstufungen reichen von A bei Untapped bis B+ bei Limited Grades. Diese Differenz ist ein Hinweis, die Karte nicht vorschnell als universellen First Pick einzustufen. Oracle-Text und konkrete Einschränkungen müssen vor einer eigenen Bewertung geprüft werden.",
+      "analysis": "Drei-Mana-3/3 mit Flying. Aktivierte Fähigkeiten von Artefakten, Kreaturen und Planeswalkern können nicht aktiviert werden. Das kann gegnerische Mana-Steine, Equipments und Planeswalker ausschalten, trifft aber auch die eigenen Aktivierungen. Stark als Tempo-/Hate-Piece, wenn das eigene Deck wenig auf solche Fähigkeiten angewiesen ist.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
         "UNTAPPED-DEC26",
-        "LIMITEDGRADES-DEC26"
+        "LIMITEDGRADES-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -1012,10 +1015,10 @@
     {
       "name": "Cosmogrand Zenith",
       "section": "White",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -1028,16 +1031,17 @@
       ],
       "archetypes": [],
       "roles": [
-        "Oracle-Text nötig"
+        "Drei-Mana-2/4"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Die externen Bewertungen liegen eher im mittleren Bereich (Untapped B, Limited Grades C+). Ohne Kartentext kann ich nicht sauber trennen, ob die Karte ein eigenständiger Threat, ein Engine-Piece oder ein situativer Build-around ist.",
+      "analysis": "Drei-Mana-2/4. Immer wenn du deinen zweiten Zauber eines Zuges wirkst, erzeugt er entweder zwei 1/1-Soldaten oder legt eine +1/+1-Marke auf jede eigene Kreatur. Das belohnt billige Spells und breite Boards; als Value-Engine in Aggro/Spells stark, aber ohne zweiten Zauber pro Zug eher ein fairer 2/4-Körper.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
         "UNTAPPED-DEC26",
-        "LIMITEDGRADES-DEC26"
+        "LIMITEDGRADES-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -1074,10 +1078,10 @@
     {
       "name": "Deanna Troi, Psychic Counsel",
       "section": "White",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.3,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -1101,17 +1105,18 @@
         }
       ],
       "roles": [
-        "Weißes Aggro-Werkzeug / Star Trek"
+        "Zwei-Mana-2/2, durch die alle anderen eigenen Kreaturen mit einer zusätzlichen +1/+1-Marke ins Spiel kommen"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Wizards zählt Deanna zu den neuen Werkzeugen für weiße Aggro-Decks; MTG Simon führt sie in einer 7–0-Boros-Disruption-Liste. Die externe Bewertung ist eher niedrig, deshalb ist ihre tatsächliche Rolle im Deck wichtiger als der Name oder die bloße Aufnahme in eine Trophy-Liste.",
+      "analysis": "Zwei-Mana-2/2, durch die alle anderen eigenen Kreaturen mit einer zusätzlichen +1/+1-Marke ins Spiel kommen. Sehr gute Synergie mit Tokens und go-wide-Aggro, weil jeder erzeugte Körper sofort größer wird. Der Effekt ist stark, braucht aber genügend weitere Kreaturen und Token-Quellen.",
       "sourceIds": [
         "WIZ-DEC26",
         "VICE-DEC26",
         "SIMON-DEC26",
         "UNTAPPED-DEC26",
-        "LIMITEDGRADES-DEC26"
+        "LIMITEDGRADES-DEC26",
+        "CARD-ORACLE-DEC26"
       ],
       "existingRole": "Unterstützung für weißes Aggro",
       "existingTags": [
@@ -1186,10 +1191,10 @@
     {
       "name": "Elspeth, Storm Slayer",
       "section": "White",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 8.2,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -1202,15 +1207,17 @@
       ],
       "archetypes": [],
       "roles": [
-        "Planeswalker / möglicher weißer Aggro- oder Value-Payoff"
+        "Planeswalker, der alle eigenen Token-Erzeugungen verdoppelt"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Die Karte ist im aktuellen Cube hoch eingestuft (Untapped A- und Limited Grades A+), aber die genaue Oracle-Fassung und ihre konkreten Spielmodi müssen vor einer eigenen Bewertung geprüft werden. Deshalb ist sie als möglicher Premium-White-Pick markiert, erhält hier aber noch keinen unabhängigen Score.",
+      "analysis": "Planeswalker, der alle eigenen Token-Erzeugungen verdoppelt. +1 erzeugt einen Soldaten, 0 gibt allen eigenen Kreaturen eine +1/+1-Marke und Flying bis zum nächsten Zug, −3 zerstört eine gegnerische Kreatur mit Manawert 3 oder höher. Sehr starker Token- und Go-wide-Payoff mit eigener Board-Präsenz und Removal; besonders gut, wenn das Deck viele Token erzeugt.",
       "sourceIds": [
         "UNTAPPED-DEC26",
         "LIMITEDGRADES-DEC26",
-        "SIMON-DEC26"
+        "SIMON-DEC26",
+        "CARD-ORACLE-DEC26",
+        "WIZ-DEC26"
       ]
     },
     {
