@@ -183,7 +183,18 @@ textarea.note-area{width:100%;min-height:90px;resize:vertical;background:#0d1729
 }
 </style>
 <style>
-.field{width:100%;background:#0b1423;border:1px solid #293a55;color:#e8eef8;border-radius:9px;padding:11px 12px;font:inherit;outline:none}.field:focus,.note-area:focus{border-color:#9c95ff}.row-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.empty-state{padding:24px;color:#8fa1ba;text-align:center}.pick-row,.deck-row,.history-row{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:center;padding:11px 4px;border-bottom:1px solid #24334b}.pick-row:last-child,.deck-row:last-child,.history-row:last-child{border:0}.curve-bars{height:110px;display:flex;align-items:end;gap:7px;padding:10px 0}.curve-col{flex:1;display:grid;gap:5px;text-align:center;font-size:10px;color:#91a2ba}.curve-col i{display:block;background:linear-gradient(180deg,#a49bff,#5e6bd4);border-radius:5px 5px 0 0;min-height:3px}.compact{margin:12px 0}.compact .stat{padding:10px}.compact .num{font-size:23px}.pill.subtle{background:#1b2940;color:#aab8ca}.small-action{border:1px solid #344661;background:#152238;color:#cbd6e7;border-radius:7px;padding:4px 9px;cursor:pointer}.rating-chip{font-weight:700;color:#c7c2ff}.nav button{white-space:nowrap}@media(max-width:850px){.pick-row,.deck-row,.history-row{grid-template-columns:1fr auto}.shell{min-width:0}.sidebar{overflow:visible}.nav{max-height:none;overflow-x:auto;overflow-y:hidden;flex-wrap:nowrap;scrollbar-width:thin}}
+.field{width:100%;background:#0b1423;border:1px solid #293a55;color:#e8eef8;border-radius:9px;padding:11px 12px;font:inherit;outline:none}.field:focus,.note-area:focus{border-color:#9c95ff}.row-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.empty-state{padding:24px;color:#8fa1ba;text-align:center}.pick-row,.deck-row,.history-row{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:center;padding:11px 4px;border-bottom:1px solid #24334b}.pick-row:last-child,.deck-row:last-child,.history-row:last-child{border:0}.curve-bars{height:110px;display:flex;align-items:end;gap:7px;padding:10px 0}.curve-col{flex:1;display:grid;gap:5px;text-align:center;font-size:10px;color:#91a2ba}.curve-col i{display:block;background:linear-gradient(180deg,#a49bff,#5e6bd4);border-radius:5px 5px 0 0;min-height:3px}.compact{margin:12px 0}.compact .stat{padding:10px}.compact .num{font-size:23px}.pill.subtle{background:#1b2940;color:#aab8ca}.small-action{border:1px solid #344661;background:#152238;color:#cbd6e7;border-radius:7px;padding:4px 9px;cursor:pointer}.rating-chip{font-weight:700;color:#c7c2ff}.nav button{white-space:nowrap}@media(max-width:850px){
+ .shell{display:block;min-width:0}
+ .sidebar{position:sticky;top:0;width:100%;height:auto;padding:10px 13px 8px;border-right:0;border-bottom:1px solid rgba(123,148,190,.14);z-index:50;background:rgba(12,18,33,.96);overflow:visible}
+ .brand{padding:0 5px 10px}
+ .brand-mark{width:33px;height:33px}
+ .side-status,.nav-label,.side-bottom{display:none}
+ .nav{display:flex;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;gap:5px;padding-bottom:6px;max-height:none;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+ .nav button{flex:0 0 auto;white-space:nowrap;padding:10px 12px;font-size:11px;min-height:42px}
+ .nav .ico{width:auto}
+ main{padding:17px 18px 38px}
+ .pick-row,.deck-row,.history-row{grid-template-columns:1fr auto}
+}
 </style>
 <link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#111a2b"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Cube Companion"><link rel="icon" type="image/svg+xml" href="icons/icon.svg"></head>
 <body>
