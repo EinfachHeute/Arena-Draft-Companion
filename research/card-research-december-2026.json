@@ -555,10 +555,10 @@
     "importedExistingNotes": 65,
     "importedArchetypeLinks": 81,
     "importedComboLinks": 42,
-    "independentNumericRatings": 160,
+    "independentNumericRatings": 208,
     "fullOracleVerification": 0,
-    "deepDraftAnalyses": 196,
-    "oracleReviewNeeded": 36,
+    "deepDraftAnalyses": 208,
+    "oracleReviewNeeded": 51,
     "whiteSection": {
       "total": 64,
       "independentRatings": 48,
@@ -578,6 +578,12 @@
       "independentRatings": 52,
       "analyses": 61,
       "oracleReviewNeeded": 10
+    },
+    "redSection": {
+      "total": 63,
+      "independentRatings": 48,
+      "analyses": 63,
+      "oracleReviewNeeded": 15
     }
   },
   "cards": [
@@ -7470,10 +7476,10 @@
     {
       "name": "Abrade",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -7485,19 +7491,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Flexibles Removal: trifft frühe Kreaturen und Artefakte"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Flexibles Removal: trifft frühe Kreaturen und Artefakte. Im Powered Cube ist die Reichweite begrenzt, aber die zwei Modi sorgen dafür, dass die Karte selten völlig tot ist. Gute Ergänzung, kein Premium-Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Ajani Unrelenting",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -7509,19 +7521,23 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Bonecrusher Giant",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.7,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -7533,19 +7549,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Zuverlässige Zwei-für-eins-Struktur: Stomp interagiert früh und der Körper bleibt als spätere Bedrohung"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Zuverlässige Zwei-für-eins-Struktur: Stomp interagiert früh und der Körper bleibt als spätere Bedrohung. Solide in Aggro und Midrange; im sehr schnellen Cube ist der Kreaturenkörper nicht immer effizient genug.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Bonehoard Dracosaur",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.6,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -7557,19 +7579,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Wenn er liegen bleibt, produziert er schnell Karten- und Boardvorteil"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Wenn er liegen bleibt, produziert er schnell Karten- und Boardvorteil. Der Fünf-Mana-Slot ist im Powered Cube allerdings umkämpft und die Karte stabilisiert nicht sofort gegen schnelle Starts. Starker Payoff, aber kein automatischer First Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Broadside Bombardiers",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -7581,19 +7609,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Sehr effizienter Aggro-Payoff: macht aus überschüssigen Kreaturen und Tokens direkten Schaden und kann Blocker aus dem Weg räumen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Sehr effizienter Aggro-Payoff: macht aus überschüssigen Kreaturen und Tokens direkten Schaden und kann Blocker aus dem Weg räumen. Besonders gut mit billigen Kreaturen, Token-Erzeugern und Opfermaterial; braucht ein Board, um maximal zu glänzen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Burst Lightning",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -7605,19 +7639,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Günstige Interaktion, die früh Tempo hält und später durch Kicker relevant bleibt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Günstige Interaktion, die früh Tempo hält und später durch Kicker relevant bleibt. Gute Kurvenkarte für Aggro und brauchbares Removal für fast jedes rote Deck; die vier Schadenspunkte reichen im Powered Cube nicht gegen alle großen Kreaturen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Captain James T. Kirk",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -7640,10 +7680,12 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
       "sourceIds": [
         "WIZ-DEC26",
         "VICE-DEC26"
@@ -7660,10 +7702,10 @@
     {
       "name": "Chain Lightning",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -7675,19 +7717,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Sehr effizienter Ein-Mana-Schaden und damit wichtig für rote Aggro-Decks"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Sehr effizienter Ein-Mana-Schaden und damit wichtig für rote Aggro-Decks. Trifft frühe Kreaturen oder geht direkt auf den Gegner. Die Rückkopierbarkeit kann im Austausch relevant werden, ändert aber nichts daran, dass es primär ein Tempo-Pick ist.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Chandra, Torch of Defiance",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -7699,19 +7747,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Mehrere Modi machen Chandra zu einem eigenständigen Value- und Removal-Paket: Karten-/Mana-Vorteil, Schaden und ein starkes Ultimate"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Mehrere Modi machen Chandra zu einem eigenständigen Value- und Removal-Paket: Karten-/Mana-Vorteil, Schaden und ein starkes Ultimate. Vier Mana und fehlender unmittelbarer Schutz sind die Schwächen; in Midrange und Control deutlich besser als in sehr niedriger Kurve.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Cori-Steel Cutter",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.9,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -7723,19 +7777,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kann in einem spells-lastigen Deck wiederholt Druck und zusätzliche Körper erzeugen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kann in einem spells-lastigen Deck wiederholt Druck und zusätzliche Körper erzeugen. Besonders attraktiv mit billigen Cantrips und Interaktion; ohne genügend Nichtkreatur-Zauber bleibt die Karte deutlich fairer. Archetyp-Pick statt universeller Premiumkarte.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Death-Greeter's Champion",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -7758,12 +7818,16 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Wizards hebt frühere hohe Cube-Winrates und die Rückkehr der Karte ausdrücklich hervor"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Wizards hebt frühere hohe Cube-Winrates und die Rückkehr der Karte ausdrücklich hervor. Eine aggressive Kreatur, die in den passenden Combat-Schritten zusätzlichen Druck aufbaut. Hoher Wert in Boros und anderen proaktiven Decks; weniger überzeugend, wenn das Deck nicht angreifen will.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
       ],
       "existingRole": "Aggro-Kreatur",
       "existingTags": [
@@ -7775,10 +7839,10 @@
     {
       "name": "Dragon's Rage Channeler",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -7790,34 +7854,44 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Günstiger Threat, der durch Nichtkreatur-Zauber schnell wächst und nebenbei den Friedhof füllt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Günstiger Threat, der durch Nichtkreatur-Zauber schnell wächst und nebenbei den Friedhof füllt. Braucht eine ausreichende Dichte an Spells und Fetchlands/Graveyard-Nutzung; ohne diese Unterstützung nur ein kleiner Angreifer.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Embereth Shieldbreaker",
       "section": "Red",
-      "researchStatus": "pending",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Emberwilde Captain",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -7829,19 +7903,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kann in Multiplayer-Formaten anders funktionieren; im normalen 1-gegen-1-Draft zählen vor allem die tatsächlichen Kampf- und Monarch-Effekte"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kann in Multiplayer-Formaten anders funktionieren; im normalen 1-gegen-1-Draft zählen vor allem die tatsächlichen Kampf- und Monarch-Effekte. Als Vier-Mana-Karte muss sie sofort Druck oder Kartenvorteil liefern. Vor einer präziseren Wertung Oracle-Text gegenprüfen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Etali, Primal Conqueror",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -7853,19 +7933,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein sehr starker Top-End-Payoff, der beim Eintritt sofort mehrere Karten aus den Bibliotheken ins Spiel bringen kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein sehr starker Top-End-Payoff, der beim Eintritt sofort mehrere Karten aus den Bibliotheken ins Spiel bringen kann. Reanimator, Sneak Attack und Through the Breach erhöhen den Wert deutlich. Für faire Ramp-Decks ist die hohe Manakurve der größte Nachteil.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Fable of the Mirror-Breaker",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -7877,19 +7963,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Außergewöhnlich flexible Drei-Mana-Engine: produziert einen Körper und Treasure, filtert anschließend die Hand und kann später Kreaturen kopieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Außergewöhnlich flexible Drei-Mana-Engine: produziert einen Körper und Treasure, filtert anschließend die Hand und kann später Kreaturen kopieren. Unterstützt Aggro, Midrange, Reanimator und Spells zugleich. Sehr hoher Pick, weil sie wenig spezifische Unterstützung verlangt.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Faithless Looting",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -7901,19 +7993,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Günstige Handfilterung, die Reanimator-Ziele in den Friedhof bringt und Spells-Decks konsistenter macht"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Günstige Handfilterung, die Reanimator-Ziele in den Friedhof bringt und Spells-Decks konsistenter macht. Kartennachteil ist real; die Karte ist nur stark, wenn Abwurf und Friedhof aktiv genutzt werden oder die Auswahl dringend gebraucht wird.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Fear of Missing Out",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -7925,19 +8023,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kann durch Looting und wiederholte Combat-Schritte aggressiven Druck erzeugen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kann durch Looting und wiederholte Combat-Schritte aggressiven Druck erzeugen. Gute Synergie mit Friedhof-Füllung und Karten, die vom Abwerfen profitieren. Als eigenständige Karte ist sie weniger verlässlich als Premium-Aggro-Drops.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Fiery Confluence",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -7949,19 +8053,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Flexibler Vier-Mana-Sweeper bzw"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Flexibler Vier-Mana-Sweeper bzw. Value-Spell: kann kleine Kreaturen beseitigen, Artefakte treffen oder den Gegner unter Druck setzen. Stark gegen go-wide und Artefakt-Boards, aber vier Mana und die Wahl der Modi machen sie matchupabhängig.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Flame Slash",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -7973,19 +8083,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Sehr effizient gegen viele Kreaturen am Boden und damit gutes Tempo-Removal"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Sehr effizient gegen viele Kreaturen am Boden und damit gutes Tempo-Removal. Trifft keine Spieler und keine fliegenden Kreaturen; im Powered Cube bleiben große Kreaturen oberhalb der Schadensgrenze ein Problem.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Flametongue Kavu",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -7997,19 +8113,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Vier-Mana-Kreatur mit eingebautem Kreaturen-Removal"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Vier-Mana-Kreatur mit eingebautem Kreaturen-Removal. Gut, wenn ein relevantes Ziel vorhanden ist, aber anfällig für leere Boards und zu teuer gegenüber effizienteren Antworten. Solider Midrange-Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Flashback",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8021,10 +8143,12 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
       "sourceIds": [
         "WIZ-DEC26"
       ],
@@ -8039,10 +8163,10 @@
     {
       "name": "Fury",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8054,19 +8178,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kostenlose Interaktion kann gegen schnelle Starts enorm viel Tempo retten; alternativ ist Fury ein solider Körper"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kostenlose Interaktion kann gegen schnelle Starts enorm viel Tempo retten; alternativ ist Fury ein solider Körper. Besonders stark in Decks mit genug roten Karten zum Exilieren und in Blink-/Reanimator-Kontexten. Der Kartentausch beim Evoke ist der Preis.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Galvanic Blast",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8078,34 +8208,44 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Sehr günstiges Removal, dessen Stärke von der Artefaktdichte abhängt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Sehr günstiges Removal, dessen Stärke von der Artefaktdichte abhängt. In einem Artefaktdeck kann es effizienter als gewöhnlicher Ein-Mana-Schaden werden; ohne Metalcraft bleibt die Reichweite begrenzt.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Galvanic Discharge",
       "section": "Red",
-      "researchStatus": "pending",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Generous Plunderer",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8117,19 +8257,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kann den Gegner unter Druck setzen und zusätzliche Ressourcen erzeugen, verlangt dafür aber einen Combat-Schritt und eine passende Board-Situation"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kann den Gegner unter Druck setzen und zusätzliche Ressourcen erzeugen, verlangt dafür aber einen Combat-Schritt und eine passende Board-Situation. Besser in proaktiven Decks als in reaktiven Kontrolllisten.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Glorybringer",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.3,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8141,19 +8287,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fliegender Fünf-Mana-Finisher, der beim Angriff kleinere Kreaturen beseitigen kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fliegender Fünf-Mana-Finisher, der beim Angriff kleinere Kreaturen beseitigen kann. Solider Druck und gute Board-Interaktion, aber im Cube mit vielen billigeren Antworten und explosiveren Fünf-Drops nicht überragend.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Goldspan Dragon",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8165,19 +8317,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fliegend, schnell und mit Treasure-Mana ein starker Tempo- und Mana-Payoff"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fliegend, schnell und mit Treasure-Mana ein starker Tempo- und Mana-Payoff. Besonders gut, wenn das zusätzliche Mana sofort in weitere Spells umgesetzt wird. Fünf Mana und Removal-Anfälligkeit begrenzen die Verlässlichkeit.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Grim Lavamancer",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8189,19 +8347,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Wiederholbare Schadensquelle für lange Spiele und gegen kleine Kreaturen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Wiederholbare Schadensquelle für lange Spiele und gegen kleine Kreaturen. Benötigt einen gefüllten Friedhof und konkurriert dort mit Breach/Reanimator-Ressourcen. Gute Rolle in Aggro, aber nicht jeder rote Draft kann ihn ausnutzen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Gut, True Soul Zealot",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8213,49 +8377,63 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kann aus angreifenden oder entbehrlichen Kreaturen zusätzliche Bedrohungen machen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kann aus angreifenden oder entbehrlichen Kreaturen zusätzliche Bedrohungen machen. Besonders interessant mit Tokens und Opfermaterial; ohne verlässliche Futterquelle ist die Karte weniger effizient. Synergie-Pick mit eigenständigem Potenzial.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Inti, Seneschal of the Sun",
       "section": "Red",
-      "researchStatus": "pending",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Ivora, Insatiable Heir",
       "section": "Red",
-      "researchStatus": "pending",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Kellan, Planar Trailblazer",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.6,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8267,19 +8445,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Früher Drop, der im langen Spiel weiter wachsen und zusätzliche Fähigkeiten freischalten kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Früher Drop, der im langen Spiel weiter wachsen und zusätzliche Fähigkeiten freischalten kann. Passt gut in Aggro, weil er früh Druck macht und später Mana verwertet. Die Aufwertung kostet Zeit und Ressourcen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Laelia, the Blade Reforged",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.4,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8291,34 +8475,44 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Wächst schnell durch Angriffe und impulsives Exilieren und kann Karten in Schaden umwandeln"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Wächst schnell durch Angriffe und impulsives Exilieren und kann Karten in Schaden umwandeln. Sehr stark in aggressiven Decks mit billiger Kurve und zusätzlichen Exil-Effekten. Muss angreifen können, um den vollen Wert zu erreichen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Legion Extruder",
       "section": "Red",
-      "researchStatus": "pending",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Lightning Bolt",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.4,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8341,19 +8535,25 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Einer der effizientesten roten Ein-Mana-Zauber: entfernt viele frühe Kreaturen oder beendet Spiele direkt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Einer der effizientesten roten Ein-Mana-Zauber: entfernt viele frühe Kreaturen oder beendet Spiele direkt. Flexibel, billig und in fast jedem roten Deck willkommen. Im Powered Cube reicht drei Schaden nicht gegen jedes relevante Ziel.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Lutri, the Spellchaser",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.9,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8365,19 +8565,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Der Companion-Vorteil ist im Singleton-Cube nicht automatisch verfügbar; als normale Karte hängt Lutri stark von Instant-/Sorcery-Dichte und einem sinnvollen Ziel ab"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Der Companion-Vorteil ist im Singleton-Cube nicht automatisch verfügbar; als normale Karte hängt Lutri stark von Instant-/Sorcery-Dichte und einem sinnvollen Ziel ab. Potenziell hoher Value, aber nicht ohne Deckbau-Anforderungen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Magda, Brazen Outlaw",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8389,19 +8595,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Erzeugt bei passenden Zwergen Treasure und kann diese später in Artefakte oder Drachen umwandeln"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Erzeugt bei passenden Zwergen Treasure und kann diese später in Artefakte oder Drachen umwandeln. Im aktuellen Pool ist die Dwarf-Dichte begrenzt; daher eher ein Synergie-Pick als eine universelle rote Zweier-Kreatur.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Manamorphose",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8413,34 +8625,44 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ersetzt sich selbst und fixiert Mana, kann Spells-Ketten und Breach unterstützen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ersetzt sich selbst und fixiert Mana, kann Spells-Ketten und Breach unterstützen. Ohne Storm-/Spellcount- oder Farbfixing-Bedarf ist der Effekt klein und der Pick weniger wertvoll als echte Interaktion oder Bedrohungen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Mine Collapse",
       "section": "Red",
-      "researchStatus": "pending",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Oliphaunt",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8452,19 +8674,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Als Landcycling-Fix früh verlässlich, später ein großer Körper für Ramp oder Reanimator"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Als Landcycling-Fix früh verlässlich, später ein großer Körper für Ramp oder Reanimator. Die Flexibilität ist nützlich, aber der Kreaturenmodus ist teuer und der Landmodus kostet Tempo.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Overlord of the Boilerbilges",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8476,19 +8704,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein teurer roter Top-End-Spell, dessen Wert von der Stabilisierung und dem unmittelbaren Schaden abhängt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein teurer roter Top-End-Spell, dessen Wert von der Stabilisierung und dem unmittelbaren Schaden abhängt. In Ramp oder Cheat-Decks interessanter als in klassischer Aggro; genaue Rolle hängt stark von der geplanten Kurve ab.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Overwhelming Surge",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8500,19 +8734,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein situativer Combat-Payoff, der ein breites Board voraussetzt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein situativer Combat-Payoff, der ein breites Board voraussetzt. In go-wide-Decks kann er Spiele beenden, ist aber ohne Kreaturen wenig wert und daher kein früher universeller Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Pyrite Spellbomb",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.6,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8524,19 +8764,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Artefakt-Slot mit kleinem Schadensmodus und der Möglichkeit, sich für eine Karte zu opfern"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Artefakt-Slot mit kleinem Schadensmodus und der Möglichkeit, sich für eine Karte zu opfern. Nützlich für Artefakt-Synergien und als flexibler Füller, aber die Schadenshöhe ist im Powered Cube gering.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Pyrogoyf",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.6,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8548,34 +8794,44 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Großer Druckmacher, der im passenden Kreaturen-/Friedhofsdeck schnell wächst und zusätzlichen Schaden erzeugen kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Großer Druckmacher, der im passenden Kreaturen-/Friedhofsdeck schnell wächst und zusätzlichen Schaden erzeugen kann. Besonders stark mit vielen Kreaturentypen, Selbstmill und Reanimator-Unterstützung; ohne Futter bleibt er weniger beeindruckend.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Pyrokinesis",
       "section": "Red",
-      "researchStatus": "pending",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Ragavan, Nimble Pilferer",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 9.1,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8598,34 +8854,44 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Extrem starker Ein-Mana-Start: erzeugt Treasure, kann gegnerische Karten stehlen und zwingt sofort zu einer Antwort"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Extrem starker Ein-Mana-Start: erzeugt Treasure, kann gegnerische Karten stehlen und zwingt sofort zu einer Antwort. Besonders gut auf dem Play und in Tempo-/Aggro-Decks. Ein Premium-Pick, obwohl Blocker und günstiges Removal ihn aufhalten können.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Samut, Hazoret's Champion",
       "section": "Red",
-      "researchStatus": "pending",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Screaming Nemesis",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8637,19 +8903,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Aggressiver Körper mit relevantem Schadens- und Lebenspunkte-Druck, der gegnerische Lifegain-Pläne einschränken kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Aggressiver Körper mit relevantem Schadens- und Lebenspunkte-Druck, der gegnerische Lifegain-Pläne einschränken kann. Passt in rote Aggro-Decks; die genaue Bewertung hängt davon ab, wie leicht sie im Combat Schaden durchbringt.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Sear",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8661,19 +8933,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Günstige rote Interaktion mit gutem Tempo, aber begrenzter Reichweite gegenüber den größten Cube-Kreaturen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Günstige rote Interaktion mit gutem Tempo, aber begrenzter Reichweite gegenüber den größten Cube-Kreaturen. Solide, wenn das Deck frühe Kreaturen beantworten muss; kein Grund, Removal-Dichte übermäßig zu stapeln.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Seasoned Pyromancer",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8685,19 +8963,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Handfilterung plus zusätzliche Kreaturen machen die Karte zu einem guten Midrange- und Friedhofs-Payoff"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Handfilterung plus zusätzliche Kreaturen machen die Karte zu einem guten Midrange- und Friedhofs-Payoff. Besonders nützlich, wenn abgeworfene Karten im Friedhof etwas leisten. Drei Mana und Kartenauswahl statt echter Kartenzieh-Vorteil begrenzen sie.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Smaug the Magnificent",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8709,19 +8993,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein thematisch und mechanisch spezieller Top-End-Körper, dessen Treasure-Erzeugung in Ramp- und Artefaktstrategien relevant sein kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein thematisch und mechanisch spezieller Top-End-Körper, dessen Treasure-Erzeugung in Ramp- und Artefaktstrategien relevant sein kann. Ohne verifizierten Kartentext bleibt die Einschätzung vorläufig; vor finaler Note Oracle prüfen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Sneak Attack",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8744,12 +9034,16 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Ein starker Cheat-Enabler, der große Kreaturen aus der Hand sofort angreifen lässt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Ein starker Cheat-Enabler, der große Kreaturen aus der Hand sofort angreifen lässt. Etali, Atraxa und andere große Ziele erhöhen das Ceiling. Benötigt jedoch sowohl ein passendes Ziel als auch genügend Mana; ohne Kreaturen kann die Karte wirkungslos bleiben.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
       ],
       "existingRole": "Cheaty-Enabler",
       "existingTags": [
@@ -8761,25 +9055,29 @@
     {
       "name": "Stingcaster Mage",
       "section": "Red",
-      "researchStatus": "pending",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Suplex",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8791,19 +9089,23 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Tersa Lightshatter",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8815,19 +9117,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kann als aggressiver Threat und Handfilter in roten Spells-/Graveyard-Decks funktionieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kann als aggressiver Threat und Handfilter in roten Spells-/Graveyard-Decks funktionieren. Der Wert hängt von der Fähigkeit ab, wiederholt Karten zu looten und daraus echten Vorteil zu machen; eher Synergie- als universeller Premium-Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "The Naked Time",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8850,10 +9158,12 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
       "sourceIds": [
         "WIZ-DEC26",
         "VICE-DEC26"
@@ -8870,10 +9180,10 @@
     {
       "name": "The Wrath of Khan",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8896,10 +9206,12 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
       "sourceIds": [
         "WIZ-DEC26",
         "VICE-DEC26"
@@ -8916,10 +9228,10 @@
     {
       "name": "Through the Breach",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.6,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8942,19 +9254,25 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Ermöglicht einen explosiven Angriff mit einer großen Kreatur aus der Hand und kann Spiele sofort drehen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ermöglicht einen explosiven Angriff mit einer großen Kreatur aus der Hand und kann Spiele sofort drehen. Ähnlich wie Sneak Attack ist sie abhängig von passenden Zielen und Timing; als einzelner Fünf-Mana-Spell ohne Payoff ein Risiko.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Underworld Breach",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 9.2,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -8966,7 +9284,9 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Eine der zentralen Combo-Engines des Cubes"
+      ],
       "synergies": [
         {
           "name": "Underworld Breach + Brain Freeze + Lion's Eye Diamond",
@@ -8980,9 +9300,11 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Eine der zentralen Combo-Engines des Cubes. Mit Brain Freeze und Lion's Eye Diamond kann sie laut Wizards eine sofortige Schleife ermöglichen; auch ohne vollständige Combo verwertet sie billige Spells aus dem Friedhof. Sehr hoher Pick, wenn das Deck Friedhof und Zauber effizient füllt.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
       ],
       "existingRole": "Graveyard-/Spells-Engine",
       "existingTags": [
@@ -8995,10 +9317,10 @@
     {
       "name": "Unholy Heat",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -9010,19 +9332,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein-Mana-Removal mit sehr hoher Reichweite, sobald Delirium aktiv ist"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein-Mana-Removal mit sehr hoher Reichweite, sobald Delirium aktiv ist. Besonders gut mit Fetchlands, Cantrips und Selbstmill; ohne Delirium nur begrenzte Schadenshöhe. Im passenden Deck Premium-Interaktion.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Wheel of Fortune",
       "section": "Red",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -9045,7 +9373,9 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Ein massiver Draw-seven-Effekt, der schwache Hände auffüllt und Combo-Decks neu aufstellt"
+      ],
       "synergies": [
         {
           "name": "Wheel of Fortune + Hullbreacher",
@@ -9079,9 +9409,11 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Ein massiver Draw-seven-Effekt, der schwache Hände auffüllt und Combo-Decks neu aufstellt. Mit Hullbreacher oder Sheoldred kann er laut Wizards zum asymmetrischen Game-Changer werden; ohne solche Synergien hilft er auch dem Gegner und braucht Timing.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
       ],
       "existingRole": "Draw-Engine / Combo-Control-Enabler",
       "existingTags": [
@@ -9094,17 +9426,23 @@
     {
       "name": "Zealous Conscripts",
       "section": "Red",
-      "researchStatus": "pending",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kann beim Eintritt eine gegnerische bleibende Karte vorübergehend übernehmen und damit Tempo oder einen überraschenden Kill ermöglichen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kann beim Eintritt eine gegnerische bleibende Karte vorübergehend übernehmen und damit Tempo oder einen überraschenden Kill ermöglichen. Besonders stark mit Blink, Reanimation oder Kopier-Effekten; fünf Mana ist im Powered Cube ein echter Preis.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Badgermole Cub",
