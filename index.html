@@ -675,18 +675,18 @@ let communityUser = null;
 let communityBusy = false;
 
 function communityStatus(message){const el=$('authStatus');if(el)el.textContent=message;}
-async async function ensureCommunityProfile(user){
+async function ensureCommunityProfile(user){
  if(!sb||!user)return;
  const preferred=(ACX.profile.name||'').trim().replace(/[^\p{L}\p{N}_ -]/gu,'').slice(0,14);
  const username=(preferred||'Spieler')+'-'+user.id.slice(0,5);
- const {error}=await sb.from('profiles').upsert({id:user.id,username},{onConflict:'id',ignoreDuplicates:true});
+ const {error}=await sb.from('profiles').upsert({id:user.id,username},{onConflict:'id'});
  if(error)console.warn('Profil konnte nicht angelegt werden:',error.message);
 }
 async function refreshCommunityAuth(){
  if(!sb){communityStatus('Supabase konnte nicht geladen werden. Bitte Seite neu laden.');return;}
  const {data:{session}}=await sb.auth.getSession();
  communityUser=session?.user||null;
- if(communityUser){await ensureCommunityProfile(communityUser);communityStatus('Community angemeldet. Spielername: '+(ACX.profile.name||communityUser.email?.split('@')[0]||'Spieler'));}
+ if(communityUser){await ensureCommunityProfile(communityUser);communityStatus('Community angemeldet. Spielername: '+(ACX.profile.name||('Spieler-'+communityUser.id.slice(0,5))));}
  else communityStatus('Nicht angemeldet. Registrierung oder Login für Bewertungen und Kommentare erforderlich.');
 }
 $('registerAccount')?.addEventListener('click',async()=>{
@@ -737,7 +737,7 @@ async function loadCommunityCard(cardName){
  const commentsHtml=(comments||[]).map(c=>'<div class="community-comment"><div class="community-comment-head"><strong>'+esc(profileMap[c.user_id]||'Spieler')+'</strong><span class="muted">'+new Date(c.created_at).toLocaleDateString('de-DE')+'</span></div><div>'+esc(c.content)+'</div></div>').join('');
  const form=communityUser
  ? '<div class="community-form"><label class="muted" for="communityScore">Deine Bewertung (1–10)</label><div class="row-actions"><select id="communityScore" class="field" style="max-width:110px">'+Array.from({length:10},(_,i)=>'<option value="'+(i+1)+'" '+(Number(myRating)===i+1?'selected':'')+'>'+(i+1)+'/10</option>').join('')+'</select><button class="btn primary small" id="saveCommunityRating">Bewertung speichern</button></div><label class="muted" for="communityComment" style="display:block;margin-top:12px">Dein Kommentar</label><textarea id="communityComment" class="note-area" maxlength="1000" placeholder="Was macht diese Karte im Cube stark oder schwach?"></textarea><button class="btn small ghost" id="postCommunityComment" style="margin-top:8px">Kommentar veröffentlichen</button><div class="muted" id="communityActionStatus" style="margin-top:8px;font-size:11px"></div></div>'
- : '<p class="muted">Melde dich im Bereich „Account & Discord“ an, um eine Bewertung abzugeben oder zu kommentieren.</p>';
+ : '<p class="muted">Melde dich im Bereich „Community-Konto“ an, um eine Bewertung abzugeben oder zu kommentieren.</p>';
  host.innerHTML='<div class="community-score"><strong>'+average+'</strong><span class="muted">Durchschnitt aus '+scores.length+' Stimmen</span></div>'+form+'<div class="community-comments"><h4>Spieler-Kommentare</h4>'+(commentsHtml||'<p class="muted">Noch keine Kommentare zu dieser Karte.</p>')+'</div>';
  $('saveCommunityRating')?.addEventListener('click',async()=>{
   const score=Number($('communityScore').value),status=$('communityActionStatus');
