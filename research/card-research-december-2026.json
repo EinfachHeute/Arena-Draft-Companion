@@ -555,10 +555,10 @@
     "importedExistingNotes": 65,
     "importedArchetypeLinks": 81,
     "importedComboLinks": 42,
-    "independentNumericRatings": 446,
+    "independentNumericRatings": 456,
     "fullOracleVerification": 0,
-    "deepDraftAnalyses": 446,
-    "oracleReviewNeeded": 93,
+    "deepDraftAnalyses": 456,
+    "oracleReviewNeeded": 83,
     "whiteSection": {
       "total": 64,
       "independentRatings": 48,
@@ -3281,10 +3281,10 @@
     {
       "name": "Emeritus of Ideation",
       "section": "Blue",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3297,15 +3297,16 @@
       ],
       "archetypes": [],
       "roles": [
-        "Neue Karte; Oracle-Text prüfen"
+        "Vier-Mana-5/5 mit Flying und Ward {2}; kommt vorbereitet ins Spiel"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Die genaue Fähigkeit und Manakurve sind vor einer unabhängigen Pickbewertung zu verifizieren. Bis dahin nur als noch offene blaue Karte geführt.",
+      "analysis": "Vier-Mana-5/5 mit Flying und Ward {2}; kommt vorbereitet ins Spiel. Beim Angriff kannst du acht Karten aus deinem Friedhof ins Exil schicken, um sie erneut vorzubereiten. Die Rückseite ist Ancestral Recall, also ein extrem starker Kartenzauber, wenn die Transformation gelingt. Hoher Ceiling, aber acht Karten im Friedhof und ein erfolgreicher Angriff sind anspruchsvoll.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
-        "UNTAPPED-DEC26"
+        "UNTAPPED-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -3516,10 +3517,10 @@
     {
       "name": "Flitterwing Nuisance",
       "section": "Blue",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3532,15 +3533,16 @@
       ],
       "archetypes": [],
       "roles": [
-        "Neue Karte; Oracle-Text prüfen"
+        "Ein-Mana-2/2 mit Flying, kommt aber mit einer -1/-1-Marke ins Spiel"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Für eine Cube-Bewertung sind Kosten, Kartentyp, Evasion und mögliche Synergien entscheidend. Diese Details sind hier noch nicht zuverlässig genug bestätigt; kein erfundener Score.",
+      "analysis": "Ein-Mana-2/2 mit Flying, kommt aber mit einer -1/-1-Marke ins Spiel. Für {2}{U} entfernst du eine Marke; danach ziehst du in diesem Zug eine Karte für jede Kreatur, die einem Spieler oder Planeswalker Kampfschaden zufügt. Evasiver Tempo-Baustein mit starkem Draw-Potenzial, aber die Aktivierung ist teuer und verlangt Angriffe.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
-        "UNTAPPED-DEC26"
+        "UNTAPPED-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -5601,10 +5603,10 @@
     {
       "name": "Black Widow, Super Spy",
       "section": "Black",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -5617,15 +5619,16 @@
       ],
       "archetypes": [],
       "roles": [
-        "Neue Karte; Oracle-Text verifizieren"
+        "2/1 für zwei Mana mit Menace"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Für eine belastbare Bewertung fehlen bestätigte Kosten, Kartentyp und Fähigkeit. Keine Note aus Namensassoziation oder einer fremden Tierliste ableiten.",
+      "analysis": "2/1 für zwei Mana mit Menace. Wenn sie einem Spieler Kampfschaden zufügt, exiliert dieser Karten von der Bibliothek bis zur ersten Nichtlandkarte. Du entscheidest dann: Black Widow bekommt eine +1/+1-Marke oder du darfst die Karte in diesem Zug wirken. Das ist ein starker Tempo-Payoff für evasive Aggro-/Dimir-Decks, aber sie muss durchkommen und bleibt fragil.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
-        "UNTAPPED-DEC26"
+        "UNTAPPED-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -5770,10 +5773,10 @@
     {
       "name": "Cecil, Dark Knight",
       "section": "Black",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.6,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -5786,15 +5789,16 @@
       ],
       "archetypes": [],
       "roles": [
-        "Neue Karte; Oracle-Text verifizieren"
+        "2/3 für zwei Mana mit Deathtouch"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Die Karte ist im aktuellen Cube enthalten, aber ihre genaue Rolle im Draft muss anhand des Oracle-Texts geprüft werden. Score bleibt bis dahin offen.",
+      "analysis": "2/3 für zwei Mana mit Deathtouch. Wenn Cecil Schaden zufügt, verlierst du entsprechend viele Lebenspunkte; bei höchstens der Hälfte deiner Startlebenspunkte enttappt er und transformiert in einen 4/4-Lifelink-Paladin. Beim Angriff gibt er den anderen Angreifern Indestructible. Aggressiver Zweier-Drop mit hohem Combat-Potenzial, aber der Selbstschaden kann riskant sein.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
-        "UNTAPPED-DEC26"
+        "UNTAPPED-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -5939,10 +5943,10 @@
     {
       "name": "Crabomination",
       "section": "Black",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 6.9,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -5955,15 +5959,16 @@
       ],
       "archetypes": [],
       "roles": [
-        "Oracle-Text und Manakurve prüfen"
+        "6-Mana-5/5 mit Emerge from artifact: Du kannst sie wirken, indem du ein Artefakt opferst und die Kosten um dessen Manawert reduzierst"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Die Karte kann je nach Kosten und ETB-/Combat-Text eine andere Rolle einnehmen. Ohne verifizierten Text keine eigene Picknote.",
+      "analysis": "6-Mana-5/5 mit Emerge from artifact: Du kannst sie wirken, indem du ein Artefakt opferst und die Kosten um dessen Manawert reduzierst. Beim Eintritt exiliert ein Gegner eine zufällige Karte aus Bibliothek, Friedhof und Hand; du darfst eine davon kostenlos wirken. Der Effekt ist swingy und stark mit Artefakt-Futter, aber sechs Mana und Zufall begrenzen die Verlässlichkeit.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
-        "UNTAPPED-DEC26"
+        "UNTAPPED-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -6254,10 +6259,10 @@
     {
       "name": "Elegy Acolyte",
       "section": "Black",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6270,15 +6275,16 @@
       ],
       "archetypes": [],
       "roles": [
-        "Oracle-Text und aktuelle Daten prüfen"
+        "Vier-Mana-Kreatur mit Lifelink"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Externe Community-Kommentare erwähnen die Karte als möglichen starken schwarzen Midrange-Baustein, aber für eine unabhängige Bewertung müssen Manakosten und genaue Fähigkeit verifiziert werden.",
+      "analysis": "Vier-Mana-Kreatur mit Lifelink. Wenn eine oder mehrere deiner Kreaturen einem Spieler Kampfschaden zufügen, ziehst du eine Karte und verlierst ein Leben. Am Ende deines Zuges erzeugt sie außerdem einen 2/2-Robot, wenn in diesem Zug ein Nichtland-Permanent das Spielfeld verlassen hat oder ein Spell gewarpt wurde. Gute Value-Karte für Board- und Interaktionsdecks, aber braucht Combat-Schaden und kostet vier Mana.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
-        "UNTAPPED-DEC26"
+        "UNTAPPED-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -6627,10 +6633,10 @@
     {
       "name": "Lich's Relic",
       "section": "Black",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6643,15 +6649,16 @@
       ],
       "archetypes": [],
       "roles": [
-        "Oracle-Text verifizieren"
+        "Schwarzes Ein-Mana-Artefakt-Equipment"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Der genaue Kartentext und die Draftrolle sind noch nicht ausreichend bestätigt. Keine Bewertung allein aus der Namensähnlichkeit oder einem externen Tier ableiten.",
+      "analysis": "Schwarzes Ein-Mana-Artefakt-Equipment. Beim Eintritt kannst du zwei Mana bezahlen, um für jeden Gegner bis zu eine Kreatur oder einen Planeswalker zu zerstören. Ausgerüstete Kreatur erhält +2/+1; Equip kostet zwei. Als Removal plus späteres Equipment flexibel, aber insgesamt drei Mana für den Removal-Modus.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
-        "UNTAPPED-DEC26"
+        "UNTAPPED-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -6721,10 +6728,10 @@
     {
       "name": "Moonshadow",
       "section": "Black",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 6.9,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6737,15 +6744,16 @@
       ],
       "archetypes": [],
       "roles": [
-        "Oracle-Text verifizieren"
+        "1-Mana-7/7 mit Menace, kommt aber mit sechs -1/-1-Marken ins Spiel"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Die Karte benötigt eine Textprüfung, bevor Stärke, Kurvenplatz und Synergie bewertet werden können.",
+      "analysis": "1-Mana-7/7 mit Menace, kommt aber mit sechs -1/-1-Marken ins Spiel. Immer wenn eine oder mehrere permanente Karten in einen Friedhof gelegt werden, solange Moonshadow noch Marken hat, entfernst du eine Marke. Mit Fetchlands, Selbstmill, Opfer-Effekten und normalen Trades kann sie schnell wachsen; ohne Friedhofsaktivität bleibt sie klein.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
-        "UNTAPPED-DEC26"
+        "UNTAPPED-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -7035,10 +7043,10 @@
     {
       "name": "Salt Vampire",
       "section": "Black",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -7051,16 +7059,17 @@
       ],
       "archetypes": [],
       "roles": [
-        "Neue Karte; Oracle-Text verifizieren"
+        "2/2 mit Lifelink für zwei Mana"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Ohne verifizierte Oracle-Fassung lässt sich nicht sicher sagen, ob die Karte Removal, Value, Aggro oder Combo unterstützt. Score bleibt offen.",
+      "analysis": "2/2 mit Lifelink für zwei Mana. Beim Eintritt siehst du die Hand eines Gegners und kannst eine Nichtlandkarte daraus ins Exil schicken; der Gegner zieht anschließend eine Karte. Das ist keine klassische Handzerstörung, sondern tauscht eine ausgewählte Karte gegen einen zufälligen Nachzug. Gute Information und Störung auf einem stabilisierenden Körper.",
       "sourceIds": [
         "WIZ-DEC26",
         "VICE-DEC26",
         "SIMON-DEC26",
-        "UNTAPPED-DEC26"
+        "UNTAPPED-DEC26",
+        "CARD-ORACLE-DEC26"
       ],
       "existingRole": "Günstige Störung mit Druck",
       "existingTags": [
@@ -7199,10 +7208,10 @@
     {
       "name": "Super Shredder",
       "section": "Black",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -7215,15 +7224,16 @@
       ],
       "archetypes": [],
       "roles": [
-        "Neue Karte; Oracle-Text verifizieren"
+        "1/1 mit Menace für zwei Mana"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Die genaue Fähigkeit und Manakurve müssen vor einer Draftnote geprüft werden. Ich trage keine spekulative Bewertung ein.",
+      "analysis": "1/1 mit Menace für zwei Mana. Immer wenn ein anderes Permanent das Spielfeld verlässt, erhält Super Shredder eine +1/+1-Marke. Das skaliert mit Fetchlands, Removal, Tokens und Opfer-Effekten; ohne viele Permanent-Wechsel ist der Startkörper schwach.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
-        "UNTAPPED-DEC26"
+        "UNTAPPED-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
