@@ -555,10 +555,10 @@
     "importedExistingNotes": 65,
     "importedArchetypeLinks": 81,
     "importedComboLinks": 42,
-    "independentNumericRatings": 492,
+    "independentNumericRatings": 499,
     "fullOracleVerification": 0,
-    "deepDraftAnalyses": 492,
-    "oracleReviewNeeded": 47,
+    "deepDraftAnalyses": 499,
+    "oracleReviewNeeded": 40,
     "whiteSection": {
       "total": 64,
       "independentRatings": 60,
@@ -569,9 +569,9 @@
     "historicalCardContext": 19,
     "blueSection": {
       "total": 71,
-      "independentRatings": 69,
+      "independentRatings": 71,
       "analyses": 71,
-      "oracleReviewNeeded": 2
+      "oracleReviewNeeded": 0
     },
     "blackSection": {
       "total": 62,
@@ -593,9 +593,9 @@
     },
     "artifactSection": {
       "total": 66,
-      "independentRatings": 58,
+      "independentRatings": 63,
       "analyses": 66,
-      "oracleReviewNeeded": 8
+      "oracleReviewNeeded": 3
     },
     "multicolorSection": {
       "total": 55,
@@ -4496,10 +4496,10 @@
     {
       "name": "Seasoned Cryomancer",
       "section": "Blue",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4512,15 +4512,16 @@
       ],
       "archetypes": [],
       "roles": [
-        "Neue Karte; Oracle-Text prüfen"
+        "Drei-Mana-2/2"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Die Karte ist neu beziehungsweise ungewöhnlich genug, dass ich Kosten und Fähigkeit vor einer Note verifizieren muss. Ich übernehme keine externe Stufe als eigenen Score.",
+      "analysis": "Drei-Mana-2/2. Beim Eintritt ziehst du zwei Karten und wirfst zwei ab; für jede auf diese Weise abgeworfene Nichtlandkarte kannst du eine Kreatur tappen und mit einer Betäubungsmarke versehen. Aus dem Friedhof kann sie für fünf Mana ins Exil geschickt werden, um erneut zwei Karten zu ziehen. Sehr guter Looting-/Tempo-Effekt, der zugleich später noch Kartenwert liefert.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
-        "UNTAPPED-DEC26"
+        "UNTAPPED-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -4640,10 +4641,10 @@
     {
       "name": "Sphinx of False Conclusions",
       "section": "Blue",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.6,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4656,15 +4657,16 @@
       ],
       "archetypes": [],
       "roles": [
-        "Oracle-Text und Deckrolle verifizieren"
+        "Vier-Mana-4/2 mit Flash und Flying"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Die Karte kann je nach Kosten und Trigger eine Value- oder Combo-Rolle haben. Ohne bestätigten Text wäre jede genaue Bewertung spekulativ.",
+      "analysis": "Vier-Mana-4/2 mit Flash und Flying. Beim Angriff zieht sie eine Karte und wirft eine ab; wenn sie stirbt und kein Token ist, entsteht eine Kopie als Token. Evasive Bedrohung mit Kartenfilterung und eingebauter Widerstandskraft gegen Removal. Der Körper ist fragil, aber Flash und der Death-Trigger machen sie zu einem guten Tempo-Payoff.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
-        "UNTAPPED-DEC26"
+        "UNTAPPED-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -11997,10 +11999,10 @@
     {
       "name": "Deep Space 9",
       "section": "Colorless / Artifacts",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12013,13 +12015,14 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Neun-Mana-Legendary-Artifact-Spacecraft"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Für diese Karte muss der vollständige Oracle-Text geprüft werden, bevor ihre Rolle und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "analysis": "Neun-Mana-Legendary-Artifact-Spacecraft. Beim Eintritt und zu Beginn jedes eigenen Upkeeps exiliert es die obersten vier Karten und bringt alle Permanent-Karten darunter direkt ins Spiel. Durch Stationieren mit Kreaturen kann es ab neun Ladungsmarken allen eigenen Kreaturen +3/+3 geben. Als fairer Neun-Drop langsam, aber ein sehr starkes Tinker-/Cheat-Ziel und eine echte Value-Engine.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -12147,20 +12150,21 @@
     {
       "name": "Ginger, Queen of Sweets",
       "section": "Colorless / Artifacts",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Sechs-Mana-6/4-Artefaktkreatur, die beim Eintritt Monarch werden lässt"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Für diese Karte muss der vollständige Oracle-Text geprüft werden, bevor ihre Rolle und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "analysis": "Sechs-Mana-6/4-Artefaktkreatur, die beim Eintritt Monarch werden lässt. Solange du Monarch bist, erzeugt sie zu Beginn jedes Upkeeps einen Gingerbrute-Token; außerdem kann sie sich für sechs Lebenspunkte opfern. Wiederholte Token- und Monarch-Value ist attraktiv, aber sechs Mana und die Abhängigkeit davon, Monarch zu bleiben, machen sie eher zu einem langsamen Artifact-/Value-Payoff.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -12646,10 +12650,10 @@
     {
       "name": "Memnarch, the Warden",
       "section": "Colorless / Artifacts",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12662,13 +12666,14 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Zehn-Mana-8/9-Artefaktkreatur mit Indestructible"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Für diese Karte muss der vollständige Oracle-Text geprüft werden, bevor ihre Rolle und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "analysis": "Zehn-Mana-8/9-Artefaktkreatur mit Indestructible. Beim Eintritt erzeugt sie zwei 1/1-Myr-Artefaktkreaturen; bei jedem Angriff ziehst du für jedes eigene Artefakt eine Karte. Als fairer Zehn-Drop kaum realistisch, aber ein hervorragendes Tinker-/Reanimator-Ziel: sofort drei Körper und ein sehr großes, schwer zu entfernendes Value-Monster.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -13044,20 +13049,21 @@
     {
       "name": "Nexus of Becoming",
       "section": "Colorless / Artifacts",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.7,
+      "confidence": "high",
       "externalRatings": [],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Sechs-Mana-Artefakt"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Für diese Karte muss der vollständige Oracle-Text geprüft werden, bevor ihre Rolle und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "analysis": "Sechs-Mana-Artefakt. Zu Beginn des eigenen Combats ziehst du eine Karte und kannst danach eine Artefakt- oder Kreaturenkarte aus der Hand ins Exil schicken, um eine Kopie als 3/3-Golem-Artefaktkreatur zu erzeugen. Wiederholbarer Kartenvorteil plus Kopier-Engine; braucht jedoch hochwertige Handkarten und einen Zug bis zum ersten Trigger.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -13512,10 +13518,10 @@
     {
       "name": "Tezzeret, Cruel Captain",
       "section": "Colorless / Artifacts",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -13528,13 +13534,14 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Drei-Mana-Planeswalker mit vier Loyalität, der durch jedes eigene Artefakt beim Eintritt Loyalität erhält"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Für diese Karte muss der vollständige Oracle-Text geprüft werden, bevor ihre Rolle und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "analysis": "Drei-Mana-Planeswalker mit vier Loyalität, der durch jedes eigene Artefakt beim Eintritt Loyalität erhält. Die Null-Fähigkeit enttappt ein Artefakt oder eine Kreatur und legt bei Artefaktkreaturen eine +1/+1-Marke darauf; −3 sucht ein Artefakt mit Manawert höchstens eins. Sehr starker Artifact-Engine-Pick, der Sol Ring, Moxen und andere billige Artefakte findet und vorhandene Artefakte wiederverwertet.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
