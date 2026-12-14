@@ -555,10 +555,10 @@
     "importedExistingNotes": 65,
     "importedArchetypeLinks": 81,
     "importedComboLinks": 42,
-    "independentNumericRatings": 460,
+    "independentNumericRatings": 464,
     "fullOracleVerification": 0,
-    "deepDraftAnalyses": 460,
-    "oracleReviewNeeded": 79,
+    "deepDraftAnalyses": 464,
+    "oracleReviewNeeded": 75,
     "whiteSection": {
       "total": 64,
       "independentRatings": 48,
@@ -866,10 +866,10 @@
     {
       "name": "Captain Jean-Luc Picard",
       "section": "White",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.3,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -893,17 +893,18 @@
         }
       ],
       "roles": [
-        "Weißes Aggro-Werkzeug / Star Trek"
+        "Drei-Mana-2/3, der alle anderen Kreaturen +1/+1 gibt"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Wizards nennt Picard ausdrücklich als neues Werkzeug für weiße aggressive Decks; MTG Simon führt ihn in einer 7–0-Boros-Disruption-Liste. Für die endgültige Pick-Priorität fehlen hier noch verifizierter Kartentext und eine Einordnung seiner tatsächlichen Manakurve.",
+      "analysis": "Drei-Mana-2/3, der alle anderen Kreaturen +1/+1 gibt. Immer wenn du einen Kreaturen- oder Spacecraft-Zauber wirkst, erzeugt er zusätzlich einen 1/1-Offizier. Das ist ein klarer Go-wide-Payoff für weiße Aggro- und Token-Decks; ohne weitere Kreaturen bleibt der Effekt überschaubar.",
       "sourceIds": [
         "WIZ-DEC26",
         "VICE-DEC26",
         "SIMON-DEC26",
         "UNTAPPED-DEC26",
-        "LIMITEDGRADES-DEC26"
+        "LIMITEDGRADES-DEC26",
+        "CARD-ORACLE-DEC26"
       ],
       "existingRole": "Unterstützung für weißes Aggro",
       "existingTags": [
@@ -3833,10 +3834,10 @@
     {
       "name": "Loch Mare",
       "section": "Blue",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3849,15 +3850,16 @@
       ],
       "archetypes": [],
       "roles": [
-        "Oracle-Text und Rolle verifizieren"
+        "Zwei-Mana-Kreatur, die mit drei -1/-1-Marken ins Spiel kommt"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Der Name allein reicht nicht, um Kosten, Kartenvorteil und Deckrolle zu bestimmen. Vor einem eigenen Rating muss der Kartentext geprüft werden.",
+      "analysis": "Zwei-Mana-Kreatur, die mit drei -1/-1-Marken ins Spiel kommt. Für {1}{U} entfernst du eine Marke und ziehst eine Karte; für {2}{U} entfernst du zwei Marken, tappst eine Kreatur und legst eine Betäubungsmarke auf sie. Das ist eine langsam skalierende Karten- und Tempo-Engine. Sie braucht mehrere Aktivierungen, kann aber in Control/Tempo langfristig sehr viel Wert erzeugen.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
-        "UNTAPPED-DEC26"
+        "UNTAPPED-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -4910,10 +4912,10 @@
     {
       "name": "The Theorist, Jace Beleren",
       "section": "Blue",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4926,15 +4928,16 @@
       ],
       "archetypes": [],
       "roles": [
-        "Neue Karte; Oracle-Text prüfen"
+        "Vier-Mana-Planeswalker mit drei Loyalität"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Die genaue Manakurve, Fähigkeiten und mögliche Combo-Verbindungen müssen verifiziert werden, bevor ich eine eigene Pickpriorität vergebe.",
+      "analysis": "Vier-Mana-Planeswalker mit drei Loyalität. Zu Beginn jedes gegnerischen Ziehsegments ziehst du eine Karte; +1 erzeugt einen 1/1-Flieger, −2 gibt pro Gegner ein Artefakt oder eine Kreatur auf die Hand zurück, und das Ultimate zieht drei Karten und verteilt Marken anhand deiner Handgröße. Starker Control-Value, der sich selbst schützt und Kartenvorteil erzeugt; vier Mana und die blaue Doppelanforderung bleiben die Kosten.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
-        "UNTAPPED-DEC26"
+        "UNTAPPED-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -7700,10 +7703,10 @@
     {
       "name": "Captain James T. Kirk",
       "section": "Red",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -7727,14 +7730,15 @@
         }
       ],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Drei-Mana-2/2, dessen Eintritt und Angriff einen von drei Modi auslösen: eine Karte abwerfen und ziehen, einen 1/1-Offizier erzeugen oder dem eigenen Team +1/+0 geben"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
+      "analysis": "Drei-Mana-2/2, dessen Eintritt und Angriff einen von drei Modi auslösen: eine Karte abwerfen und ziehen, einen 1/1-Offizier erzeugen oder dem eigenen Team +1/+0 geben. Wenn du keine Handkarten hast, darfst du mehrere Modi wählen. Flexibler Aggro-/Midrange-Drop, aber als 2/2 für drei Mana braucht er wiederholte Trigger.",
       "sourceIds": [
         "WIZ-DEC26",
-        "VICE-DEC26"
+        "VICE-DEC26",
+        "CARD-ORACLE-DEC26"
       ],
       "existingRole": "Rote Aggro-/Midrange-Option",
       "existingTags": [
