@@ -555,15 +555,15 @@
     "importedExistingNotes": 65,
     "importedArchetypeLinks": 81,
     "importedComboLinks": 42,
-    "independentNumericRatings": 481,
+    "independentNumericRatings": 486,
     "fullOracleVerification": 0,
-    "deepDraftAnalyses": 481,
-    "oracleReviewNeeded": 58,
+    "deepDraftAnalyses": 486,
+    "oracleReviewNeeded": 53,
     "whiteSection": {
       "total": 64,
-      "independentRatings": 55,
+      "independentRatings": 60,
       "analyses": 64,
-      "oracleReviewNeeded": 9
+      "oracleReviewNeeded": 4
     },
     "historicalSources": 2,
     "historicalCardContext": 19,
@@ -1276,10 +1276,10 @@
     {
       "name": "Erode",
       "section": "White",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -1292,16 +1292,17 @@
       ],
       "archetypes": [],
       "roles": [
-        "Oracle-Text nötig; externe Daten schwach"
+        "Ein-Mana-Instant, der eine Kreatur oder einen Planeswalker zerstört; der Gegner darf dafür ein Basic-Land getappt ins Spiel bringen"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Untapped und Limited Grades stufen Erode niedrig ein (C+ beziehungsweise D). Vor einer eigenen Bewertung muss geprüft werden, welche Ziele der Spell tatsächlich trifft und ob er im schnellen Cube effizient genug ist.",
+      "analysis": "Ein-Mana-Instant, der eine Kreatur oder einen Planeswalker zerstört; der Gegner darf dafür ein Basic-Land getappt ins Spiel bringen. Das ist sehr effiziente, flexible Interaktion, aber der Ramp-Ausgleich ist im Powered Cube relevant. Besonders gut gegen frühe Schlüssel-Permanents.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
         "UNTAPPED-DEC26",
-        "LIMITEDGRADES-DEC26"
+        "LIMITEDGRADES-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -1369,10 +1370,10 @@
     {
       "name": "Figure of Fable",
       "section": "White",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.3,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -1385,16 +1386,17 @@
       ],
       "archetypes": [],
       "roles": [
-        "Oracle-Text nötig"
+        "Hybrid-Ein-Mana-1/1, die sich mit weiterem Mana dauerhaft zu einer 2/3-, dann 4/5- und schließlich 7/8-Kreatur mit Protection from opponents entwickeln kann"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Externe Einschätzungen streuen deutlich: Untapped C-, Limited Grades B. Das ist genau der Kartentyp, bei dem Manakosten, Aktivierungskosten und tatsächlicher Einsatz im Deck entscheidend sind. Keine eigene Zahl, bevor der Text geprüft ist.",
+      "analysis": "Hybrid-Ein-Mana-1/1, die sich mit weiterem Mana dauerhaft zu einer 2/3-, dann 4/5- und schließlich 7/8-Kreatur mit Protection from opponents entwickeln kann. Sehr guter Mana-Sink für lange Spiele und ein früher Drop für Aggro; die höchste Stufe verlangt allerdings insgesamt viel Mana.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
         "UNTAPPED-DEC26",
-        "LIMITEDGRADES-DEC26"
+        "LIMITEDGRADES-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -1506,10 +1508,10 @@
     {
       "name": "Jacked Rabbit",
       "section": "White",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -1522,25 +1524,26 @@
       ],
       "archetypes": [],
       "roles": [
-        "Token-/Aggro-Payoff; Oracle-Text prüfen"
+        "X{1}{W}-Kreatur mit Basiswerten 1/2"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Untapped führt die Karte hoch, Limited Grades bei B+ und sie taucht in einer 7–1-Boros-Trophy-Liste auf. Das spricht für einen realen Aggro-/Token-Beitrag; für eine belastbare Bewertung fehlen mir hier noch die exakten Kosten und Token-Skalierung.",
+      "analysis": "X{1}{W}-Kreatur mit Basiswerten 1/2. Sie kommt mit X +1/+1-Marken ins Spiel; ab X=5 ziehst du beim Eintritt eine Karte. Bei jedem Angriff erzeugt sie Rabbits in Höhe ihrer Stärke. Starker Token-Payoff und Mana-Sink, der mit genug Mana selbst Karten ersetzt; braucht aber einen Angriff, um den vollen Wert zu liefern.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
         "UNTAPPED-DEC26",
-        "LIMITEDGRADES-DEC26"
+        "LIMITEDGRADES-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
       "name": "Jennifer Walters",
       "section": "White",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.6,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -1553,16 +1556,17 @@
       ],
       "archetypes": [],
       "roles": [
-        "Oracle-Text nötig"
+        "Zwei-Mana-2/3, die verhindert, dass Gegner während deines Zuges Zauber wirken"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Die externen Tierlisten ordnen sie im Mittelfeld ein (Untapped C+, Limited Grades C). Ohne Kartentext ist nicht seriös zu beurteilen, ob sie eher ein Kurvenfüller, ein Combat-Payoff oder ein Synergie-Pick ist.",
+      "analysis": "Zwei-Mana-2/3, die verhindert, dass Gegner während deines Zuges Zauber wirken. Für sechs Mana kann sie sich als Sorcery in The Sensational She-Hulk verwandeln: 6/6 mit Reach und Trample, behält den Schutz vor gegnerischen Zaubern und kann einmal pro Zug Schaden an einer eigenen Kreatur auf ein beliebiges Ziel umlenken. Sehr starker Tempo- und Combat-Payoff, aber die Transformation ist teuer.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
         "UNTAPPED-DEC26",
-        "LIMITEDGRADES-DEC26"
+        "LIMITEDGRADES-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -2092,10 +2096,10 @@
     {
       "name": "Prophesied End",
       "section": "White",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -2108,16 +2112,17 @@
       ],
       "archetypes": [],
       "roles": [
-        "Oracle-Text nötig"
+        "Zwei-Mana-Instant, der eine Kreatur zerstört"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Die vorhandene externe Tier-Einstufung ist niedrig (Untapped C-). Ich will trotzdem nicht aus dem Tier allein ableiten, ob die Karte in bestimmten Decks eine wichtige Rolle hat; Kartentext und tatsächlicher Deckkontext fehlen noch.",
+      "analysis": "Zwei-Mana-Instant, der eine Kreatur zerstört. War sie nicht angreifend, zieht ihr Beherrscher eine Karte. Gegen angreifende Kreaturen ist es sauberes Removal; gegen Blocker oder Utility-Kreaturen tauscht man dem Gegner eine Karte dazu. Gutes, aber deutlich situationsabhängiges Tempo-Removal.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
         "UNTAPPED-DEC26",
-        "LIMITEDGRADES-DEC26"
+        "LIMITEDGRADES-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
