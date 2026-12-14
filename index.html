@@ -337,7 +337,8 @@ main{max-width:1740px;padding-left:clamp(22px,4vw,58px);padding-right:clamp(22px
    <div class="control-row">
     <div style="flex:1;min-width:240px"><label class="filter-label" for="cardSearch">Suche</label><input id="cardSearch" class="field search-field" placeholder="Kartennamen oder Begriff eingeben …"></div>
     <div><label class="filter-label" for="sectionFilter">Sektion</label><select class="field" id="sectionFilter"><option value="">Alle Sektionen</option></select></div>
-    <div><label class="filter-label" for="coverageFilter">Profilstatus</label><select class="field" id="coverageFilter"><option value="">Alle Karten</option><option value="yes">Mit Quellen-Notiz</option><option value="no">Nur Listeneintrag</option><option value="fav">Merkliste</option></select></div>
+    <div><label class="filter-label" for="coverageFilter">Detailnotiz</label><select class="field" id="coverageFilter"><option value="">Alle Karten</option><option value="yes">Mit älterer Detailnotiz</option><option value="no">Ohne ältere Detailnotiz</option><option value="fav">Merkliste</option></select></div>
+    <div><label class="filter-label" for="sortFilter">Sortierung</label><select class="field" id="sortFilter"><option value="name">Alphabetisch</option><option value="rating-desc">Rating: hoch → niedrig</option><option value="rating-asc">Rating: niedrig → hoch</option></select></div>
    </div>
    <div class="card-tools"><span id="cardCount" class="result-count">540 Karten</span><span id="researchCoverage" class="muted" style="font-size:10px">Eigene Ratings werden geladen …</span><button class="btn small ghost" id="clearFilters">Filter zurücksetzen</button></div>
    <div class="card-grid" id="cardGrid"></div>
@@ -506,7 +507,8 @@ document.getElementById("heroSearch").addEventListener("input",e=>{if(e.target.v
 document.getElementById("cardSearch").addEventListener("input",()=>{visibleLimit=90;renderCards()});
 document.getElementById("sectionFilter").addEventListener("change",()=>{visibleLimit=90;renderCards()});
 document.getElementById("coverageFilter").addEventListener("change",()=>{visibleLimit=90;renderCards()});
-document.getElementById("clearFilters").addEventListener("click",()=>{document.getElementById("cardSearch").value="";document.getElementById("sectionFilter").value="";document.getElementById("coverageFilter").value="";visibleLimit=90;renderCards()});
+document.getElementById("sortFilter").addEventListener("change",()=>{visibleLimit=90;renderCards()});
+document.getElementById("clearFilters").addEventListener("click",()=>{document.getElementById("cardSearch").value="";document.getElementById("sectionFilter").value="";document.getElementById("coverageFilter").value="";document.getElementById("sortFilter").value="name";visibleLimit=90;renderCards()});
 document.getElementById("showMore").addEventListener("click",()=>{visibleLimit+=90;renderCards()});
 
 function renderCards(){
@@ -515,14 +517,19 @@ function renderCards(){
  const status=document.getElementById("coverageFilter").value;
  let filtered=cards.filter(c=>{
    const note=noteMap[c.name];
-   if(q&&!c.name.toLowerCase().includes(q)&&!(note?.tags||[]).join(" ").toLowerCase().includes(q)&&!(note?.role||"").toLowerCase().includes(q))return false;
+   const research=researchMap.get(c.name);
+   const researchText=[...(research?.roles||[]),research?.analysis||""].join(" ").toLowerCase();
+   if(q&&!c.name.toLowerCase().includes(q)&&!(note?.tags||[]).join(" ").toLowerCase().includes(q)&&!(note?.role||"").toLowerCase().includes(q)&&!researchText.includes(q))return false;
    if(section&&c.section!==section)return false;
    if(status==="yes"&&!note)return false;
    if(status==="no"&&note)return false;
    if(status==="fav"&&!favorites.includes(c.name))return false;
    return true;
  });
- filtered.sort((a,b)=>a.name.localeCompare(b.name,"en"));
+ const sort=document.getElementById("sortFilter")?.value||"name";
+ if(sort==="rating-desc")filtered.sort((a,b)=>(researchMap.get(b.name)?.ownRating??-1)-(researchMap.get(a.name)?.ownRating??-1)||a.name.localeCompare(b.name,"en"));
+ else if(sort==="rating-asc")filtered.sort((a,b)=>(researchMap.get(a.name)?.ownRating??99)-(researchMap.get(b.name)?.ownRating??99)||a.name.localeCompare(b.name,"en"));
+ else filtered.sort((a,b)=>a.name.localeCompare(b.name,"en"));
  document.getElementById("cardCount").textContent=`${filtered.length} von ${cards.length} Karten`;
  const show=filtered.slice(0,visibleLimit);
  const grid=document.getElementById("cardGrid");
@@ -577,7 +584,7 @@ async function loadResearchData(){
   researchMap=new Map((payload.cards||[]).map(card=>[card.name,card]));
   const status=document.getElementById("researchCoverage");
   if(status)status.textContent=`${researchMap.size} eigene Ratings · Analyse aufklappbar`;
-  if(currentPage==="cards")renderCards();
+  renderCards();
   if(currentCard){
    const host=document.getElementById("detailRating");
    if(host){host.querySelector(".own-rating-panel")?.remove();host.insertAdjacentHTML("beforeend",renderOwnRatingPanel(researchMap.get(currentCard)));}
