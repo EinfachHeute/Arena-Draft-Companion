@@ -557,12 +557,12 @@
     "importedComboLinks": 42,
     "independentNumericRatings": 48,
     "fullOracleVerification": 0,
-    "deepDraftAnalyses": 63,
+    "deepDraftAnalyses": 64,
     "oracleReviewNeeded": 16,
     "whiteSection": {
       "total": 64,
       "independentRatings": 48,
-      "analyses": 63,
+      "analyses": 64,
       "oracleReviewNeeded": 16
     }
   },
@@ -1133,10 +1133,10 @@
     {
       "name": "Elspeth, Storm Slayer",
       "section": "White",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -1148,11 +1148,17 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Planeswalker / möglicher weißer Aggro- oder Value-Payoff"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Die Karte ist im aktuellen Cube hoch eingestuft (Untapped A- und Limited Grades A+), aber die genaue Oracle-Fassung und ihre konkreten Spielmodi müssen vor einer eigenen Bewertung geprüft werden. Deshalb ist sie als möglicher Premium-White-Pick markiert, erhält hier aber noch keinen unabhängigen Score.",
+      "sourceIds": [
+        "UNTAPPED-DEC26",
+        "LIMITEDGRADES-DEC26",
+        "SIMON-DEC26"
+      ]
     },
     {
       "name": "Enduring Innocence",
