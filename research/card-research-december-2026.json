@@ -555,15 +555,15 @@
     "importedExistingNotes": 65,
     "importedArchetypeLinks": 81,
     "importedComboLinks": 42,
-    "independentNumericRatings": 524,
+    "independentNumericRatings": 532,
     "fullOracleVerification": 0,
-    "deepDraftAnalyses": 524,
-    "oracleReviewNeeded": 15,
+    "deepDraftAnalyses": 532,
+    "oracleReviewNeeded": 7,
     "whiteSection": {
       "total": 64,
-      "independentRatings": 60,
+      "independentRatings": 64,
       "analyses": 64,
-      "oracleReviewNeeded": 4
+      "oracleReviewNeeded": 0
     },
     "historicalSources": 2,
     "historicalCardContext": 19,
@@ -581,9 +581,9 @@
     },
     "redSection": {
       "total": 63,
-      "independentRatings": 58,
+      "independentRatings": 60,
       "analyses": 63,
-      "oracleReviewNeeded": 5
+      "oracleReviewNeeded": 3
     },
     "greenSection": {
       "total": 65,
@@ -593,9 +593,9 @@
     },
     "artifactSection": {
       "total": 66,
-      "independentRatings": 63,
+      "independentRatings": 64,
       "analyses": 66,
-      "oracleReviewNeeded": 3
+      "oracleReviewNeeded": 2
     },
     "multicolorSection": {
       "total": 55,
@@ -605,9 +605,9 @@
     },
     "landSection": {
       "total": 94,
-      "independentRatings": 93,
+      "independentRatings": 94,
       "analyses": 94,
-      "oracleReviewNeeded": 1
+      "oracleReviewNeeded": 0
     },
     "landsSection": {
       "total": 94,
@@ -2128,10 +2128,10 @@
     {
       "name": "Queen Mother Ramonda",
       "section": "White",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -2144,17 +2144,18 @@
       ],
       "archetypes": [],
       "roles": [
-        "Defensiver Monarch-Baustein"
+        "Fünf-Mana-3/5, die beim Eintritt Monarch werden lässt"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Wizards beschreibt Ramonda ausdrücklich als defensiv ausgerichtete Monarch-Karte und sagt, dass es im Cube noch wenig Daten gibt. Deshalb ist die Karte vorerst ein situativer Control-/Stabilitäts-Pick, kein gesicherter Premium-Pick.",
+      "analysis": "Fünf-Mana-3/5, die beim Eintritt Monarch werden lässt. Solange du Monarch bist, können Kreaturen mit Stärke zwei oder weniger dich nicht angreifen. Stabilisiert gegen kleine Aggro-Boards und liefert Monarch-Kartenvorteil, ist aber für fünf Mana ein eher defensiver Payoff und muss den Monarch-Status halten.",
       "sourceIds": [
         "WIZ-DEC26",
         "VICE-DEC26",
         "SIMON-DEC26",
         "UNTAPPED-DEC26",
-        "LIMITEDGRADES-DEC26"
+        "LIMITEDGRADES-DEC26",
+        "CARD-ORACLE-DEC26"
       ],
       "existingRole": "Defensiver Monarch-Baustein",
       "existingTags": [
@@ -2198,10 +2199,10 @@
     {
       "name": "Repurposed Enforcer",
       "section": "White",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -2214,16 +2215,17 @@
       ],
       "archetypes": [],
       "roles": [
-        "Jace-Token-/Attack-Engine; Oracle-Text verifizieren"
+        "Zwei-Mana-3/2"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Der verfügbare Textausschnitt beschreibt eine Angriffs-Engine, die Jace-Planeswalker-Token erzeugt oder verstärkt. Das ist ein ungewöhnlicher Build-around; bevor ich die genaue Pick-Priorität bewerte, muss die vollständige Oracle-Fassung und die Token-Regelung geprüft werden.",
+      "analysis": "Zwei-Mana-3/2. Immer wenn sie angreift, empowerst du Jace um die Zahl deiner Kreaturen. Falls du noch keinen Jace-Token kontrollierst, erzeugst du einen mit Fähigkeiten für Surveil und Kartenziehen. Gute aggressive Zweier-Kreatur, die ein breites Board in wiederholte Kartenqualität umwandelt; ohne weitere Kreaturen bleibt der Jace-Effekt klein.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
         "UNTAPPED-DEC26",
-        "LIMITEDGRADES-DEC26"
+        "LIMITEDGRADES-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -2260,10 +2262,10 @@
     {
       "name": "Sage of the Skies",
       "section": "White",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -2276,16 +2278,17 @@
       ],
       "archetypes": [],
       "roles": [
-        "Oracle-Text nötig"
+        "Drei-Mana-2/3 mit Flying und Lifelink"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Limited Grades bewertet die Karte als A-, während Untapped sie im aktuellen Tier-Bereich deutlich niedriger führt. Diese große Abweichung verlangt eine genaue Text- und Deckrollenprüfung; ich übernehme keine der beiden Noten als eigene Bewertung.",
+      "analysis": "Drei-Mana-2/3 mit Flying und Lifelink. Wenn du sie wirkst und bereits einen anderen Zauber in diesem Zug gewirkt hast, wird der Kreaturenzauber kopiert und die Kopie als Token ins Spiel gebracht. In Spells- und Tempo-Decks kann sie zwei evasive Lifelink-Körper für drei Mana liefern; die Bedingung verlangt Sequencing.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
         "UNTAPPED-DEC26",
-        "LIMITEDGRADES-DEC26"
+        "LIMITEDGRADES-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -2353,10 +2356,10 @@
     {
       "name": "Spider-Woman, Stunning Savior",
       "section": "White",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -2369,16 +2372,17 @@
       ],
       "archetypes": [],
       "roles": [
-        "Oracle-Text nötig"
+        "Zwei-Mana-2/2 mit Flying"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Externe Bewertungen liegen bei C+ (Untapped) und B+ (Limited Grades). Ohne verifizierten Text und klare Einordnung ihrer Farb-/Archetypenrolle bleibt die Bewertung offen.",
+      "analysis": "Zwei-Mana-2/2 mit Flying. Durch Venom Blast kommen gegnerische Artefakte und Kreaturen getappt ins Spiel. Das ist ein starker Tempo-Hate-Effekt gegen Kreaturen, Mana-Artefakte und Equipment und macht gegnerische Blocker sofort weniger nützlich. Sehr gute frühe Störung, obwohl der Körper klein bleibt.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
         "UNTAPPED-DEC26",
-        "LIMITEDGRADES-DEC26"
+        "LIMITEDGRADES-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -7569,10 +7573,10 @@
     {
       "name": "Ajani Unrelenting",
       "section": "Red",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -7585,13 +7589,14 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Sechs-Mana-Planeswalker mit fünf Loyalität"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
+      "analysis": "Sechs-Mana-Planeswalker mit fünf Loyalität. Jede Loyalitätsaktivierung erzeugt zusätzlich einen 2/2-Cadet-Token. +1 gibt dem eigenen Team +1/+0 und Haste; −2 wirft die Hand ab und zieht für jede eigene Kreatur eine Karte; −3 fügt allen Nichttoken-Kreaturen vier Schaden zu. Sehr starker Token- und Board-Control-Payoff, aber sechs Mana und die Abhängigkeit von einem bereits vorhandenen Board begrenzen ihn.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -8878,20 +8883,21 @@
     {
       "name": "Pyrokinesis",
       "section": "Red",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.4,
+      "confidence": "high",
       "externalRatings": [],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Sechs-Mana-Instant, der alternativ durch Exilieren einer roten Karte aus der Hand kostenlos gewirkt werden kann"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Für eine belastbare Bewertung muss zuerst der vollständige Oracle-Text geprüft werden. Der externe Untapped-Tier allein reicht nicht aus, um Rolle, Synergien und Pick-Priorität sicher zu bestimmen.",
+      "analysis": "Sechs-Mana-Instant, der alternativ durch Exilieren einer roten Karte aus der Hand kostenlos gewirkt werden kann. Sie verteilt vier Schaden auf beliebig viele Kreaturen. Der kostenlose Einsatz kann enorme Tempo-Vorteile erzeugen und mehrere kleine Kreaturen abräumen; der Kartennachteil und die Begrenzung auf insgesamt vier Schaden sind die Kosten.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -13556,10 +13562,10 @@
     {
       "name": "The Echoverse Fulcrum",
       "section": "Colorless / Artifacts",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.2,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -13572,13 +13578,14 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Zwei-Mana-Artefakt, das beim Eintritt eine Karte zieht und eine abwirft"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Für diese Karte muss der vollständige Oracle-Text geprüft werden, bevor ihre Rolle und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "analysis": "Zwei-Mana-Artefakt, das beim Eintritt eine Karte zieht und eine abwirft. Für sechs Mana, Tappen und Exilieren des Artefakts kannst du als Sorcery alle Kreaturen zerstören. Das ist ein flexibler Looting-Slot, der später zum Sweeper wird; der Sweeper-Modus ist teuer und benötigt einen Zug ohne gegnerische Reaktion.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ],
       "existingRole": "Artifact-/Utility-Baustein",
       "existingTags": [
@@ -15634,10 +15641,10 @@
     {
       "name": "Abandoned Air Temple",
       "section": "Lands",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15650,13 +15657,14 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Weißes Land, das getappt kommt, sofern du kein Basic kontrollierst"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genauen Bedingungen für Farbfixing bzw. Zusatzfähigkeiten müssen geprüft werden, bevor die Karte fair bewertet werden kann.",
+      "analysis": "Weißes Land, das getappt kommt, sofern du kein Basic kontrollierst. Es erzeugt weißes Mana und kann für vier Mana plus Tappen jeder eigenen Kreatur eine +1/+1-Marke geben. Nützlich als Mana-Slot mit späterem Go-wide-Payoff, aber der getappte Eintritt kann frühe Kurven stören.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
