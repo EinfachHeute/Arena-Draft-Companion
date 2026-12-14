@@ -555,10 +555,10 @@
     "importedExistingNotes": 65,
     "importedArchetypeLinks": 81,
     "importedComboLinks": 42,
-    "independentNumericRatings": 508,
+    "independentNumericRatings": 524,
     "fullOracleVerification": 0,
-    "deepDraftAnalyses": 508,
-    "oracleReviewNeeded": 31,
+    "deepDraftAnalyses": 524,
+    "oracleReviewNeeded": 15,
     "whiteSection": {
       "total": 64,
       "independentRatings": 60,
@@ -599,9 +599,9 @@
     },
     "multicolorSection": {
       "total": 55,
-      "independentRatings": 37,
+      "independentRatings": 53,
       "analyses": 55,
-      "oracleReviewNeeded": 18
+      "oracleReviewNeeded": 2
     },
     "landSection": {
       "total": 94,
@@ -13866,10 +13866,10 @@
     {
       "name": "Aang, Swift Savior",
       "section": "Multicolor",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -13882,13 +13882,14 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Drei-Mana-2/3 mit Flash und Flying"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "analysis": "Drei-Mana-2/3 mit Flash und Flying. Beim Eintritt kann Aang eine andere Kreatur oder einen Spell airbenden: Die Karte wird exiliert und ihr Besitzer darf sie für zwei Mana erneut wirken. Mit acht Mana kann Aang transformieren und wird zu einem 5/5 mit Reach und Trample, dessen Angriff eigene getappte Kreaturen wachsen lässt. Flexibler Tempo-Pick mit Flash-Interaktion und spätem Finisher-Modus.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -14026,48 +14027,50 @@
     {
       "name": "Brightglass Gearhulk",
       "section": "Multicolor",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.6,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Vier-Mana-4/4-Artefaktkreatur mit First Strike und Trample"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "analysis": "Vier-Mana-4/4-Artefaktkreatur mit First Strike und Trample. Beim Eintritt kann sie bis zu zwei Artefakte, Kreaturen oder Verzauberungen mit Manawert höchstens eins aus der Bibliothek suchen. Das ist ein starker Value-Tutor für Moxen, günstige Kreaturen und Utility-Permanents; die doppelten Grün-Weiß-Kosten sind die größte Einschränkung.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
       "name": "Carnage Interpreter",
       "section": "Multicolor",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Drei-Mana-3/3"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "analysis": "Drei-Mana-3/3. Beim Eintritt wirfst du deine Hand ab und untersuchst viermal, also entstehen vier Clues. Solange du höchstens eine Karte auf der Hand hast, wird er zu einem 5/5 mit Menace. Sehr starker Discard-/Graveyard- und Clue-Value, aber das Abwerfen der gesamten Hand ist riskant und die Clues brauchen weiteres Mana.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
       "name": "Cloak and Dagger, Entwined",
       "section": "Multicolor",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.6,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14080,13 +14083,14 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Drei-Mana-2/2 mit Deathtouch und Lifelink"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "analysis": "Drei-Mana-2/2 mit Deathtouch und Lifelink. Beim Eintritt zeigt ein Gegner seine Hand; du kannst entweder eine Nichtlandkarte aus seiner Hand oder eine Kreatur dieses Gegners bis zum Verlassen des Spielfelds exilieren. Gute Kombination aus Handinformation, temporärer Interaktion und stabilisierendem Körper; die Antwort ist nicht dauerhaft.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -14452,10 +14456,10 @@
     {
       "name": "Loot, the Pathfinder",
       "section": "Multicolor",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14468,13 +14472,14 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Fünf-Mana-2/4 mit Double Strike, Vigilance und Haste"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "analysis": "Fünf-Mana-2/4 mit Double Strike, Vigilance und Haste. Drei einmalige Exhaust-Modi liefern entweder drei Mana einer Farbe, drei Karten oder drei Schaden auf ein beliebiges Ziel. Sehr hoher unmittelbarer Value und Flexibilität; die fünf Farben/Manakosten sind im Cube aber eine echte Fixing-Hürde.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -14622,10 +14627,10 @@
     {
       "name": "Nog, Ambitious Cadet",
       "section": "Multicolor",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14638,14 +14643,15 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Zwei-Mana-2/2 mit Menace"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "analysis": "Zwei-Mana-2/2 mit Menace. Für ein Mana wird Nog zu einem 3/4-Scout, der beim Getapptwerden surveilt; für weitere drei Mana wird er zum Officer und erlaubt Länder aus dem Friedhof sowie einen zusätzlichen Landdrop pro Zug. Langsame, aber starke Land-Engine mit frühem Combat-Body.",
       "sourceIds": [
         "WIZ-DEC26",
-        "VICE-DEC26"
+        "VICE-DEC26",
+        "CARD-ORACLE-DEC26"
       ],
       "existingRole": "Land-Value mit Schwarz",
       "existingTags": [
@@ -14792,10 +14798,10 @@
     {
       "name": "Pillage the Bog",
       "section": "Multicolor",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.3,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14808,22 +14814,23 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Zwei-Mana-Sorcery in Schwarz-Grün: Sieh dir die obersten Karten in Höhe des Doppelten deiner Länderzahl an und nimm eine auf die Hand"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "analysis": "Zwei-Mana-Sorcery in Schwarz-Grün: Sieh dir die obersten Karten in Höhe des Doppelten deiner Länderzahl an und nimm eine auf die Hand. Der Rest geht in zufälliger Reihenfolge nach unten. Mit Plot kann sie später kostenlos gewirkt werden. Sehr gute Kartenqualität in Land- und Midrange-Decks, aber kein echter Kartenvorteil.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
       "name": "Pinnacle Emissary",
       "section": "Multicolor",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.6,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14836,13 +14843,14 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Drei-Mana-3/3-Artefaktkreatur in Blau-Rot"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "analysis": "Drei-Mana-3/3-Artefaktkreatur in Blau-Rot. Immer wenn du einen Artefaktzauber wirkst, erzeugt sie einen 1/1-Flieger-Drone-Token, der nur fliegende Kreaturen blocken kann. Warp erlaubt einen sehr günstigen ersten Einsatz und späteres Wiederwirken. Starker Artifact-Aggro-Payoff, der auch ohne weitere Synergien ein solider Körper ist.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -14899,10 +14907,10 @@
     {
       "name": "Raph & Mikey, Troublemakers",
       "section": "Multicolor",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.7,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -14926,7 +14934,7 @@
         }
       ],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Sieben-Mana-7/7 mit Trample und Haste"
       ],
       "synergies": [
         {
@@ -14941,10 +14949,11 @@
         }
       ],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "analysis": "Sieben-Mana-7/7 mit Trample und Haste. Bei jedem Angriff deckst du Karten auf, bis du eine Kreatur findest, und bringst sie getappt und angreifend ins Spiel. Wizards nennt die Karte ausdrücklich als Partner für Oath of Druids. Ein starker Cheat-/Ramp-Payoff, aber fair gewirkt sehr teuer und abhängig von Kreaturen im Deck.",
       "sourceIds": [
         "WIZ-DEC26",
-        "VICE-DEC26"
+        "VICE-DEC26",
+        "CARD-ORACLE-DEC26"
       ],
       "existingRole": "Reanimator-Ziel / Oath-Hit",
       "existingTags": [
@@ -14987,10 +14996,10 @@
     {
       "name": "Superior Spider-Man",
       "section": "Multicolor",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.6,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15014,14 +15023,15 @@
         }
       ],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Vier-Mana-4/4"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "analysis": "Vier-Mana-4/4. Beim Eintritt kann er als Kopie einer beliebigen Kreaturenkarte in einem Friedhof ins Spiel kommen; die kopierte Karte wird anschließend exiliert. Sehr flexibel mit starken ETB-Kreaturen und Reanimator-Zielen, aber die Qualität hängt davon ab, welche Kreaturen bereits im Friedhof liegen.",
       "sourceIds": [
         "WIZ-DEC26",
-        "VICE-DEC26"
+        "VICE-DEC26",
+        "CARD-ORACLE-DEC26"
       ],
       "existingRole": "Reanimator-Redundanz",
       "existingTags": [
@@ -15135,10 +15145,10 @@
     {
       "name": "Theorix Charm",
       "section": "Multicolor",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.3,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15151,13 +15161,14 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Zwei-Mana-Instant mit drei Modi: einen Nichtkreaturzauber countern, sofern der Gegner nicht zwei Mana bezahlt; einer Kreatur -2/-2 geben; oder drei Karten millen und eine ziehen"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "analysis": "Zwei-Mana-Instant mit drei Modi: einen Nichtkreaturzauber countern, sofern der Gegner nicht zwei Mana bezahlt; einer Kreatur -2/-2 geben; oder drei Karten millen und eine ziehen. Gute Flexibilität für Dimir-Control und Graveyard-Decks, aber jeder einzelne Modus ist eher solide als herausragend.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ],
       "existingRole": "Flexibler Utility-Spell",
       "existingTags": [
@@ -15264,10 +15275,10 @@
     {
       "name": "Traumatic Critique",
       "section": "Multicolor",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15280,13 +15291,14 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "XUR-Instant, der X Schaden auf ein beliebiges Ziel schießt und danach zwei Karten zieht und eine abwirft"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "analysis": "XUR-Instant, der X Schaden auf ein beliebiges Ziel schießt und danach zwei Karten zieht und eine abwirft. Removal plus Kartenfilterung in einem Spell; skaliert mit verfügbarem Mana und ist besonders stark in Izzet-Spells und Combo-Decks.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -15399,10 +15411,10 @@
     {
       "name": "Vicious Rivalry",
       "section": "Multicolor",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15415,13 +15427,14 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Vier-Mana-Sorcery in Schwarz-Grün"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "analysis": "Vier-Mana-Sorcery in Schwarz-Grün. Als zusätzliche Kosten bezahlst du X Leben und zerstörst dann alle Artefakte und Kreaturen mit Manawert X oder weniger. Ein skalierbarer Sweeper, der kleine Boards effizient räumen kann, aber eigene Kreaturen und Artefakte ebenfalls trifft und Lebenspunkte kostet.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -15457,10 +15470,10 @@
     {
       "name": "Vivi Ornitier",
       "section": "Multicolor",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 8.4,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15473,7 +15486,7 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Drei-Mana-0/3 in Blau-Rot"
       ],
       "synergies": [
         {
@@ -15488,9 +15501,10 @@
         }
       ],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "analysis": "Drei-Mana-0/3 in Blau-Rot. Vivi kann einmal pro Zug Mana in Höhe seiner Stärke erzeugen; jeder Nichtkreaturzauber legt eine +1/+1-Marke auf ihn und fügt jedem Gegner einen Schaden zu. Mit billigen Spells wächst Vivi sehr schnell, erzeugt Mana und verwandelt jede Spell-Kette in Schaden. Einer der stärksten Spells-/Combo-Payoffs im Cube.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ],
       "existingRole": "Spells-/Ability-Synergie",
       "existingTags": [
@@ -15503,10 +15517,10 @@
     {
       "name": "Witherbloom Apprentice",
       "section": "Multicolor",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15519,7 +15533,7 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Zwei-Mana-2/2 in Schwarz-Grün mit Magecraft: Immer wenn du einen Instant oder eine Sorcery wirkst oder kopierst, verliert jeder Gegner ein Leben und du gewinnst eines"
       ],
       "synergies": [
         {
@@ -15535,10 +15549,11 @@
         }
       ],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "analysis": "Zwei-Mana-2/2 in Schwarz-Grün mit Magecraft: Immer wenn du einen Instant oder eine Sorcery wirkst oder kopierst, verliert jeder Gegner ein Leben und du gewinnst eines. Mit Chain of Smog entsteht die bekannte Zwei-Karten-Combo, die den Gegner durch wiederholte Kopien ausbluten lässt. Auch ohne Combo ein gutes Spells-Payoff.",
       "sourceIds": [
         "WIZ-DEC26",
-        "VICE-DEC26"
+        "VICE-DEC26",
+        "CARD-ORACLE-DEC26"
       ],
       "existingRole": "Combo-Payoff",
       "existingTags": [
@@ -15581,10 +15596,10 @@
     {
       "name": "Zero, Incorporeal Sensate",
       "section": "Multicolor",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15597,14 +15612,15 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Drei-Mana-2/2-Artefaktkreatur mit Lifelink"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "analysis": "Drei-Mana-2/2-Artefaktkreatur mit Lifelink. Beim Eintritt siehst du die Hand eines Gegners und kannst eine Nichtlandkarte ins Exil schicken; der Gegner darf sie weiterhin wirken, muss dafür aber zwei Mana mehr bezahlen. Gute temporäre Störung und Information auf einem stabilisierenden Körper, aber kein dauerhaftes Removal.",
       "sourceIds": [
         "WIZ-DEC26",
-        "VICE-DEC26"
+        "VICE-DEC26",
+        "CARD-ORACLE-DEC26"
       ],
       "existingRole": "Günstige Störung mit Druck",
       "existingTags": [
