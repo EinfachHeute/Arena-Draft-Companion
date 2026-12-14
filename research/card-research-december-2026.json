@@ -555,10 +555,10 @@
     "importedExistingNotes": 65,
     "importedArchetypeLinks": 81,
     "importedComboLinks": 42,
-    "independentNumericRatings": 348,
+    "independentNumericRatings": 441,
     "fullOracleVerification": 0,
-    "deepDraftAnalyses": 348,
-    "oracleReviewNeeded": 97,
+    "deepDraftAnalyses": 441,
+    "oracleReviewNeeded": 98,
     "whiteSection": {
       "total": 64,
       "independentRatings": 48,
@@ -602,6 +602,12 @@
       "independentRatings": 37,
       "analyses": 55,
       "oracleReviewNeeded": 18
+    },
+    "landSection": {
+      "total": 94,
+      "independentRatings": 93,
+      "analyses": 94,
+      "oracleReviewNeeded": 1
     }
   },
   "cards": [
@@ -15538,10 +15544,10 @@
     {
       "name": "Abandoned Air Temple",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15553,19 +15559,23 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genauen Bedingungen für Farbfixing bzw. Zusatzfähigkeiten müssen geprüft werden, bevor die Karte fair bewertet werden kann.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Ancient Tomb",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.7,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15588,7 +15598,9 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Sehr starkes farbloses Fast Mana, das Vier- bis Fünf-Mana-Payoffs früh ermöglicht"
+      ],
       "synergies": [
         {
           "name": "Minsc & Boo + Ancient Tomb / Mana Crypt",
@@ -15602,9 +15614,11 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Sehr starkes farbloses Fast Mana, das Vier- bis Fünf-Mana-Payoffs früh ermöglicht. Der Lebenspunkteverlust ist relevant, aber der Tempo-Vorteil ist im Powered Cube enorm. Besonders gut mit Minsc & Boo und anderen starken frühen Plays.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
       ],
       "existingRole": "Fast Mana / Land",
       "existingTags": [
@@ -15617,10 +15631,10 @@
     {
       "name": "Arid Mesa",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15632,19 +15646,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fetchland-Fixing für Rot/Weiß und alle passenden Duals"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fetchland-Fixing für Rot/Weiß und alle passenden Duals. Aktiviert Landfall, Delirium und Friedhofs-Synergien. Hoher Pick in passenden Farben, aber ohne Zugriff auf passende Ziele deutlich schwächer.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Badlands",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15656,19 +15676,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Schwarz-Rot-Dual, das Rakdos-Decks zuverlässig fixiert und von Fetchlands gefunden wird"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Schwarz-Rot-Dual, das Rakdos-Decks zuverlässig fixiert und von Fetchlands gefunden wird. Gute Manabasis-Karte, aber kein eigenständiger Effekt und nur für passende Farbkombinationen relevant.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Bayou",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15680,19 +15706,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Schwarz-Grün-Dual mit hoher Fetchland-Kompatibilität"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Schwarz-Grün-Dual mit hoher Fetchland-Kompatibilität. Besonders wichtig für Golgari-Reanimator, Land-Engines und mehrfarbige Ramp-Decks; als reines Fixing wertvoll, aber kein universeller First Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Blackcleave Cliffs",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15704,34 +15736,46 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Schnelles Rot-Schwarz-Fixing, das frühe Aggro-Kurven unterstützt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Schnelles Rot-Schwarz-Fixing, das frühe Aggro-Kurven unterstützt. Besonders gut in Rakdos-Aggro und Tempo; wird in langen Spielen weniger zuverlässig, wenn das Land getappt kommt.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Blazemire Verge",
       "section": "Lands",
-      "researchStatus": "pending",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Rot-Schwarz-Fixing für passende Decks"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Rot-Schwarz-Fixing für passende Decks. Der Wert hängt von den übrigen Ländern und den benötigten Farben ab; als einzelnes Land verbessert es die Manabasis, bietet aber keinen eigenen Kartenvorteil.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Bleachbone Verge",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15743,19 +15787,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Weiß-Schwarz-Fixing für Orzhov und Esper-Decks"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Weiß-Schwarz-Fixing für Orzhov und Esper-Decks. Gute Ergänzung, wenn beide Farben früh benötigt werden; die Verlässlichkeit hängt von der restlichen Manabasis ab.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Blood Crypt",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15767,19 +15817,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Schockland-Fixing für Rakdos, Grixis und Jund"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Schockland-Fixing für Rakdos, Grixis und Jund. Fetchbar und sofort ungetappt verfügbar gegen zwei Lebenspunkte; sehr gutes Fixing, aber der Lebenspunktepreis kann gegen Aggro relevant werden.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Bloodstained Mire",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15791,19 +15847,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fetchland für Schwarz/Rot und passende Duals"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fetchland für Schwarz/Rot und passende Duals. Unterstützt Delirium, Landfall, Friedhofsstrategien und perfekte Farbfixierung. Hoher Pick in passenden Decks.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Boseiju, Who Endures",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15815,19 +15877,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Land, das im Notfall Artefakte, Verzauberungen oder nichtbasische Länder beantworten kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Land, das im Notfall Artefakte, Verzauberungen oder nichtbasische Länder beantworten kann. Die Channel-Fähigkeit macht es zu einer Interaktion, die wenig Deckplatz kostet; gute grüne Utility-Karte.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Bountiful Landscape",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15839,19 +15907,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fixing für mehrere Farben, aber der getappte Eintritt kostet Tempo"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fixing für mehrere Farben, aber der getappte Eintritt kostet Tempo. Eher für langsamere Mehrfarbendecks als für Aggro oder schnelle Ramp-Starts.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Breeding Pool",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15863,19 +15937,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Schockland-Fixing für Simic und passende mehrfarbige Decks"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Schockland-Fixing für Simic und passende mehrfarbige Decks. Fetchbar und bei Bedarf ungetappt verfügbar; der Lebenspunktepreis ist die wesentliche Einschränkung.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Celestial Colonnade",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15887,19 +15967,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fixing plus späterer Manland-Finisher für Azorius-Control"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fixing plus späterer Manland-Finisher für Azorius-Control. Der getappte Eintritt ist in schnellen Starts ein Nachteil, dafür gewinnt das Land im langen Spiel zusätzliche Relevanz.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "City of Traitors",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15911,19 +15997,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Sehr starkes Fast Mana für frühe große Spells und Artefakt-/Cheat-Pläne"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Sehr starkes Fast Mana für frühe große Spells und Artefakt-/Cheat-Pläne. Der Landverlust beim Ausspielen weiterer Länder ist ein echter Preis; am besten in Decks, die den Tempo-Vorsprung sofort ausnutzen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Commercial District",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15935,19 +16027,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fetchbares Rot-Grün-Fixing mit Schockland-Nachteil"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fetchbares Rot-Grün-Fixing mit Schockland-Nachteil. Verbessert die Manabasis und kann in Landfall-/Delirium-Decks zusätzliche Synergien aktivieren; die Lebenspunkte sind der Preis.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Concealed Courtyard",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15959,19 +16057,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Schnelles Weiß-Schwarz-Fixing für Aggro und Tempo"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Schnelles Weiß-Schwarz-Fixing für Aggro und Tempo. Hilft bei frühen Doppelfarbkosten, wird aber im späten Spiel weniger zuverlässig.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Copperline Gorge",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -15983,19 +16087,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Schnelles Rot-Grün-Fixing, besonders für Aggro und Ramp-Kurven mit frühen Doppelfarbkosten"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Schnelles Rot-Grün-Fixing, besonders für Aggro und Ramp-Kurven mit frühen Doppelfarbkosten. Im langen Spiel kann der getappte Eintritt stören.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Creeping Tar Pit",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16007,34 +16117,46 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Blau-Schwarz-Fixing mit späterem evasivem Manland-Angriff"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Blau-Schwarz-Fixing mit späterem evasivem Manland-Angriff. Gut in Control und Midrange, aber der getappte Eintritt und die Aktivierungskosten sind Tempo-Nachteile.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Eiganjo, Seat of the Empire",
       "section": "Lands",
-      "researchStatus": "pending",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.6,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Weißes Utility-Land, das als Landdrop funktioniert und später eine angreifende oder blockende Kreatur schwächen kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Weißes Utility-Land, das als Landdrop funktioniert und später eine angreifende oder blockende Kreatur schwächen kann. Die Channel-Fähigkeit ist schwer zu countern und kostet keinen Spell-Slot.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Elegant Parlor",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16046,19 +16168,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fetchbares Rot-Weiß-Fixing mit zusätzlicher Kartenqualität beim Eintritt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fetchbares Rot-Weiß-Fixing mit zusätzlicher Kartenqualität beim Eintritt. Nützlich in Boros und Naya, aber als getapptes Land kann es aggressive Starts verlangsamen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Fabled Passage",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.3,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16070,19 +16198,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fixing für jede Farbe und aktiviert Landfall sowie Friedhofs-Synergien"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fixing für jede Farbe und aktiviert Landfall sowie Friedhofs-Synergien. Der verzögerte ungetappte Eintritt kostet Tempo; dennoch eine gute Manabasis-Karte für mehrfarbige Decks.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Flooded Strand",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16094,19 +16228,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fetchland für Weiß/Blau und passende Duals"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fetchland für Weiß/Blau und passende Duals. Verbessert die Manabasis, aktiviert Landfall/Delirium und füllt den Friedhof. Hoher Pick in passenden Farben.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Floodfarm Verge",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16118,19 +16258,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Weiß-Schwarz-Fixing für Orzhov/Esper"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Weiß-Schwarz-Fixing für Orzhov/Esper. Der Wert ist vor allem Stabilität der frühen Manabasis; keine eigenständige Synergie außer Farbfixing.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Gaea's Cradle",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16152,19 +16298,25 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Kann in kreaturenreichen Decks enorme Mengen grünes Mana erzeugen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kann in kreaturenreichen Decks enorme Mengen grünes Mana erzeugen. Mit Tokens und go-wide-Strategien besonders explosiv; ohne Board ist sie nur ein farbloses Land und daher stark deckabhängig.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Gemstone Caverns",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16176,19 +16328,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kann auf dem Draw mit einer Karte aus der Hand exiliert werden und so einen frühen Mana-Vorsprung geben"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kann auf dem Draw mit einer Karte aus der Hand exiliert werden und so einen frühen Mana-Vorsprung geben. Der Effekt ist stark, aber situationsabhängig und im normalen Landdrop deutlich weniger beeindruckend.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Gloomlake Verge",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16200,19 +16358,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Blau-Schwarz-Fixing für Dimir und Esper"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Blau-Schwarz-Fixing für Dimir und Esper. Nützlich, wenn die Manabasis beide Farben früh benötigt; der Pickwert richtet sich nach dem Deck und der vorhandenen Fixing-Dichte.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Godless Shrine",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16224,19 +16388,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fetchbares Weiß-Schwarz-Schockland für Orzhov und Esper"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fetchbares Weiß-Schwarz-Schockland für Orzhov und Esper. Sehr zuverlässiges Fixing, kostet bei ungetapptem Eintritt aber Lebenspunkte.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Hallowed Fountain",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16248,19 +16418,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fetchbares Weiß-Blau-Schockland für Azorius und Esper"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fetchbares Weiß-Blau-Schockland für Azorius und Esper. Gute Manabasis-Karte mit optional ungetapptem Eintritt gegen Lebenspunkte.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Hedge Maze",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16272,19 +16448,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fetchbares Blau-Grün-Fixing für Simic und Sultai"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fetchbares Blau-Grün-Fixing für Simic und Sultai. Als getapptes Land kostet es Tempo, dafür verbessert es die Farbkonstanz und kann in Land-Value-Decks helfen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Hushwood Verge",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16296,19 +16478,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Grün-Weiß-Fixing für Selesnya und Naya"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Grün-Weiß-Fixing für Selesnya und Naya. Solide Manabasis-Karte, deren Wert davon abhängt, ob beide Farben früh benötigt werden.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Indatha Triome",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16320,19 +16508,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Dreifarbiges Abzan-Fixing und Fetchland-Ziel, aber kommt immer getappt ins Spiel"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Dreifarbiges Abzan-Fixing und Fetchland-Ziel, aber kommt immer getappt ins Spiel. Für langsame Mehrfarbendecks nützlich, in schnellen Aggro-Decks ein deutlicher Tempoverlust.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Jetmir's Garden",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16344,19 +16538,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Dreifarbiges Naya-Fixing und Fetchland-Ziel"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Dreifarbiges Naya-Fixing und Fetchland-Ziel. Der getappte Eintritt macht es eher für langsamere Decks interessant als für aggressive Starts.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Ketria Triome",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16368,19 +16568,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Dreifarbiges Temur-Fixing mit Fetchland-Kompatibilität"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Dreifarbiges Temur-Fixing mit Fetchland-Kompatibilität. Gut für langsame Ramp-/Control-Decks, aber der getappte Eintritt ist im Powered Cube teuer.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Library of Alexandria",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16392,19 +16598,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kann bei voller Hand wiederholt Karten ziehen und so langfristigen Vorteil erzeugen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kann bei voller Hand wiederholt Karten ziehen und so langfristigen Vorteil erzeugen. Sehr stark, wenn das Deck die Handgröße halten kann; in aggressiven Decks und nach frühem Einsatz deutlich schwächer.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Lush Portico",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16416,19 +16628,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fetchbares Grün-Weiß-Fixing, das die Manabasis stabilisiert"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fetchbares Grün-Weiß-Fixing, das die Manabasis stabilisiert. Als getapptes Land eher für Midrange und Control geeignet; die konkrete Priorität hängt von der Farbverteilung ab.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Mana Confluence",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16440,49 +16658,67 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fixiert jede Farbe sofort und zuverlässig, kostet aber bei jeder Nutzung Lebenspunkte"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fixiert jede Farbe sofort und zuverlässig, kostet aber bei jeder Nutzung Lebenspunkte. Sehr gut in mehrfarbigen Aggro- und Combo-Decks; der Lebenspunkteverlust summiert sich.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Marsh Flats",
       "section": "Lands",
-      "researchStatus": "pending",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fetchland für Weiß/Schwarz und passende Duals"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fetchland für Weiß/Schwarz und passende Duals. Aktiviert Landfall, Delirium und Friedhofs-Synergien; hoher Pick in Orzhov, Esper und anderen passenden Decks.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Meticulous Archive",
       "section": "Lands",
-      "researchStatus": "pending",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fetchbares Weiß-Blau-Fixing mit Kartenqualität beim Eintritt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fetchbares Weiß-Blau-Fixing mit Kartenqualität beim Eintritt. Der getappte Eintritt ist ein Tempo-Nachteil, dafür gut in Azorius-Control und Esper.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Mishra's Workshop",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.1,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16494,19 +16730,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Erzeugt drei farblose Mana, die nur für Artefaktzauber ausgegeben werden können"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Erzeugt drei farblose Mana, die nur für Artefaktzauber ausgegeben werden können. In einem dichten Artifact-Deck extrem explosiv; außerhalb davon kaum spielbar.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Misty Rainforest",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16518,19 +16760,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fetchland für Blau/Grün und passende Duals"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fetchland für Blau/Grün und passende Duals. Fixing, Landfall, Delirium und Friedhofs-Synergien machen es zu einem hochwertigen Pick in passenden Farben.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Multiversal Passage",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16542,19 +16790,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fixing-Land, dessen Wert von der Farbverteilung und dem genauen Eintrittseffekt abhängt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fixing-Land, dessen Wert von der Farbverteilung und dem genauen Eintrittseffekt abhängt. Solide Unterstützung für mehrfarbige Decks; Oracle-Text sollte vor einer endgültigen Einordnung gegengeprüft werden.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Otawara, Soaring City",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.6,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16566,19 +16820,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Blaues Utility-Land, das als Landdrop funktioniert und später ein gegnerisches Permanent zurück auf die Hand schicken kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Blaues Utility-Land, das als Landdrop funktioniert und später ein gegnerisches Permanent zurück auf die Hand schicken kann. Die Channel-Fähigkeit ist flexibel und schwer zu countern.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Overgrown Tomb",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16590,19 +16850,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fetchbares Schwarz-Grün-Schockland für Golgari, Jund und Sultai"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fetchbares Schwarz-Grün-Schockland für Golgari, Jund und Sultai. Sehr gutes Fixing, aber ungetappter Eintritt kostet Lebenspunkte.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Plateau",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16614,19 +16880,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Rot-Weiß-Dual, das von Fetchlands gefunden wird und Aggro-Farben zuverlässig fixiert"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Rot-Weiß-Dual, das von Fetchlands gefunden wird und Aggro-Farben zuverlässig fixiert. Besonders gut in Boros; als reines Land ohne Zusatztext dennoch ein wertvoller Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Polluted Delta",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16638,19 +16910,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fetchland für Blau/Schwarz und passende Duals"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fetchland für Blau/Schwarz und passende Duals. Verbessert Fixing und unterstützt Delirium, Landfall sowie Graveyard-Engines.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Prismatic Vista",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16662,19 +16940,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Findet ein Basic-Land jeder Farbe und stabilisiert damit mehrfarbige Decks"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Findet ein Basic-Land jeder Farbe und stabilisiert damit mehrfarbige Decks. Aktiviert Landfall und Friedhofs-Synergien, ist aber auf Basics angewiesen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Raffine's Tower",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16686,19 +16970,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Dreifarbiges Esper-Fixing und Fetchland-Ziel"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Dreifarbiges Esper-Fixing und Fetchland-Ziel. Der getappte Eintritt kostet Tempo; vor allem für langsamere Control-Decks mit hohem Fixing-Bedarf geeignet.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Raucous Theater",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16710,19 +17000,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fetchbares Grixis-Fixing mit Kartenqualität beim Eintritt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fetchbares Grixis-Fixing mit Kartenqualität beim Eintritt. Der getappte Eintritt ist ein Tempoverlust, der in langsamen Control-/Combo-Decks eher tragbar ist.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Raugrin Triome",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16734,19 +17030,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Dreifarbiges Jeskai-Fixing und Fetchland-Ziel"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Dreifarbiges Jeskai-Fixing und Fetchland-Ziel. Gute Farbkonstanz, aber immer getappt; kein hoher Pick für aggressive Decks.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Razorverge Thicket",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16758,19 +17060,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Schnelles Grün-Weiß-Fixing, das frühe Kreaturen und Doppelfarbkosten unterstützt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Schnelles Grün-Weiß-Fixing, das frühe Kreaturen und Doppelfarbkosten unterstützt. Im späten Spiel kann es getappt eintreten.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Restless Cottage",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16782,19 +17090,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Schwarz-Grün-Manland mit zusätzlichem Friedhofs-/Value-Potenzial"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Schwarz-Grün-Manland mit zusätzlichem Friedhofs-/Value-Potenzial. Interessant für Golgari-Midrange, aber getappter Eintritt und Aktivierungskosten bremsen frühe Züge.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Restless Vinestalk",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16806,19 +17120,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Grün-Blau-Manland für längere Spiele und zusätzliche Bedrohungen aus dem Land-Slot"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Grün-Blau-Manland für längere Spiele und zusätzliche Bedrohungen aus dem Land-Slot. Der Wert hängt vom exakten Aktivierungseffekt ab; als getapptes Land kostet es frühes Tempo.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Riverpyre Verge",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16830,19 +17150,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Blau-Rot-Fixing für Izzet-Tempo und Spells"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Blau-Rot-Fixing für Izzet-Tempo und Spells. Verbessert die Manabasis, bietet aber keinen eigenständigen Kartenvorteil.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Sacred Foundry",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16854,19 +17180,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fetchbares Rot-Weiß-Schockland, das Boros-Aggro und mehrfarbige Aggro-Decks zuverlässig fixiert"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fetchbares Rot-Weiß-Schockland, das Boros-Aggro und mehrfarbige Aggro-Decks zuverlässig fixiert. Lebenspunkte sind der Preis für ungetapptes Mana.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Savai Triome",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16878,19 +17210,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Dreifarbiges Mardu-Fixing und Fetchland-Ziel"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Dreifarbiges Mardu-Fixing und Fetchland-Ziel. Für langsame Decks mit hohem Farbbedarf nützlich, für aggressive Starts wegen des getappten Eintritts schwach.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Savannah",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.3,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16902,19 +17240,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Grün-Weiß-Dual und Fetchland-Ziel"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Grün-Weiß-Dual und Fetchland-Ziel. Gute Fixing-Karte für Selesnya und Naya, besonders wenn frühe Doppelfarbkosten wichtig sind.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Scalding Tarn",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16926,19 +17270,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fetchland für Blau/Rot und passende Duals"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fetchland für Blau/Rot und passende Duals. Fixing und Synergien mit Landfall, Delirium und Friedhof machen es zu einem hohen Pick in Izzet.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Scrubland",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.3,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16950,19 +17300,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Weiß-Schwarz-Dual und Fetchland-Ziel"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Weiß-Schwarz-Dual und Fetchland-Ziel. Verbessert Orzhov-/Esper-Manabasen, ist aber wie andere Duals ein reines Fixing-Land.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Shadowy Backstreet",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16974,19 +17330,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fetchbares Weiß-Schwarz-Fixing mit zusätzlicher Kartenqualität"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fetchbares Weiß-Schwarz-Fixing mit zusätzlicher Kartenqualität. Der getappte Eintritt kostet Tempo; gut für langsamere Esper-/Orzhov-Decks.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Shelldock Isle",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -16998,19 +17360,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kann eine Karte verstecken und später unter bestimmten Bedingungen kostenlos wirken"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kann eine Karte verstecken und später unter bestimmten Bedingungen kostenlos wirken. Der getappte Eintritt und die Bedingung machen sie situativ; in Control mit großen Spells interessanter.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Sheltering Landscape",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17022,19 +17390,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fixing für mehrere Farben und Landfall-/Graveyard-Synergien, aber der getappte Eintritt kostet Tempo"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fixing für mehrere Farben und Landfall-/Graveyard-Synergien, aber der getappte Eintritt kostet Tempo. Gute Stabilisierung für langsamere Decks.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Spara's Headquarters",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17046,19 +17420,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Dreifarbiges Bant-Fixing und Fetchland-Ziel"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Dreifarbiges Bant-Fixing und Fetchland-Ziel. Immer getappt; daher vor allem für langsame Control- und Ramp-Decks.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Spirebluff Canal",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17070,19 +17450,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Schnelles Blau-Rot-Fixing für Izzet-Tempo und Spells"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Schnelles Blau-Rot-Fixing für Izzet-Tempo und Spells. Unterstützt frühe Interaktion, wird aber im langen Spiel weniger zuverlässig.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Starting Town",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17094,19 +17480,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fixing-Land für mehrfarbige Decks"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fixing-Land für mehrfarbige Decks. Die endgültige Bewertung hängt vom genauen Oracle-Text und den Bedingungen des Farbzugriffs ab; vorerst nur vorläufig eingeordnet.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Steam Vents",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.3,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17118,19 +17510,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fetchbares Blau-Rot-Schockland für Izzet und Grixis"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fetchbares Blau-Rot-Schockland für Izzet und Grixis. Gutes Fixing, aber ungetappter Eintritt kostet Lebenspunkte.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Stomping Ground",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17142,19 +17540,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fetchbares Rot-Grün-Schockland für Gruul und Jund"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fetchbares Rot-Grün-Schockland für Gruul und Jund. Sehr gutes Fixing, mit Lebenspunktepreis für ungetapptes Mana.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Strip Mine",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.5,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17176,7 +17580,9 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Kann gegnerische Utility-Länder und starke Manaquellen zerstören"
+      ],
       "synergies": [
         {
           "name": "Crop Rotation / Sylvan Scrying + Strip Mine / Wasteland",
@@ -17200,9 +17606,11 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Kann gegnerische Utility-Länder und starke Manaquellen zerstören. Wizards nennt sie als eigenständig mächtige Karte und hebt Land-Tutoren als Unterstützung hervor. Besonders stark mit Icetill Explorer und Land-Recursion.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
       ],
       "existingRole": "Land-Engine / Mana-Interaktion",
       "existingTags": [
@@ -17215,10 +17623,10 @@
     {
       "name": "Sunbaked Canyon",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17230,34 +17638,46 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Schnelles Rot-Weiß-Land, das sich später für eine Karte opfern kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Schnelles Rot-Weiß-Land, das sich später für eine Karte opfern kann. Gut in Aggro, weil es Flood reduziert und frühe Farben fixiert; Lebenspunkte und Landverlust sind der Preis.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Sunbillow Verge",
       "section": "Lands",
-      "researchStatus": "pending",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Rot-Weiß-Fixing für Boros- und Jeskai-Decks"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Rot-Weiß-Fixing für Boros- und Jeskai-Decks. Die Bewertung richtet sich nach dem Bedarf an frühen Doppelfarbkosten und dem restlichen Landpaket.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Taiga",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.3,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17269,19 +17689,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Rot-Grün-Dual und Fetchland-Ziel"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Rot-Grün-Dual und Fetchland-Ziel. Sehr gutes Fixing für Gruul und mehrfarbige Ramp-Decks, aber ohne Zusatztext.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Temple Garden",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17293,19 +17719,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fetchbares Grün-Weiß-Schockland"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fetchbares Grün-Weiß-Schockland. Zuverlässiges Fixing für Selesnya und Naya; Lebenspunkte sind der Preis für ungetapptes Mana.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Thornspire Verge",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17317,19 +17749,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Rot-Grün-Fixing für Gruul und Naya"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Rot-Grün-Fixing für Gruul und Naya. Solide Manabasis-Karte, die in frühen Kurven besonders wichtig sein kann.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Thundering Falls",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17341,19 +17779,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fetchbares Blau-Rot-Fixing mit zusätzlicher Kartenqualität"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fetchbares Blau-Rot-Fixing mit zusätzlicher Kartenqualität. Der getappte Eintritt bremst Tempo-Decks, ist aber für langsamere Izzet-Listen akzeptabel.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Tolarian Academy",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.8,
+      "confidence": "high",
       "externalRatings": [],
       "archetypes": [
         {
@@ -17366,12 +17810,16 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Kann mit mehreren Artefakten enorme Mengen blauen Manas erzeugen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Kann mit mehreren Artefakten enorme Mengen blauen Manas erzeugen. Einer der explosivsten Land-Payoffs im Cube, aber ohne Artefakt-Board fast wertlos. Hohe Priorität im Artifact-Deck.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
       ],
       "existingRole": "Artifact-Mana-Engine",
       "existingTags": [
@@ -17384,10 +17832,10 @@
     {
       "name": "Tropical Island",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17399,34 +17847,46 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Blau-Grün-Dual und Fetchland-Ziel"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Blau-Grün-Dual und Fetchland-Ziel. Sehr gutes Fixing für Simic und Sultai, besonders wenn beide Farben früh benötigt werden.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Tundra",
       "section": "Lands",
-      "researchStatus": "pending",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Weiß-Blau-Dual und Fetchland-Ziel"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Weiß-Blau-Dual und Fetchland-Ziel. Hochwertiges Fixing für Azorius-Control und Esper, aber kein eigenständiger Effekt.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Twisted Landscape",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.9,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17438,19 +17898,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fixing-Land, das später Basics suchen kann und dadurch Farben stabilisiert"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fixing-Land, das später Basics suchen kann und dadurch Farben stabilisiert. Der getappte Eintritt kostet Tempo; gut für langsamere Mehrfarbendecks.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Undercity Sewers",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17462,19 +17928,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fetchbares Blau-Schwarz-Fixing mit zusätzlicher Kartenqualität"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fetchbares Blau-Schwarz-Fixing mit zusätzlicher Kartenqualität. Getappter Eintritt ist der Nachteil; in Dimir-Control und Esper eher tragbar.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Underground Mortuary",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17486,19 +17958,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fetchbares Schwarz-Grün-Fixing mit zusätzlicher Kartenqualität"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fetchbares Schwarz-Grün-Fixing mit zusätzlicher Kartenqualität. Für Golgari und Sultai nützlich, aber durch den getappten Eintritt langsamer.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Underground Sea",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17510,19 +17988,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Blau-Schwarz-Dual und Fetchland-Ziel"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Blau-Schwarz-Dual und Fetchland-Ziel. Sehr gutes Fixing für Dimir, Grixis und Sultai; hoher Wert in passenden Decks.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Urborg, Tomb of Yawgmoth",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17544,19 +18028,25 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Macht alle Länder zusätzlich zu Sümpfen und verbessert damit schwarze Manabasen sowie bestimmte Utility-Land-Kombinationen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Macht alle Länder zusätzlich zu Sümpfen und verbessert damit schwarze Manabasen sowie bestimmte Utility-Land-Kombinationen. Besonders gut mit farblosen Ländern und schwarzen Aktivierungen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Urza's Saga",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.4,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17587,7 +18077,9 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Erzeugt Construct-Tokens und sucht später ein günstiges Artefakt wie Sol Ring"
+      ],
       "synergies": [
         {
           "name": "Urza's Saga + Sol Ring",
@@ -17601,9 +18093,11 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Erzeugt Construct-Tokens und sucht später ein günstiges Artefakt wie Sol Ring. Wizards hebt sie ausdrücklich als Karte hervor, die einen starken Artifact-Pick noch besser macht. Hoher Pick in Artefakt-Decks.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
       ],
       "existingRole": "Artifact-Tutor-Land",
       "existingTags": [
@@ -17616,10 +18110,10 @@
     {
       "name": "Verdant Catacombs",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.9,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17631,19 +18125,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fetchland für Schwarz/Grün und passende Duals"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fetchland für Schwarz/Grün und passende Duals. Unterstützt Landfall, Delirium und Graveyard-Synergien; hochwertiges Fixing für Golgari, Jund und Sultai.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Volcanic Island",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17655,19 +18155,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Blau-Rot-Dual und Fetchland-Ziel"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Blau-Rot-Dual und Fetchland-Ziel. Hochwertiges Fixing für Izzet und Grixis, besonders wenn frühe Doppelfarbkosten wichtig sind.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Wasteland",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17689,7 +18195,9 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Kann gegnerische nichtbasische Länder zerstören und wird durch Crop Rotation, Sylvan Scrying und Vibrance leichter zugänglich"
+      ],
       "synergies": [
         {
           "name": "Crop Rotation / Sylvan Scrying + Strip Mine / Wasteland",
@@ -17703,9 +18211,11 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Kann gegnerische nichtbasische Länder zerstören und wird durch Crop Rotation, Sylvan Scrying und Vibrance leichter zugänglich. Stark als Interaktion und in Land-Recursion-Decks.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
       ],
       "existingRole": "Land-Engine / Mana-Interaktion",
       "existingTags": [
@@ -17717,10 +18227,10 @@
     {
       "name": "Wastewood Verge",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17732,19 +18242,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Schwarz-Grün-Fixing für Golgari und Sultai"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Schwarz-Grün-Fixing für Golgari und Sultai. Die genaue Priorität hängt von der benötigten Farbverteilung ab; als Land kein eigenständiger Value-Effekt.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Watery Grave",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17756,19 +18272,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fetchbares Blau-Schwarz-Schockland"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fetchbares Blau-Schwarz-Schockland. Sehr gutes Fixing für Dimir und Esper, kostet aber Lebenspunkte beim ungetappten Eintritt.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Willowrush Verge",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17780,19 +18302,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Blau-Grün-Fixing für Simic und Sultai"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Blau-Grün-Fixing für Simic und Sultai. Solide Manabasis-Karte; Wert hängt von frühen Farbkosten und restlichem Fixing ab.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Windswept Heath",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.9,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17804,19 +18332,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fetchland für Weiß/Grün und passende Duals"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fetchland für Weiß/Grün und passende Duals. Aktiviert Landfall, Delirium und Friedhofs-Synergien; hoher Pick in passenden Decks.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Wooded Foothills",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.9,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17828,19 +18362,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fetchland für Rot/Grün und passende Duals"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fetchland für Rot/Grün und passende Duals. Unterstützt Landfall und Friedhofsstrategien und verbessert die Manabasis.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Xander's Lounge",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17852,19 +18392,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Dreifarbiges Grixis-Fixing und Fetchland-Ziel"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Dreifarbiges Grixis-Fixing und Fetchland-Ziel. Kommt getappt ins Spiel und ist daher vor allem für langsamere Control-/Combo-Decks geeignet.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Zagoth Triome",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17876,19 +18422,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Dreifarbiges Sultai-Fixing und Fetchland-Ziel"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Dreifarbiges Sultai-Fixing und Fetchland-Ziel. Hilft bei anspruchsvollen Farbkosten, kostet durch den getappten Eintritt aber Tempo.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Ziatora's Proving Ground",
       "section": "Lands",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -17900,11 +18452,17 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Dreifarbiges Jund-Fixing und Fetchland-Ziel"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Dreifarbiges Jund-Fixing und Fetchland-Ziel. Gut für langsame Reanimator-/Ramp-Decks, aber in aggressiven Starts zu langsam.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     }
   ],
   "sources": [
