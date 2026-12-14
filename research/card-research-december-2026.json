@@ -555,10 +555,10 @@
     "importedExistingNotes": 65,
     "importedArchetypeLinks": 81,
     "importedComboLinks": 42,
-    "independentNumericRatings": 48,
+    "independentNumericRatings": 108,
     "fullOracleVerification": 0,
-    "deepDraftAnalyses": 64,
-    "oracleReviewNeeded": 16,
+    "deepDraftAnalyses": 135,
+    "oracleReviewNeeded": 27,
     "whiteSection": {
       "total": 64,
       "independentRatings": 48,
@@ -566,7 +566,13 @@
       "oracleReviewNeeded": 16
     },
     "historicalSources": 2,
-    "historicalCardContext": 19
+    "historicalCardContext": 19,
+    "blueSection": {
+      "total": 71,
+      "independentRatings": 60,
+      "analyses": 71,
+      "oracleReviewNeeded": 11
+    }
   },
   "cards": [
     {
@@ -2706,10 +2712,10 @@
     {
       "name": "Abhorrent Oculus",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.1,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -2721,19 +2727,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Dreimana-Value-Kreatur mit einem starken wiederholbaren Kartenvorteil, sofern der Friedhof früh gefüllt wird"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Dreimana-Value-Kreatur mit einem starken wiederholbaren Kartenvorteil, sofern der Friedhof früh gefüllt wird. Im Cube ist sie ein echter Threat, aber der Deckbau muss genügend Karten in den Friedhof bringen; ohne Delirium- beziehungsweise Friedhofsunterstützung ist der Start deutlich schlechter. Besonders interessant in Dimir/Esper Self-Mill und Spells-Decks, nicht blind in jedes blaue Deck.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Aether Spellbomb",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.4,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -2745,19 +2759,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein-Mana-Artefakt mit flexibler späterer Verwendung: kleine Kreaturen temporär zurückschicken oder eine Karte ziehen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein-Mana-Artefakt mit flexibler späterer Verwendung: kleine Kreaturen temporär zurückschicken oder eine Karte ziehen. Als früher Pick kein Premium-Removal, aber ein billiges Artefakt für Tinker-/Urza-/Academy-Synergien und ein nützlicher Tempo-Slot. Der Wert steigt deutlich, wenn Artefakt-Dichte oder Trinket-Mage-Ziele gebraucht werden.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Ancestral Recall",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 10,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -2769,22 +2791,28 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Einer der stärksten Picks im gesamten Cube: ein Mana für drei Karten ist ein außergewöhnlicher Kartenvorteil ohne nennen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Einer der stärksten Picks im gesamten Cube: ein Mana für drei Karten ist ein außergewöhnlicher Kartenvorteil ohne nennenswerten Tempoverlust. Funktioniert in praktisch jedem blauen Deck und lässt sich leicht splashen, sofern die Manabasis das hergibt. Sehr früher Pick; anders als schmale Combo-Pieces verlangt sie keinen speziellen Support.",
       "sourceIds": [
-        "REDDIT-POWERED-FEB26"
+        "REDDIT-POWERED-FEB26",
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "historicalCubeEvidence": "Frühere Powered-Cube-Daten/Community-Diskussion liefern Kontext zu Archetypen und Konsistenz. Nicht als aktuelle Einzelkartenbewertung übernehmen."
     },
     {
       "name": "Bilbo, Thief in the Night",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -2796,19 +2824,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Neue/ungewöhnliche Karte; vollständigen Oracle-Text prüfen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Die Karte ist in der aktuellen Liste enthalten, aber die konkrete Manakurve, Typzeile und Fähigkeit müssen vor einer belastbaren Draftbewertung verifiziert werden. Ich lasse den Score offen, statt aus dem Namen oder einem allgemeinen Tier abzuleiten.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26"
+      ]
     },
     {
       "name": "Brain Freeze",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -2820,7 +2854,9 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein enger Combo-Baustein, der vor allem mit Underworld Breach und Lion's Eye Diamond gefährlich wird"
+      ],
       "synergies": [
         {
           "name": "Underworld Breach + Brain Freeze + Lion's Eye Diamond",
@@ -2834,9 +2870,13 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Ein enger Combo-Baustein, der vor allem mit Underworld Breach und Lion's Eye Diamond gefährlich wird. Ohne diese Engine ist Mill im Cube selten ein ausreichend verlässlicher Siegplan; mit Breach kann Brain Freeze zugleich den eigenen Friedhof füllen und den Gegner ausmillen. Erst höher priorisieren, wenn die zentralen Teile bereits im Deck oder realistisch verfügbar sind.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "existingRole": "Combo-Enabler",
       "existingTags": [
@@ -2849,10 +2889,10 @@
     {
       "name": "Brainstorm",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.4,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -2864,22 +2904,28 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein-Mana-Instant mit sehr hohem Ceiling, besonders mit Fetchlands und anderen Effekten, die schlechte Karten von der Bib"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Ein-Mana-Instant mit sehr hohem Ceiling, besonders mit Fetchlands und anderen Effekten, die schlechte Karten von der Bibliothek entfernen. Ohne Shuffle-Effekt ist Brainstorm nicht einfach drei Karten tief graben: Man legt zwei Karten zurück und muss sie später wieder ziehen. In einem gut gefixten blauen Deck hervorragend, aber etwas weniger universell als Ancestral Recall.",
       "sourceIds": [
-        "REDDIT-POWERED-FEB26"
+        "REDDIT-POWERED-FEB26",
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "historicalCubeEvidence": "Frühere Powered-Cube-Daten/Community-Diskussion liefern Kontext zu Archetypen und Konsistenz. Nicht als aktuelle Einzelkartenbewertung übernehmen."
     },
     {
       "name": "Brazen Borrower",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -2891,19 +2937,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Flexibler Tempo-Pick: Petty Theft beantwortet kurzfristig ein problematisches Nichtland-Permanent, danach bleibt ein fli"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Flexibler Tempo-Pick: Petty Theft beantwortet kurzfristig ein problematisches Nichtland-Permanent, danach bleibt ein fliegender Threat. Die Bounce-Seite ist kein permanentes Removal, gewinnt aber Zeit und kann gegnerische teure Züge zurückwerfen. Besonders gut in blauem Tempo und Dimir; als reiner Control-Finisher eher mittelstark.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Chandra, Chill of Compliance",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -2915,19 +2969,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Oracle-Text und Farbidentität verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Die Karte steht im blauen Abschnitt der Datenbank. Vor einer eigenen Bewertung muss die genaue Oracle-Fassung und ihre Rolle im aktuellen Cube bestätigt werden; eine Farbsortierung allein reicht nicht für eine seriöse Analyse.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26"
+      ]
     },
     {
       "name": "Consider",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 5.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -2939,19 +2999,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein günstiger Instant, der die oberste Karte prüft und den Friedhof füllt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein günstiger Instant, der die oberste Karte prüft und den Friedhof füllt. Der Effekt ist sauber, aber im Powered Cube konkurriert er mit stärkeren Cantrips und echtem Kartenvorteil. Wird besser mit Delirium, Reanimation, Flashback-/Escape-Effekten und Abhorrent Oculus; als bloßer Ersatz für Ponder oder Preordain deutlich schwächer.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Consult the Star Charts",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -2963,19 +3031,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Oracle-Text und aktuelle Draftrolle prüfen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Die Karte ist als blauer Kartenauswahl-/Draw-Slot plausibel, aber ohne verifizierte Oracle-Fassung will ich weder Effizienz noch Vergleich zu Ponder/Preordain behaupten. Score bleibt offen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26"
+      ]
     },
     {
       "name": "Counterspell",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -2998,19 +3072,27 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Zwei blaue Mana für einen echten Hard-Counter ist effizient und verlässlich"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Zwei blaue Mana für einen echten Hard-Counter ist effizient und verlässlich. Die doppelte blaue Anforderung schränkt allerdings Splash-Decks ein, und im Cube kann es riskant sein, früh komplett offen zu bleiben, wenn der Gegner mehrere billige Threats spielt. Ein sehr guter Control-Pick, in Tempo ebenfalls stark, wenn die Manabasis zuverlässig UU liefert.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Cryptic Command",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3022,19 +3104,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Vier Mana und drei blaue Symbole machen die Karte anspruchsvoll, aber die Modi erlauben Counter, Bounce, Tap-out und Kar"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Vier Mana und drei blaue Symbole machen die Karte anspruchsvoll, aber die Modi erlauben Counter, Bounce, Tap-out und Kartenziehen in flexiblen Kombinationen. Der große Nachteil ist das Tempo: Im Powered Cube kann ein Vier-Mana-Counter zu spät kommen. In echtem Blue Control mit stabiler UU/UUU-Manabasis stark, in mehrfarbigen Goodstuff-Decks oft zu klobig.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Daze",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.4,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3046,19 +3136,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kostenloser Schutz für frühe Tempo-Vorsprünge, solange du eine Insel zurückgeben kannst"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kostenloser Schutz für frühe Tempo-Vorsprünge, solange du eine Insel zurückgeben kannst. Daze ist am besten, wenn du früh eine Bedrohung legst und den Gegner beim Auskurven bestrafst; im langen Spiel verliert der Tax-Counter stark an Wirkung. In blauem Aggro/Tempo deutlich besser als in langsamem Control, das seine Länder nicht zurückgeben möchte.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Dress Down",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3070,7 +3168,9 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Zwei-Mana-Flash-Enchantment, das Kreaturen bis zum Zugende ihre Fähigkeiten nimmt und sich beim Eintritt ersetzt"
+      ],
       "synergies": [
         {
           "name": "Dress Down + Uro, Titan of Nature's Wrath",
@@ -3085,10 +3185,14 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Zwei-Mana-Flash-Enchantment, das Kreaturen bis zum Zugende ihre Fähigkeiten nimmt und sich beim Eintritt ersetzt. Kann ETB-Fähigkeiten ausschalten, gegnerische Combat-Tricks stören und mit Uro eine bekannte Timing-Synergie bilden. Als Einzelkarte situativ, aber der Cantrip senkt das Risiko; kein universeller Removal-Ersatz.",
       "sourceIds": [
         "WIZ-DEC26",
-        "VICE-DEC26"
+        "VICE-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "existingRole": "Temporärer Kreaturen-/ETB-Hate",
       "existingTags": [
@@ -3102,10 +3206,10 @@
     {
       "name": "Echo of Eons",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3117,19 +3221,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein Wheel-Effekt, der beide Spieler neue Hände ziehen lässt und aus dem Friedhof per Flashback wiederkommen kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein Wheel-Effekt, der beide Spieler neue Hände ziehen lässt und aus dem Friedhof per Flashback wiederkommen kann. Das kann Combo-Decks explosiv machen, füllt aber auch die Hand des Gegners neu und ist ohne Mana-/Friedhofssetup riskant. Mit Lion's Eye Diamond, Underworld Breach oder Wheel-Payoffs deutlich besser; nicht als gewöhnlicher Drawspell bewerten.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Emeritus of Ideation",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3141,19 +3253,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Neue Karte; Oracle-Text prüfen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Die genaue Fähigkeit und Manakurve sind vor einer unabhängigen Pickbewertung zu verifizieren. Bis dahin nur als noch offene blaue Karte geführt.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26"
+      ]
     },
     {
       "name": "Enduring Curiosity",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3175,13 +3293,19 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Ein aggressiver Value-Threat, der Karten zieht, wenn deine Kreaturen dem Gegner Kampfschaden zufügen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Ein aggressiver Value-Threat, der Karten zieht, wenn deine Kreaturen dem Gegner Kampfschaden zufügen. Die Karte belohnt ein breites Board aus günstigen Angreifern und passt deshalb besonders in Dimir Tempo beziehungsweise blaue Aggro-Shells. Ohne frühe Kreaturen ist sie ein teurer, langsamer Value-Körper; im passenden Deck aber ein starker Motor.",
       "sourceIds": [
         "WIZ-DEC26",
-        "VICE-DEC26"
+        "VICE-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "existingRole": "Blauer Aggro-/Value-Baustein",
       "existingTags": [
@@ -3195,10 +3319,10 @@
     {
       "name": "Faerie Mastermind",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3220,19 +3344,27 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Günstiger Flash-Flieger, der gegnerisches zusätzliches Ziehen in Karten für dich umwandeln kann und selbst Karten ziehen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Günstiger Flash-Flieger, der gegnerisches zusätzliches Ziehen in Karten für dich umwandeln kann und selbst Karten ziehen kann. Er ist besonders gut gegen Wheels und gegnerische Draw-Engines, bleibt aber auch als Evasion-Body brauchbar. In Tempo- und Flash-Decks stärker als in reinem Control; sein Ceiling hängt von der gegnerischen Draw-Dichte ab.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Fblthp, Impossibly Lost",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 5.8,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3255,13 +3387,19 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Wizards führt Fblthp als alternative Win-Condition für Control/Combo-Control"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Wizards führt Fblthp als alternative Win-Condition für Control/Combo-Control. Ohne die vollständige Text- und Deckkontextprüfung ist seine Rolle aber nicht mit einem generischen Control-Finisher gleichzusetzen. Der wichtige Draftpunkt: Er ist ein spezieller Plan für ein Deck, das seine Bibliothek oder bestimmte Kartenressourcen gezielt manipuliert, kein automatischer früher blauer Pick.",
       "sourceIds": [
         "WIZ-DEC26",
-        "VICE-DEC26"
+        "VICE-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "existingRole": "Alternative Win Condition",
       "existingTags": [
@@ -3274,10 +3412,10 @@
     {
       "name": "Flash",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 5.9,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3300,7 +3438,9 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Extrem mächtiger Effekt, aber ein fragiler Draft-Pick: Du brauchst ein geeignetes großes Kreaturen-Ziel und die richtige"
+      ],
       "synergies": [
         {
           "name": "Flash + Vaultborn Tyrant",
@@ -3314,10 +3454,13 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Extrem mächtiger Effekt, aber ein fragiler Draft-Pick: Du brauchst ein geeignetes großes Kreaturen-Ziel und die richtige Hand zur richtigen Zeit. Historische Powered-Cube-Daten beschrieben Flash-Decks als explosiv, aber inkonsistent, wenn Flash nicht gezogen wurde. Ohne mehrere gute Ziele und einen Plan B kann Flash ein toter Pick sein; nicht mit der Stärke eines fertigen Constructed-Combos gleichsetzen.",
       "sourceIds": [
         "WIZ-DEC26",
-        "REDDIT-POWERED-FEB26"
+        "REDDIT-POWERED-FEB26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "existingRole": "Cheaty-Enabler",
       "existingTags": [
@@ -3330,10 +3473,10 @@
     {
       "name": "Flitterwing Nuisance",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3345,19 +3488,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Neue Karte; Oracle-Text prüfen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Für eine Cube-Bewertung sind Kosten, Kartentyp, Evasion und mögliche Synergien entscheidend. Diese Details sind hier noch nicht zuverlässig genug bestätigt; kein erfundener Score.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26"
+      ]
     },
     {
       "name": "Floodpits Drowner",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3379,13 +3528,19 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Günstiger Flash-Tempo-Baustein, der eine gegnerische Kreatur kurzfristig aus dem Weg nehmen kann und in blauen Aggro-Dec"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Günstiger Flash-Tempo-Baustein, der eine gegnerische Kreatur kurzfristig aus dem Weg nehmen kann und in blauen Aggro-Decks besonders gut mit Ninjutsu- und Evasion-Plänen zusammenarbeitet. Die temporäre Interaktion gewinnt Zeit, beseitigt das Problem aber nicht endgültig. In Dimir Tempo gut, in langsamem Control weniger überzeugend.",
       "sourceIds": [
         "WIZ-DEC26",
-        "VICE-DEC26"
+        "VICE-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "existingRole": "Blauer Aggro-/Tempo-Baustein",
       "existingTags": [
@@ -3399,10 +3554,10 @@
     {
       "name": "Force of Negation",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.1,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3414,19 +3569,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kostenlose Interaktion gegen nichtkreative Spells außerhalb deines Zuges ist im Powered Cube enorm wichtig, weil sie Com"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kostenlose Interaktion gegen nichtkreative Spells außerhalb deines Zuges ist im Powered Cube enorm wichtig, weil sie Combo-Züge und gegnerische Bomben unterbrechen kann. Der Pitch-Modus kostet eine blaue Karte, also echten Kartenvorteil; trotzdem ist die Möglichkeit, auch ohne offenes Mana zu reagieren, sehr wertvoll. Früher Pick für blaue Control- und Combo-Decks.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Force of Will",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 9.1,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3449,22 +3612,28 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Eine der wichtigsten Sicherheitskarten im Format: Sie beantwortet einen kritischen Spell auch dann, wenn du ausgetappt b"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Eine der wichtigsten Sicherheitskarten im Format: Sie beantwortet einen kritischen Spell auch dann, wenn du ausgetappt bist. Der alternative Kostenmodus tauscht zwei Karten gegen eine, doch das Verhindern eines gegnerischen Game-Winners rechtfertigt den Preis oft. Sehr früher Pick in praktisch jedem blauen Deck, besonders wichtig gegen Fast-Mana- und Combo-Starts.",
       "sourceIds": [
-        "REDDIT-POWERED-FEB26"
+        "REDDIT-POWERED-FEB26",
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "historicalCubeEvidence": "Frühere Powered-Cube-Daten/Community-Diskussion liefern Kontext zu Archetypen und Konsistenz. Nicht als aktuelle Einzelkartenbewertung übernehmen."
     },
     {
       "name": "Hullbreacher",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3487,7 +3656,9 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Flash-Kreatur, die gegnerisches Kartenziehen in Treasure-Ressourcen umwandelt und mit Wheel of Fortune eine massive Swin"
+      ],
       "synergies": [
         {
           "name": "Wheel of Fortune + Hullbreacher",
@@ -3501,9 +3672,13 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Flash-Kreatur, die gegnerisches Kartenziehen in Treasure-Ressourcen umwandelt und mit Wheel of Fortune eine massive Swing-Situation erzeugen kann. Der Einzelkartenwert hängt davon ab, ob der Gegner zusätzliche Karten zieht; Flash und ein relevanter Körper machen sie dennoch gut. Sehr hoher Pick in Control/Combo-Control, aber aufpassen: die Wheel-Synergie ist stark, keine Infinite-Combo.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "existingRole": "Control-/Combo-Control-Payoff",
       "existingTags": [
@@ -3516,10 +3691,10 @@
     {
       "name": "Jace, the Mind Sculptor",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.2,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3531,19 +3706,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Vier-Mana-Planeswalker mit mehreren sofort relevanten Modi: Kartenqualität verbessern, Karten ziehen, Kreaturen zurücksc"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Vier-Mana-Planeswalker mit mehreren sofort relevanten Modi: Kartenqualität verbessern, Karten ziehen, Kreaturen zurückschicken und mit der ultimativen Fähigkeit Spiele beenden. Im Powered Cube ist die Frage, ob du den Zug überlebst und Jace schützen kannst; als stabilisierender Control-Pick hervorragend, aber nicht so automatisch wie Power Nine oder Premium-Removal.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Jace, Vryn's Prodigy",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3555,19 +3738,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Günstiger Looting-Body, der später zu einem Planeswalker mit Spell-Reuse wird"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Günstiger Looting-Body, der später zu einem Planeswalker mit Spell-Reuse wird. Er füllt den Friedhof, verbessert die Hand und kann in längeren Spielen Kartenvorteil erzeugen. Der Transformationsaufwand und die Anfälligkeit eines kleinen Körpers kosten Tempo; besonders gut in Spells-, Reanimator- und Control-Decks mit vielen hochwertigen Instants und Sorceries.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Lieutenant Commander Data",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3579,19 +3770,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Neue Karte; Oracle-Text prüfen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Die Karte ist Teil des aktuellen Star-Trek-Pakets. Ohne bestätigte Oracle-Fassung kann ich Artefakt-, Value- oder Combo-Rolle nicht sauber bewerten; Score bleibt offen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26"
+      ]
     },
     {
       "name": "Loch Mare",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3603,19 +3800,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Oracle-Text und Rolle verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Der Name allein reicht nicht, um Kosten, Kartenvorteil und Deckrolle zu bestimmen. Vor einem eigenen Rating muss der Kartentext geprüft werden.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26"
+      ]
     },
     {
       "name": "Lórien Revealed",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.1,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3627,19 +3830,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein ungewöhnlich flexibler Landcycler und späterer Drawspell: früh kann es eine Insel suchen, spät mehrere Karten ziehen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein ungewöhnlich flexibler Landcycler und späterer Drawspell: früh kann es eine Insel suchen, spät mehrere Karten ziehen. Diese Moduswahl verbessert die Manakonsistenz und verhindert, dass die Karte im Late Game tot ist. Besonders gut in mehrfarbigen Control- und Combo-Decks; als reiner Drawspell nicht so effizient wie die besten blauen Karten.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Lose Focus",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 5.9,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3651,19 +3862,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein günstiger Counter mit Replicate, der im frühen Spiel einen Spell beantworten kann und später mehrere Spells oder zus"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein günstiger Counter mit Replicate, der im frühen Spiel einen Spell beantworten kann und später mehrere Spells oder zusätzliche Ziele abdecken kann. Die Skalierung kostet allerdings viel Mana und macht die Karte im Powered Cube langsamer als Premium-Counter. Ein spielbarer Control-Füller, aber kein Grund, früh in Blau einzusteigen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Malcolm, Alluring Scoundrel",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3685,19 +3904,27 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Günstiger evasiver Threat, der durch erfolgreiche Angriffe Kartenqualität und später zusätzliche Value-Züge erzeugen kan"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Günstiger evasiver Threat, der durch erfolgreiche Angriffe Kartenqualität und später zusätzliche Value-Züge erzeugen kann. Er passt in Dimir Tempo und in Decks, die wiederholt angreifen wollen; ohne Schutz oder freie Angriffe bleibt der Ertrag langsam. Solide Synergie-Karte, aber nicht auf dem Niveau der besten blauen Zwei-Drops.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Mana Drain",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 9,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3720,22 +3947,28 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Zwei-Mana-Hard-Counter, der im nächsten Main Phase zusätzlich farbloses Mana erzeugt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Zwei-Mana-Hard-Counter, der im nächsten Main Phase zusätzlich farbloses Mana erzeugt. Das macht einen erfolgreichen Counter nicht nur zu Interaktion, sondern kann direkt einen massiven Tempo-Sprung in einen Planeswalker oder Finisher ermöglichen. Die doppelte blaue Anforderung ist real, aber in einem blauen Deck ist Mana Drain ein Premium-Pick.",
       "sourceIds": [
-        "REDDIT-POWERED-FEB26"
+        "REDDIT-POWERED-FEB26",
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "historicalCubeEvidence": "Frühere Powered-Cube-Daten/Community-Diskussion liefern Kontext zu Archetypen und Konsistenz. Nicht als aktuelle Einzelkartenbewertung übernehmen."
     },
     {
       "name": "Mana Leak",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3747,19 +3980,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Früher Zwei-Mana-Counter, der gegnerische Spells oft zuverlässig stoppt, später aber durch drei Mana bezahlt werden kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Früher Zwei-Mana-Counter, der gegnerische Spells oft zuverlässig stoppt, später aber durch drei Mana bezahlt werden kann. In Tempo- und Control-Decks nützlich, um den kritischen frühen Zug zu überbrücken; im Late Game deutlich schlechter als Counterspell oder Mana Drain. Gute Interaktion, aber kein Premium-First-Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Memory Lapse",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3771,19 +4012,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Zwei-Mana-Counter, der den gegnerischen Spell oben auf dessen Bibliothek legt statt ihn dauerhaft zu neutralisieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Zwei-Mana-Counter, der den gegnerischen Spell oben auf dessen Bibliothek legt statt ihn dauerhaft zu neutralisieren. Das ist besonders stark, wenn du den Gegner in einem kritischen Zug vom Ausspielen einer Bombe abhältst und mit Druck die verlorene Zeit ausnutzt. In Tempo besser als in Decks, die nur auf langfristige Kontrolle setzen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Mystic Confluence",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3795,19 +4044,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fünf-Mana-Flexspell, der zwischen Counter, Bounce und Kartenziehen kombiniert werden kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fünf-Mana-Flexspell, der zwischen Counter, Bounce und Kartenziehen kombiniert werden kann. In langen Control-Spielen bietet er viel Auswahl und kann mehrere Probleme nacheinander angehen; fünf Mana sind jedoch im Powered Cube ein erheblicher Tempoaufwand. Ein guter Top-End-Pick, wenn dein Deck tatsächlich die Zeit und die blaue Manabasis hat.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Mystical Tutor",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3819,19 +4076,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein-Mana-Instant, der ein Instant- oder Sorcery-Ziel oben auf die Bibliothek legt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein-Mana-Instant, der ein Instant- oder Sorcery-Ziel oben auf die Bibliothek legt. Findet die passende Combo- oder Interaktionskarte, ersetzt sich aber nicht selbst und kostet damit Tempo beziehungsweise Kartenvorteil. Besonders stark mit Ancestral Recall, Time Walk, Wheel- und Breach-Linien; ohne hochwertige Ziele deutlich schwächer.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Narset, Parter of Veils",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.7,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3843,19 +4108,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Drei-Mana-Planeswalker, der gegnerisches zusätzliches Ziehen einschränkt und selbst mehrere Karten nach und nach finden "
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Drei-Mana-Planeswalker, der gegnerisches zusätzliches Ziehen einschränkt und selbst mehrere Karten nach und nach finden kann. In einem Cube mit Wheels kann Narset ganze gegnerische Hände entwerten; auch ohne Combo ist der Kartenvorteil gut. Sie ist am besten in Control, muss aber geschützt werden und ist kein sofortiges Removal.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Occult Epiphany",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 5.7,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3867,19 +4140,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein variabler Instant, der Karten zieht und zugleich den Friedhof füllt beziehungsweise einen fliegenden Token erzeugt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein variabler Instant, der Karten zieht und zugleich den Friedhof füllt beziehungsweise einen fliegenden Token erzeugt. Das kann in einem langen Control-Spiel stark sein, benötigt aber viel Mana und eine passende Hand, um den Token sinnvoll zu skalieren. Als generischer Drawspell im Powered Cube eher ein später Pick; besser in Graveyard- und Flash-Shells.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Oracle of the Alpha",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3891,19 +4172,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein Value-Body, der die Power Nine in die Bibliothek mischt und dadurch ein spätes High-Ceiling erzeugt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein Value-Body, der die Power Nine in die Bibliothek mischt und dadurch ein spätes High-Ceiling erzeugt. Der Effekt ist nicht dasselbe wie die Power Nine direkt auf der Hand zu haben: Du musst die Karten erst ziehen und die Kreatur kostet mehrere Mana. Interessant für längere Value-Decks, aber nicht als First Pick auf dem Niveau echter Power-Karten.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Ponder",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.6,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3915,22 +4204,28 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Einer der besten Ein-Mana-Cantrips: drei Karten ansehen, Reihenfolge verbessern und bei Bedarf mischen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Einer der besten Ein-Mana-Cantrips: drei Karten ansehen, Reihenfolge verbessern und bei Bedarf mischen. Er macht Starts konsistenter, findet Länder oder Combo-Pieces und kostet kaum Tempo. In fast jedem blauen Deck hervorragend; mit Fetchlands noch besser, weil schlechte Karten nach dem Ponder entfernt werden können.",
       "sourceIds": [
-        "REDDIT-POWERED-FEB26"
+        "REDDIT-POWERED-FEB26",
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "historicalCubeEvidence": "Frühere Powered-Cube-Daten/Community-Diskussion liefern Kontext zu Archetypen und Konsistenz. Nicht als aktuelle Einzelkartenbewertung übernehmen."
     },
     {
       "name": "Preordain",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.2,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3942,19 +4237,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein-Mana-Cantrip, der zwei Karten scryen und anschließend eine ziehen lässt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein-Mana-Cantrip, der zwei Karten scryen und anschließend eine ziehen lässt. Weniger flexibel als Ponder bei der Kartenauswahl, aber sehr verlässlich und verbessert frühe Landdrops wie auch spätere Topdecks. In Control und Combo gleichermaßen stark; ein früher Pick, weil er die Konsistenz des gesamten Decks erhöht.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Proft's Eidetic Memory",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.3,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3966,7 +4269,9 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein Draw-Payoff, der aus zusätzlichen Karten und großen Zieheffekten eine Bedrohung machen kann"
+      ],
       "synergies": [
         {
           "name": "Proft's Eidetic Memory + Wheel of Fortune",
@@ -3980,10 +4285,14 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Ein Draw-Payoff, der aus zusätzlichen Karten und großen Zieheffekten eine Bedrohung machen kann. Ohne ausreichend Karten-Zieh-Effekte ist die Karte kein eigenständiger Motor und kann zu wenig Boardpräsenz liefern. Mit Wheel of Fortune oder wiederholtem Kartenziehen deutlich besser; deshalb als Synergie-Pick und nicht als generische blaue Bombe bewerten.",
       "sourceIds": [
         "WIZ-DEC26",
-        "VICE-DEC26"
+        "VICE-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "existingRole": "Draw-Payoff",
       "existingTags": [
@@ -3997,10 +4306,10 @@
     {
       "name": "Quantum Riddler",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4012,19 +4321,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein sehr starker blauer Threat, der sowohl als eigenständige Bedrohung als auch als Value-Karte relevant ist"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein sehr starker blauer Threat, der sowohl als eigenständige Bedrohung als auch als Value-Karte relevant ist. Er verlangt nicht dieselbe enge Unterstützung wie ein Combo-Piece und kann Control-Decks einen klaren Abschluss geben. Die genaue Draft-Priorität hängt von Manakurve und Oracle-Textdetails ab; im aktuellen Cube gehört er aber zu den attraktivsten blauen Karten.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Remand",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4036,19 +4353,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Zwei-Mana-Tempo-Counter, der den Spell zurück auf die Hand gibt und eine Karte zieht"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Zwei-Mana-Tempo-Counter, der den Spell zurück auf die Hand gibt und eine Karte zieht. Er ersetzt sich selbst und kauft einen Zug, beantwortet die gegnerische Karte aber nicht dauerhaft. In Tempo/Combo gut, um ein Fenster zu öffnen; in Control gegen wiederholt ausspielbare Bomben schwächer als Hard-Counter.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Saheeli, Sublime Artificer",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4060,28 +4385,40 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Drei-Mana-Planeswalker, der aus Noncreature-Spells wiederholt Servo-Artefakte erzeugt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Drei-Mana-Planeswalker, der aus Noncreature-Spells wiederholt Servo-Artefakte erzeugt. Das verbindet blaue Spells mit Artefakt-Dichte und liefert Blocker oder Angreifer, während du Counter und Cantrips spielst. Besonders gut in Spells-/Artifact-Shells; ohne genügend Noncreature-Spells ist sie nur ein langsamer Value-Permanent.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Scotty, Miracle Worker",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Neue Karte; Oracle-Text und Combo-Funktion prüfen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Wizards hebt Scotty als möglichen blauen Engine-/Combo-Baustein hervor. Das ist ein relevantes Signal, aber für eine Picknote brauche ich die genaue Fähigkeit und ihre tatsächliche Abhängigkeit von anderen Spells.",
       "sourceIds": [
         "WIZ-DEC26",
-        "VICE-DEC26"
+        "VICE-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26"
       ],
       "existingRole": "Blauer Engine-/Combo-Baustein",
       "existingTags": [
@@ -4096,10 +4433,10 @@
     {
       "name": "Seasoned Cryomancer",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4111,19 +4448,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Neue Karte; Oracle-Text prüfen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Die Karte ist neu beziehungsweise ungewöhnlich genug, dass ich Kosten und Fähigkeit vor einer Note verifizieren muss. Ich übernehme keine externe Stufe als eigenen Score.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26"
+      ]
     },
     {
       "name": "Show and Tell",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 5.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4146,13 +4489,18 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Ein sehr hoher Ceiling-Enabler, der dir und dem Gegner erlaubt, ein Permanent aus der Hand ins Spiel zu legen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Ein sehr hoher Ceiling-Enabler, der dir und dem Gegner erlaubt, ein Permanent aus der Hand ins Spiel zu legen. Der Gegner bekommt denselben Vorteil, weshalb du deutlich bessere Ziele oder eine klare asymmetrische Situation brauchst. Historische Powered-Cube-Diskussionen beschreiben die Strategie als fragil; ohne mehrere Premium-Ziele ist Show and Tell ein riskanter Pick.",
       "sourceIds": [
         "WIZ-DEC26",
-        "REDDIT-POWERED-FEB26"
+        "REDDIT-POWERED-FEB26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "existingRole": "Cheaty-Enabler",
       "existingTags": [
@@ -4165,10 +4513,10 @@
     {
       "name": "Snapcaster Mage",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.4,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4180,19 +4528,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Flash-Kreatur, die einen Instant oder Sorcery aus dem Friedhof erneut wirken lässt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Flash-Kreatur, die einen Instant oder Sorcery aus dem Friedhof erneut wirken lässt. In einem Cube mit hochwertigen Cantrips, Countern, Removal und Power-Spells ist der Zugriff auf einen zweiten Effekt sehr wertvoll. Der Körper ist klein und Flashback kostet zusätzlich Mana; am besten in Control/Tempo mit einer hohen Dichte an guten Spells.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Spell Pierce",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4204,19 +4560,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein-Mana-Counter für Nichtkreatur-Spells, der im frühen Spiel viele wichtige Karten schützt oder Combo-Züge stoppt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein-Mana-Counter für Nichtkreatur-Spells, der im frühen Spiel viele wichtige Karten schützt oder Combo-Züge stoppt. Später kann der Gegner zwei Mana bezahlen, wodurch die Karte an Zuverlässigkeit verliert. In Tempo und Combo-Control gut, um ein kritisches Fenster zu verteidigen; als einziger Counter im Deck nicht ausreichend.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Sphinx of False Conclusions",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4228,19 +4592,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Oracle-Text und Deckrolle verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Die Karte kann je nach Kosten und Trigger eine Value- oder Combo-Rolle haben. Ohne bestätigten Text wäre jede genaue Bewertung spekulativ.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26"
+      ]
     },
     {
       "name": "Stern Scolding",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 5.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4252,19 +4622,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Sehr günstiger Counter gegen Kreaturen mit Stärke oder Widerstandskraft 2 oder weniger"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Sehr günstiger Counter gegen Kreaturen mit Stärke oder Widerstandskraft 2 oder weniger. Im Cube trifft er viele effiziente Utility-Kreaturen und frühe Engines, aber nicht die großen Finisher und viele entscheidende Bomben. Ein guter Sideboard- beziehungsweise Meta-Main-Deck-Pick, wenn die relevante Kreaturendichte hoch ist.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Stock Up",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4276,19 +4654,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fünf Karten ansehen und zwei auf die Hand nehmen ist ein solider Kartenauswahl-Effekt, kostet aber drei Mana und sorcery"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fünf Karten ansehen und zwei auf die Hand nehmen ist ein solider Kartenauswahl-Effekt, kostet aber drei Mana und sorcery speed. In Control findet es Länder, Antworten und Finisher; in Tempo ist der Zug oft zu langsam, wenn du das Board nicht bereits stabilisiert hast. Guter Value-Pick, aber kein Premium-Drawspell.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Stormchaser's Talent",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4300,19 +4686,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein günstiges Spells-Permanent, das mit wiederholten Instants und Sorceries zusätzliche Boardpräsenz beziehungsweise Val"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein günstiges Spells-Permanent, das mit wiederholten Instants und Sorceries zusätzliche Boardpräsenz beziehungsweise Value aufbauen kann. Der Wert hängt stark von der Anzahl billiger Spells und der Zeit ab, die das Deck bekommt. In Izzet Spells besser als in generischem Control; ohne passende Dichte eher ein Synergie-Füller.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Subtlety",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.7,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4324,19 +4718,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Flash-Elemental, das eine gegnerische Kreatur oder einen Planeswalker temporär auf die Bibliothek legen kann und sich be"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Flash-Elemental, das eine gegnerische Kreatur oder einen Planeswalker temporär auf die Bibliothek legen kann und sich bei Bedarf über Evoke für null Mana spielen lässt. Es ist kein endgültiges Removal, aber ein starker Tempo- und Schutz-Spell, der gegnerische Starts unterbricht. Die Pitch-Kosten sind real; in blauen Tempo- und Control-Decks dennoch sehr wertvoll.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Suspicious Stowaway",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4358,13 +4760,19 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Günstiger evasiver Angreifer, der bei erfolgreichem Kampfschaden Karten zieht und später in einen wertvolleren Körper tr"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Günstiger evasiver Angreifer, der bei erfolgreichem Kampfschaden Karten zieht und später in einen wertvolleren Körper transformiert. Die Karte passt in Dimir Tempo und Ninjutsu-Pläne, braucht aber freie Angriffe und etwas Zeit. In einer offenen Boardposition stark, als früher Blocker oder gegen viele kleine Kreaturen deutlich weniger beeindruckend.",
       "sourceIds": [
         "WIZ-DEC26",
-        "VICE-DEC26"
+        "VICE-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "existingRole": "Blauer Aggro-/Tempo-Baustein",
       "existingTags": [
@@ -4378,10 +4786,10 @@
     {
       "name": "Tamiyo, Inquisitive Student",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4393,19 +4801,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein-Mana-Start, der früh Kartenqualität und später einen Planeswalker mit starkem Value-Potenzial liefern kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein-Mana-Start, der früh Kartenqualität und später einen Planeswalker mit starkem Value-Potenzial liefern kann. Sie passt in Control, Tempo und Graveyard-Shells, weil sie früh Druck beziehungsweise Ressourcen aufbaut und sich gut in einen längeren Spielplan einfügt. Sehr hoher Pickwert durch niedrige Kosten und mehrere Rollen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Thassa's Oracle",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.9,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4417,7 +4833,9 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein günstiger Körper mit einem potenziell sofortigen Sieg-Trigger, wenn die Bibliothek klein genug ist"
+      ],
       "synergies": [
         {
           "name": "Doomsday + Thassa's Oracle",
@@ -4431,16 +4849,22 @@
         }
       ],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein günstiger Körper mit einem potenziell sofortigen Sieg-Trigger, wenn die Bibliothek klein genug ist. Ohne gezielte Bibliotheksmanipulation ist der Effekt meist kein normaler Value-ETB; mit Doomsday oder passenden Combo-Linien wird er zum Finisher. Deshalb ein schmaler Combo-Pick, der ohne Doomsday/Setup nicht über generische blaue Karten genommen werden sollte.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "The Theorist, Jace Beleren",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4452,19 +4876,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Neue Karte; Oracle-Text prüfen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Die genaue Manakurve, Fähigkeiten und mögliche Combo-Verbindungen müssen verifiziert werden, bevor ich eine eigene Pickpriorität vergebe.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26"
+      ]
     },
     {
       "name": "Three Steps Ahead",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.3,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4476,19 +4906,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Flexibler Instant, der je nach verfügbarem Mana kopieren, countern oder Kartenwert erzeugen kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Flexibler Instant, der je nach verfügbarem Mana kopieren, countern oder Kartenwert erzeugen kann. Die Modi machen ihn in vielen Spielphasen nützlich, doch die stärkeren Varianten benötigen deutlich mehr Mana. Gute Control-Karte mit hohem Late-Game-Ceiling; im frühen Draft nicht so effizient wie Mana Drain oder Force of Will.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Thundertrap Trainer",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.6,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4500,19 +4938,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein günstiger Spells-Value-Baustein, der in einem Deck mit Instants und Sorceries zusätzliche Kartenqualität und Boardpr"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein günstiger Spells-Value-Baustein, der in einem Deck mit Instants und Sorceries zusätzliche Kartenqualität und Boardpräsenz liefern kann. Besonders attraktiv in Izzet- oder blau-roten Spells-Shells; als isolierter Körper ist er nicht automatisch ein Premium-Pick. Die Bewertung steigt mit der Dichte billiger Spells.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Time Spiral",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.6,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4524,19 +4970,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Sechs-Mana-Wheel, das die Hände beider Spieler erneuert und die eigenen Länder wieder enttappt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Sechs-Mana-Wheel, das die Hände beider Spieler erneuert und die eigenen Länder wieder enttappt. In einem Deck mit Mana-Artefakten oder starken Draw-Payoffs kann das einen explosiven Zug ermöglichen; ohne Setup füllt es auch die gegnerische Hand und kostet viel Mana. Starker Build-around/Top-End, aber kein universeller früher Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Time Walk",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 10,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4548,22 +5002,28 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Zwei Mana für einen zusätzlichen Zug ist im Draft außergewöhnlich stark: Du erhältst eine weitere Draw-Step-, Combat- un"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Zwei Mana für einen zusätzlichen Zug ist im Draft außergewöhnlich stark: Du erhältst eine weitere Draw-Step-, Combat- und Main-Phase, während der Gegner keinen Zug bekommt. Besonders brutal mit Kreaturen, Planeswalkern und Mana-Artefakten, aber auch ohne spezielle Synergie fast immer ein Premium-Pick. Gehört zu den allerbesten Karten des gesamten Cubes.",
       "sourceIds": [
-        "REDDIT-POWERED-FEB26"
+        "REDDIT-POWERED-FEB26",
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "historicalCubeEvidence": "Frühere Powered-Cube-Daten/Community-Diskussion liefern Kontext zu Archetypen und Konsistenz. Nicht als aktuelle Einzelkartenbewertung übernehmen."
     },
     {
       "name": "Timetwister",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.2,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4575,19 +5035,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Drei-Mana-Wheel, das beide Spieler ihre Hände und Friedhöfe in die Bibliothek mischen und sieben neue Karten ziehen läss"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Drei-Mana-Wheel, das beide Spieler ihre Hände und Friedhöfe in die Bibliothek mischen und sieben neue Karten ziehen lässt. Es kann Combo- und Artifact-Decks neu aufladen, aber auch dem Gegner Ressourcen geben und eigene Friedhofspläne zurücksetzen. Sehr stark in Decks, die den Kartentausch asymmetrisch nutzen; nicht ganz so universell wie Ancestral Recall.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Tinker",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4609,7 +5077,9 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Ein Artefakt für drei Mana opfern, um ein beliebiges Artefakt direkt ins Spiel zu bringen, kann Spiele sofort kippen"
+      ],
       "synergies": [
         {
           "name": "Tinker + Artefakt-Futter + Bolas's Citadel",
@@ -4623,10 +5093,13 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Ein Artefakt für drei Mana opfern, um ein beliebiges Artefakt direkt ins Spiel zu bringen, kann Spiele sofort kippen. Die Karte benötigt jedoch Futter und ein Ziel, das den Aufwand rechtfertigt; historische Powered-Cube-Daten zeigen, dass solche Cheat-Decks stark, aber inkonsistent sein können. Hoher Pick, wenn Artefakt-Futter und ein Premium-Ziel vorhanden sind, sonst riskanter als sein Ceiling vermuten lässt.",
       "sourceIds": [
         "WIZ-DEC26",
-        "REDDIT-POWERED-FEB26"
+        "REDDIT-POWERED-FEB26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "existingRole": "Artifact-Cheaty-Enabler",
       "existingTags": [
@@ -4640,10 +5113,10 @@
     {
       "name": "Tishana's Tidebinder",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4655,19 +5128,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Flash-Kreatur, die einen ausgelösten oder aktivierten Effekt neutralisieren und gegnerische Fähigkeiten vorübergehend au"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Flash-Kreatur, die einen ausgelösten oder aktivierten Effekt neutralisieren und gegnerische Fähigkeiten vorübergehend ausschalten kann. Im Powered Cube ist die Flexibilität wichtig, weil sie Planeswalker-, Artefakt- und Kreaturen-Engines treffen kann. Der Körper ist fair und die Wirkung situationsabhängig, aber als Tempo-Interaktion solide.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Trinket Mage",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.6,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4679,19 +5160,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Drei-Mana-Kreatur, die ein Artefakt mit Manawert eins oder weniger findet"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Drei-Mana-Kreatur, die ein Artefakt mit Manawert eins oder weniger findet. Die Karte wird mit Black Lotus, Moxen, Baubles, Aether Spellbomb und anderen hochwertigen Zielen deutlich besser; ohne genügend Treffer ist sie ein langsamer Tutor auf eine kleine Auswahl. In Artifact- und Urza-Shells solider Synergie-Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "True-Name Nemesis",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4703,19 +5192,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Dreimana-Kreatur, die gegen den gewählten Gegner kaum zu blocken oder zu entfernen ist und dadurch ein verlässlicher Thr"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Dreimana-Kreatur, die gegen den gewählten Gegner kaum zu blocken oder zu entfernen ist und dadurch ein verlässlicher Threat sein kann. Sie ist besonders gut, wenn du sie mit Equipment oder zusätzlichem Druck kombinierst; als defensive Karte stabilisiert sie nicht automatisch gegen breite Boards. Ein starker, aber nicht universeller Midgame-Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Upheaval",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.4,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4738,7 +5235,9 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Ein massiver Reset, der alle Nichtland-Permanents auf die Hand zurückbringt"
+      ],
       "synergies": [
         {
           "name": "Upheaval + Mana Vault",
@@ -4752,16 +5251,22 @@
         }
       ],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein massiver Reset, der alle Nichtland-Permanents auf die Hand zurückbringt. Mit Mana-Artefakten oder einem großen Mana-Vorsprung kannst du nach dem Reset schneller wieder aufbauen und den Gegner praktisch aus dem Spiel nehmen. Ohne Ramp oder klare Follow-up-Karte ist es sehr teuer und symmetrisch; in Ramp/Control mit Fast Mana ein hoher Build-around-Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Urza, Lord High Artificer",
       "section": "Blue",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -4783,12 +5288,18 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Eine der besten Belohnungen für Artefakt-Dichte: Urza macht aus jedem Artefakt eine Manaquelle und kann später Karten au"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Eine der besten Belohnungen für Artefakt-Dichte: Urza macht aus jedem Artefakt eine Manaquelle und kann später Karten aus der Bibliothek spielen. Selbst billige Artefakte wie Baubles oder Spellbombs werden dadurch zu echtem Mana; mit Moxen und Tokens eskaliert das schnell. Sehr hoher Pick in Artifact-Decks und stark genug, um früh eine entsprechende Richtung zu eröffnen.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "existingRole": "Artifact-Mana-Engine",
       "existingTags": [
