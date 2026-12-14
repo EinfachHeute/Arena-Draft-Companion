@@ -555,10 +555,10 @@
     "importedExistingNotes": 65,
     "importedArchetypeLinks": 81,
     "importedComboLinks": 42,
-    "independentNumericRatings": 539,
+    "independentNumericRatings": 540,
     "fullOracleVerification": 0,
-    "deepDraftAnalyses": 539,
-    "oracleReviewNeeded": 1,
+    "deepDraftAnalyses": 540,
+    "oracleReviewNeeded": 0,
     "whiteSection": {
       "total": 64,
       "independentRatings": 64,
@@ -599,9 +599,9 @@
     },
     "multicolorSection": {
       "total": 55,
-      "independentRatings": 54,
+      "independentRatings": 55,
       "analyses": 55,
-      "oracleReviewNeeded": 1
+      "oracleReviewNeeded": 0
     },
     "landSection": {
       "total": 94,
@@ -13995,20 +13995,23 @@
     {
       "name": "Bloodbraid Challenger",
       "section": "Multicolor",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Cascade-Value",
+        "Haste-Threat",
+        "Graveyard-Recursion"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text muss geprüft werden, bevor die genaue Rolle, Manakurve und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "analysis": "Fünf-Mana-4/3 mit Haste und Cascade; kann beim Wirken direkt einen weiteren Spell mit geringerem Manawert ins Spiel bringen. Escape erlaubt ein zweites Wirken aus dem Friedhof für fünf Mana und das Exilieren von drei anderen Friedhofskarten. Gute Value-Kreatur für Gruul- und Graveyard-Decks, aber fünf Mana sind im Powered Cube teuer und der Cascade-Treffer ist nicht vollständig planbar.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
