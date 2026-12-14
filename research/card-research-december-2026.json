@@ -564,7 +564,9 @@
       "independentRatings": 48,
       "analyses": 64,
       "oracleReviewNeeded": 16
-    }
+    },
+    "historicalSources": 2,
+    "historicalCardContext": 19
   },
   "cards": [
     {
@@ -953,8 +955,10 @@
         "WIZ-DEC26",
         "SIMON-DEC26",
         "UNTAPPED-DEC26",
-        "LIMITEDGRADES-DEC26"
-      ]
+        "LIMITEDGRADES-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ],
+      "historicalCubeEvidence": "Frühere Powered-Cube-Community-Diskussion nennt diese Karte im Zusammenhang mit Blink-/Parallax-Synergien. Historischer Kontext, kein aktueller Winrate-Beleg."
     },
     {
       "name": "Cosmogrand Zenith",
@@ -1376,8 +1380,10 @@
         "WIZ-DEC26",
         "SIMON-DEC26",
         "UNTAPPED-DEC26",
-        "LIMITEDGRADES-DEC26"
-      ]
+        "LIMITEDGRADES-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ],
+      "historicalCubeEvidence": "Frühere Powered-Cube-Community-Diskussion nennt diese Karte im Zusammenhang mit Blink-/Parallax-Synergien. Historischer Kontext, kein aktueller Winrate-Beleg."
     },
     {
       "name": "Get Lost",
@@ -1885,8 +1891,10 @@
         "WIZ-DEC26",
         "SIMON-DEC26",
         "UNTAPPED-DEC26",
-        "LIMITEDGRADES-DEC26"
-      ]
+        "LIMITEDGRADES-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ],
+      "historicalCubeEvidence": "Frühere Powered-Cube-Community-Diskussion nennt diese Karte im Zusammenhang mit Blink-/Parallax-Synergien. Historischer Kontext, kein aktueller Winrate-Beleg."
     },
     {
       "name": "Path to Exile",
@@ -1947,8 +1955,10 @@
         "WIZ-DEC26",
         "SIMON-DEC26",
         "UNTAPPED-DEC26",
-        "LIMITEDGRADES-DEC26"
-      ]
+        "LIMITEDGRADES-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ],
+      "historicalCubeEvidence": "Frühere Powered-Cube-Community-Diskussion nennt diese Karte im Zusammenhang mit Blink-/Parallax-Synergien. Historischer Kontext, kein aktueller Winrate-Beleg."
     },
     {
       "name": "Portable Hole",
@@ -2763,7 +2773,10 @@
       "synergies": [],
       "combos": [],
       "analysis": null,
-      "sourceIds": []
+      "sourceIds": [
+        "REDDIT-POWERED-FEB26"
+      ],
+      "historicalCubeEvidence": "Frühere Powered-Cube-Daten/Community-Diskussion liefern Kontext zu Archetypen und Konsistenz. Nicht als aktuelle Einzelkartenbewertung übernehmen."
     },
     {
       "name": "Bilbo, Thief in the Night",
@@ -2855,7 +2868,10 @@
       "synergies": [],
       "combos": [],
       "analysis": null,
-      "sourceIds": []
+      "sourceIds": [
+        "REDDIT-POWERED-FEB26"
+      ],
+      "historicalCubeEvidence": "Frühere Powered-Cube-Daten/Community-Diskussion liefern Kontext zu Archetypen und Konsistenz. Nicht als aktuelle Einzelkartenbewertung übernehmen."
     },
     {
       "name": "Brazen Borrower",
@@ -3300,14 +3316,16 @@
       "combos": [],
       "analysis": null,
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "REDDIT-POWERED-FEB26"
       ],
       "existingRole": "Cheaty-Enabler",
       "existingTags": [
         "Cheaty",
         "Combo"
       ],
-      "existingAnalysis": "Wizards zählt Flash zu den Möglichkeiten, große Kreaturen aus der Hand ins Spiel zu bringen, ohne ihre normalen Manakosten zu bezahlen."
+      "existingAnalysis": "Wizards zählt Flash zu den Möglichkeiten, große Kreaturen aus der Hand ins Spiel zu bringen, ohne ihre normalen Manakosten zu bezahlen.",
+      "historicalCubeEvidence": "Frühere Powered-Cube-Daten/Community-Diskussion liefern Kontext zu Archetypen und Konsistenz. Nicht als aktuelle Einzelkartenbewertung übernehmen."
     },
     {
       "name": "Flitterwing Nuisance",
@@ -3435,7 +3453,10 @@
       "synergies": [],
       "combos": [],
       "analysis": null,
-      "sourceIds": []
+      "sourceIds": [
+        "REDDIT-POWERED-FEB26"
+      ],
+      "historicalCubeEvidence": "Frühere Powered-Cube-Daten/Community-Diskussion liefern Kontext zu Archetypen und Konsistenz. Nicht als aktuelle Einzelkartenbewertung übernehmen."
     },
     {
       "name": "Hullbreacher",
@@ -3703,7 +3724,10 @@
       "synergies": [],
       "combos": [],
       "analysis": null,
-      "sourceIds": []
+      "sourceIds": [
+        "REDDIT-POWERED-FEB26"
+      ],
+      "historicalCubeEvidence": "Frühere Powered-Cube-Daten/Community-Diskussion liefern Kontext zu Archetypen und Konsistenz. Nicht als aktuelle Einzelkartenbewertung übernehmen."
     },
     {
       "name": "Mana Leak",
@@ -3895,7 +3919,10 @@
       "synergies": [],
       "combos": [],
       "analysis": null,
-      "sourceIds": []
+      "sourceIds": [
+        "REDDIT-POWERED-FEB26"
+      ],
+      "historicalCubeEvidence": "Frühere Powered-Cube-Daten/Community-Diskussion liefern Kontext zu Archetypen und Konsistenz. Nicht als aktuelle Einzelkartenbewertung übernehmen."
     },
     {
       "name": "Preordain",
@@ -4124,14 +4151,16 @@
       "combos": [],
       "analysis": null,
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "REDDIT-POWERED-FEB26"
       ],
       "existingRole": "Cheaty-Enabler",
       "existingTags": [
         "Cheaty",
         "Combo"
       ],
-      "existingAnalysis": "Wizards nennt Show and Tell als eine Möglichkeit, große Bedrohungen ohne normale Manakosten ins Spiel zu bringen."
+      "existingAnalysis": "Wizards nennt Show and Tell als eine Möglichkeit, große Bedrohungen ohne normale Manakosten ins Spiel zu bringen.",
+      "historicalCubeEvidence": "Frühere Powered-Cube-Daten/Community-Diskussion liefern Kontext zu Archetypen und Konsistenz. Nicht als aktuelle Einzelkartenbewertung übernehmen."
     },
     {
       "name": "Snapcaster Mage",
@@ -4523,7 +4552,10 @@
       "synergies": [],
       "combos": [],
       "analysis": null,
-      "sourceIds": []
+      "sourceIds": [
+        "REDDIT-POWERED-FEB26"
+      ],
+      "historicalCubeEvidence": "Frühere Powered-Cube-Daten/Community-Diskussion liefern Kontext zu Archetypen und Konsistenz. Nicht als aktuelle Einzelkartenbewertung übernehmen."
     },
     {
       "name": "Timetwister",
@@ -4593,7 +4625,8 @@
       "combos": [],
       "analysis": null,
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "REDDIT-POWERED-FEB26"
       ],
       "existingRole": "Artifact-Cheaty-Enabler",
       "existingTags": [
@@ -4601,7 +4634,8 @@
         "Cheaty",
         "Combo"
       ],
-      "existingAnalysis": "Ein Tinker-Deck benötigt sowohl geeignetes Artefakt-Futter als auch ein wirklich lohnendes Ziel. Der historische Guide von Mack Smith betont, wie stark solche Enabler vom verfügbaren Support abhängen."
+      "existingAnalysis": "Ein Tinker-Deck benötigt sowohl geeignetes Artefakt-Futter als auch ein wirklich lohnendes Ziel. Der historische Guide von Mack Smith betont, wie stark solche Enabler vom verfügbaren Support abhängen.",
+      "historicalCubeEvidence": "Frühere Powered-Cube-Daten/Community-Diskussion liefern Kontext zu Archetypen und Konsistenz. Nicht als aktuelle Einzelkartenbewertung übernehmen."
     },
     {
       "name": "Tishana's Tidebinder",
@@ -5437,7 +5471,10 @@
       "synergies": [],
       "combos": [],
       "analysis": null,
-      "sourceIds": []
+      "sourceIds": [
+        "REDDIT-POWERED-FEB26"
+      ],
+      "historicalCubeEvidence": "Frühere Powered-Cube-Daten/Community-Diskussion liefern Kontext zu Archetypen und Konsistenz. Nicht als aktuelle Einzelkartenbewertung übernehmen."
     },
     {
       "name": "Doomsday",
@@ -5725,7 +5762,10 @@
       "synergies": [],
       "combos": [],
       "analysis": null,
-      "sourceIds": []
+      "sourceIds": [
+        "REDDIT-POWERED-FEB26"
+      ],
+      "historicalCubeEvidence": "Frühere Powered-Cube-Daten/Community-Diskussion liefern Kontext zu Archetypen und Konsistenz. Nicht als aktuelle Einzelkartenbewertung übernehmen."
     },
     {
       "name": "Hymn to Tourach",
@@ -8995,7 +9035,8 @@
       "combos": [],
       "analysis": null,
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "REDDIT-POWERED-FEB26"
       ],
       "existingRole": "Green Cheaty-Enabler",
       "existingTags": [
@@ -9003,7 +9044,8 @@
         "Green",
         "Combo"
       ],
-      "existingAnalysis": "Wizards zählt Natural Order zu den Möglichkeiten, große Kreaturen ohne normale Manakosten ins Spiel zu bringen. Anders als Reanimate nutzt die Karte dafür eine grüne Kreatur als Opfer und sucht das Ziel aus der Bibliothek."
+      "existingAnalysis": "Wizards zählt Natural Order zu den Möglichkeiten, große Kreaturen ohne normale Manakosten ins Spiel zu bringen. Anders als Reanimate nutzt die Karte dafür eine grüne Kreatur als Opfer und sucht das Ziel aus der Bibliothek.",
+      "historicalCubeEvidence": "Frühere Powered-Cube-Daten/Community-Diskussion liefern Kontext zu Archetypen und Konsistenz. Nicht als aktuelle Einzelkartenbewertung übernehmen."
     },
     {
       "name": "Nature's Lore",
@@ -9802,7 +9844,10 @@
       ],
       "combos": [],
       "analysis": null,
-      "sourceIds": []
+      "sourceIds": [
+        "REDDIT-POWERED-FEB26"
+      ],
+      "historicalCubeEvidence": "Frühere Powered-Cube-Daten/Community-Diskussion liefern Kontext zu Archetypen und Konsistenz. Nicht als aktuelle Einzelkartenbewertung übernehmen."
     },
     {
       "name": "Agatha's Soul Cauldron",
@@ -10190,7 +10235,10 @@
       "synergies": [],
       "combos": [],
       "analysis": null,
-      "sourceIds": []
+      "sourceIds": [
+        "REDDIT-POWERED-FEB26"
+      ],
+      "historicalCubeEvidence": "Frühere Powered-Cube-Daten/Community-Diskussion liefern Kontext zu Archetypen und Konsistenz. Nicht als aktuelle Einzelkartenbewertung übernehmen."
     },
     {
       "name": "Engineered Explosives",
@@ -11730,7 +11778,10 @@
       "synergies": [],
       "combos": [],
       "analysis": null,
-      "sourceIds": []
+      "sourceIds": [
+        "REDDIT-POWERED-FEB26"
+      ],
+      "historicalCubeEvidence": "Frühere Powered-Cube-Daten/Community-Diskussion liefern Kontext zu Archetypen und Konsistenz. Nicht als aktuelle Einzelkartenbewertung übernehmen."
     },
     {
       "name": "Baleful Strix",
@@ -15642,6 +15693,104 @@
       "url": "https://www.limitedgrades.com/powered",
       "use": "Zusätzlicher Vergleich für Kartenbewertungen im aktuellen Powered Cube; hilft, Abweichungen zwischen Quellen sichtbar zu machen.",
       "limit": "Keine offizielle Pickorder und keine vollständige Einzelanalyse. Externe Grade werden nicht automatisch in eigene 1–10-Werte umgerechnet."
+    },
+    {
+      "id": "REDDIT-POWERED-FEB26",
+      "title": "What I learned from the Powered Cube data",
+      "publisher": "r/lrcast community discussion",
+      "date": "2026-02-20",
+      "kind": "Historische Arena Powered Cube Datenanalyse und Spielerfeedback",
+      "reliability": "Nützliche Community- und 17Lands-Auswertung einer früheren Rotation; nicht direkt auf Dezember 2026 übertragbar",
+      "url": "https://www.reddit.com/r/lrcast/comments/1r9ypg2/what_i_learned_from_the_powered_cube_data/",
+      "use": "Archetypen-Stärke, Überdrafting, Konsistenz von Cheat-Strategien und Kartenrollen. Nur auf Karten anwenden, die auch in der aktuellen 540-Karten-Datenbank vorkommen.",
+      "limit": "Die damaligen Winrates und Deckverteilungen sind historische Daten. Keine aktuellen Einzelkarten-Scores daraus ableiten."
+    },
+    {
+      "id": "DRAFTSIM-VINTAGE-FEB26",
+      "title": "Vintage Cube Pick Order and Tier List",
+      "publisher": "Draftsim",
+      "date": "2026-02-24",
+      "kind": "Historische Vintage-Cube-Pickorder",
+      "reliability": "Gute Vergleichsbasis für Power-Level und Draft-Priorität von Karten, die auch im Arena-Cube vorkommen; andere Umgebung und andere Synergiedichte",
+      "url": "https://draftsim.com/vintage_cube-pick-order.php",
+      "use": "Vergleich von Power Nine, Fast Mana, Premium-Interaktion und klassischen Cube-Karten; nur für Schnittmengen-Karten verwenden.",
+      "limit": "Vintage-Cube-Tier darf nicht 1:1 als Arena-Powered-Cube-Rating übernommen werden."
+    }
+  ],
+  "historicalCubeFindings": [
+    {
+      "topic": "Boros / weiße Aggro-Decks",
+      "finding": "In der früheren Powered-Cube-Auswertung waren Weiß und Rot überdurchschnittlich erfolgreich; Community-Diskussionen beschreiben Boros als besonders verlässlich. Das stützt die hohe Bedeutung effizienter weißer und roter Kurvenkarten, ist aber keine Garantie für die aktuelle Rotation.",
+      "cards": [
+        "Adeline, Resplendent Cathar",
+        "Ajani, Nacatl Pariah",
+        "Ocelot Pride",
+        "Parallax Wave",
+        "Swords to Plowshares"
+      ],
+      "sourceIds": [
+        "REDDIT-POWERED-FEB26",
+        "REDDIT-DEC26"
+      ]
+    },
+    {
+      "topic": "Blau / Overdrafting",
+      "finding": "Die historische Analyse sah Blau als häufig gespielt, aber im Gesamtergebnis schwächer. Einzelne blaue Karten können stark sein, während zu viele Spieler um dieselben Karten konkurrieren. Für die Bewertung zählt daher Draft-Signal und tatsächliche Deckfunktion, nicht nur der Kartenname.",
+      "cards": [
+        "Ancestral Recall",
+        "Brainstorm",
+        "Force of Will",
+        "Mana Drain",
+        "Ponder",
+        "Time Walk"
+      ],
+      "sourceIds": [
+        "REDDIT-POWERED-FEB26"
+      ]
+    },
+    {
+      "topic": "Cheat-into-play / Reanimator",
+      "finding": "Die frühere Datenanalyse fand Cheat-Strategien explosiv, aber anfällig und unterfüttert: starke Einzelzüge, jedoch inkonsistente Decks ohne genügend Enabler und passende Ziele. Karten mit fairer Zweitfunktion sind deshalb wertvoller als reine Komboteile.",
+      "cards": [
+        "Flash",
+        "Tinker",
+        "Natural Order",
+        "Show and Tell",
+        "Griselbrand",
+        "Atraxa, Grand Unifier",
+        "Emrakul, the Aeons Torn",
+        "Worldspine Wurm"
+      ],
+      "sourceIds": [
+        "REDDIT-POWERED-FEB26"
+      ]
+    },
+    {
+      "topic": "Blink / Parallax",
+      "finding": "Community-Diskussionen erwähnen Parallax Wave zusammen mit Phelia und Containment Priest als interessante Synergie-Linie. Die Einzelkarten bleiben unabhängig davon bewertbar; die Synergie ist ein Bonus und kein Grund, eine Karte isoliert zu überbewerten.",
+      "cards": [
+        "Parallax Wave",
+        "Phelia, Exuberant Shepherd",
+        "Containment Priest",
+        "Flickerwisp"
+      ],
+      "sourceIds": [
+        "REDDIT-POWERED-FEB26"
+      ]
+    },
+    {
+      "topic": "Archetypen nicht erzwingen",
+      "finding": "Historische Diskussionen warnen davor, blaue Combo- oder Cheat-Archetypen zu erzwingen, wenn die Signale fehlen. Die Pickbewertung muss deshalb zwischen Pack-1-Pick-1-Stärke und späterem Deck-Fit unterscheiden.",
+      "cards": [
+        "Tinker",
+        "Flash",
+        "Show and Tell",
+        "Natural Order",
+        "Demonic Tutor"
+      ],
+      "sourceIds": [
+        "REDDIT-POWERED-FEB26"
+      ]
     }
   ]
 }
