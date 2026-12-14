@@ -555,10 +555,10 @@
     "importedExistingNotes": 65,
     "importedArchetypeLinks": 81,
     "importedComboLinks": 42,
-    "independentNumericRatings": 108,
+    "independentNumericRatings": 160,
     "fullOracleVerification": 0,
-    "deepDraftAnalyses": 135,
-    "oracleReviewNeeded": 27,
+    "deepDraftAnalyses": 196,
+    "oracleReviewNeeded": 36,
     "whiteSection": {
       "total": 64,
       "independentRatings": 48,
@@ -572,6 +572,12 @@
       "independentRatings": 60,
       "analyses": 71,
       "oracleReviewNeeded": 11
+    },
+    "blackSection": {
+      "total": 62,
+      "independentRatings": 52,
+      "analyses": 61,
+      "oracleReviewNeeded": 10
     }
   },
   "cards": [
@@ -5312,10 +5318,10 @@
     {
       "name": "Animate Dead",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 9,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -5338,12 +5344,18 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Zwei-Mana-Reanimation, die eine Kreatur aus einem beliebigen Friedhof zurückholt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Zwei-Mana-Reanimation, die eine Kreatur aus einem beliebigen Friedhof zurückholt. Im Cube kann sie gegnerische Bomben stehlen oder eigene große Ziele früh ins Spiel bringen; der Lebenspunkte-/Power-Malus ist gegenüber dem Tempo meist zweitrangig. Einer der wichtigsten Reanimator-Enabler und zugleich flexibel genug, um gegnerische Friedhöfe auszunutzen.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "existingRole": "Reanimator-Enabler",
       "existingTags": [
@@ -5356,10 +5368,10 @@
     {
       "name": "Archon of Cruelty",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.5,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -5382,12 +5394,18 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Ein herausragendes Reanimationsziel, weil der ETB- und Angriffstrigger sofort Karten, Leben und gegnerische Ressourcen b"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Ein herausragendes Reanimationsziel, weil der ETB- und Angriffstrigger sofort Karten, Leben und gegnerische Ressourcen beeinflusst. Fair für acht Mana zu wirken ist selten der Plan; mit Reanimate, Animate Dead, Persist oder Emperor of Bones kann Archon Spiele sehr schnell kippen. Ohne Enabler ist er klobig, aber sein Ceiling rechtfertigt einen hohen Pick, sobald Reanimation offen ist.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "existingRole": "Reanimator-Ziel",
       "existingTags": [
@@ -5399,10 +5417,10 @@
     {
       "name": "Armus, Skin of Evil",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -5425,13 +5443,17 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Neue Karte; Oracle-Text verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Die Karte gehört zum aktuellen Star-Trek-Paket. Ohne vollständigen Oracle-Text kann ich ihre konkrete Draftrolle, Kosten und Synergien nicht seriös bewerten.",
       "sourceIds": [
         "WIZ-DEC26",
-        "VICE-DEC26"
+        "VICE-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26"
       ],
       "existingRole": "Reanimator-Payoff mit Selbst-Enabler",
       "existingTags": [
@@ -5445,10 +5467,10 @@
     {
       "name": "Avacyn, Angel of Horror",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.3,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -5460,19 +5482,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein großes Reanimationsziel mit starkem Board-Effekt, aber sehr hohen normalen Manakosten"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein großes Reanimationsziel mit starkem Board-Effekt, aber sehr hohen normalen Manakosten. Der Draftwert hängt davon ab, wie viele verlässliche Reanimations- oder Cheat-Effekte du bekommst; als Handkarte ohne Enabler kann sie lange unspielbar bleiben. Im Vergleich zu Archon of Cruelty ist sie weniger flexibel und sollte nicht ohne Setup früh genommen werden.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Barrowgoyf",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -5484,19 +5514,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein effizienter Friedhofs-Value-Body, der mit den Karten im Friedhof wächst und beim Kampfschaden zusätzlichen Wert erze"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein effizienter Friedhofs-Value-Body, der mit den Karten im Friedhof wächst und beim Kampfschaden zusätzlichen Wert erzeugt. Er passt in Schwarz-Midrange, Self-Mill und Reanimator, ohne ein enges Combo-Deck zu verlangen. Der Wert steigt mit Fetchlands, Removal und Selbstmill; ein starker eigenständiger Threat mit Synergie-Upside.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Bitter Triumph",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -5508,19 +5546,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Flexibles Zwei-Mana-Removal, das Kreaturen und Planeswalker trifft und als Zusatzkosten Leben oder eine Karte abwerfen l"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Flexibles Zwei-Mana-Removal, das Kreaturen und Planeswalker trifft und als Zusatzkosten Leben oder eine Karte abwerfen lässt. Der Discard kann in Reanimator sogar ein Vorteil sein, während der Lebenspunkteverlust in einem schnellen Format relevant bleibt. Gute Interaktion für Midrange und Reanimator, aber nicht kostenlos und deshalb hinter den effizientesten Antworten.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Black Widow, Super Spy",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -5532,19 +5578,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Neue Karte; Oracle-Text verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Für eine belastbare Bewertung fehlen bestätigte Kosten, Kartentyp und Fähigkeit. Keine Note aus Namensassoziation oder einer fremden Tierliste ableiten.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26"
+      ]
     },
     {
       "name": "Bolas's Citadel",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.7,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [
         {
@@ -5557,7 +5609,9 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Ein mächtiger Artefakt-Engine-Permanent, der die oberste Bibliothekskarte statt Mana mit Lebenspunkten bezahlen lässt un"
+      ],
       "synergies": [
         {
           "name": "Tinker + Artefakt-Futter + Bolas's Citadel",
@@ -5571,9 +5625,13 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Ein mächtiger Artefakt-Engine-Permanent, der die oberste Bibliothekskarte statt Mana mit Lebenspunkten bezahlen lässt und mit Opfer-/Lifegain-Engines eskalieren kann. Im Draft ist die Karte ein Build-around, kein automatischer First Pick: Du brauchst billige Permanents, Leben und idealerweise Fast Mana. Als Tinker-Ziel sehr attraktiv, wenn das Artefakt-Futter vorhanden ist.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "existingRole": "Artifact-/Cheaty-Payoff",
       "existingTags": [
@@ -5586,10 +5644,10 @@
     {
       "name": "Bone Shards",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -5601,11 +5659,19 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein-Mana-Removal, das eine Kreatur oder einen Planeswalker zerstört, aber eine Kreatur oder Karte aus der Hand als Zusat"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein-Mana-Removal, das eine Kreatur oder einen Planeswalker zerstört, aber eine Kreatur oder Karte aus der Hand als Zusatzkosten verlangt. In Reanimator kann der Discard ein Ziel in den Friedhof legen und so den Nachteil in einen Vorteil drehen. Außerhalb dieser Synergie ist es Kartennachteil und deshalb nur ein solider, deckabhängiger Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Booster Tutor",
@@ -5634,10 +5700,10 @@
     {
       "name": "Caustic Bronco",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -5649,19 +5715,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein günstiger Angreifer, der bei erfolgreichem Angriff Kartenwert erzeugen kann, aber auch Leben kostet und von der ober"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein günstiger Angreifer, der bei erfolgreichem Angriff Kartenwert erzeugen kann, aber auch Leben kostet und von der obersten Karte abhängt. Er ist in Schwarz-Aggro/Midrange interessant, wenn du den Gegner früh unter Druck setzt und die Kurve niedrig hältst. Ohne Schutz oder freie Angriffe ist er deutlich weniger verlässlich als die besten schwarzen Zwei-Drops.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Cecil, Dark Knight",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -5673,19 +5747,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Neue Karte; Oracle-Text verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Die Karte ist im aktuellen Cube enthalten, aber ihre genaue Rolle im Draft muss anhand des Oracle-Texts geprüft werden. Score bleibt bis dahin offen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26"
+      ]
     },
     {
       "name": "Chain of Smog",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.4,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -5697,7 +5777,9 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Allein ist Chain of Smog ein schmaler Discard-Spell und kein Premium-Pick"
+      ],
       "synergies": [
         {
           "name": "Witherbloom Apprentice + Chain of Smog",
@@ -5712,10 +5794,14 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Allein ist Chain of Smog ein schmaler Discard-Spell und kein Premium-Pick. Mit Witherbloom Apprentice wird sie zur echten Zwei-Karten-Combo, die durch wiederholtes Kopieren den gegnerischen Lebenspunktestand auf null bringen kann. Der Draftwert hängt fast vollständig davon ab, ob Apprentice und ein Weg, sie zu finden, verfügbar sind; ohne Combo-Support eher ein später Pick.",
       "sourceIds": [
         "WIZ-DEC26",
-        "VICE-DEC26"
+        "VICE-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "existingRole": "Combo-Teil",
       "existingTags": [
@@ -5728,25 +5814,33 @@
     {
       "name": "Chthonian Nightmare",
       "section": "Black",
-      "researchStatus": "pending",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.5,
+      "confidence": "high",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Eine starke wiederholbare Reanimations-Engine, die kleine Kreaturen opfert und größere Kreaturen aus dem Friedhof zurück"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Eine starke wiederholbare Reanimations-Engine, die kleine Kreaturen opfert und größere Kreaturen aus dem Friedhof zurückholt. Sie verbindet ETB-Kreaturen, Opferfutter und Graveyard-Value und kann in einem passenden Schwarz-Deck über mehrere Züge enorme Vorteile erzeugen. Sie verlangt eine passende Kurve und genügend Kreaturen im Friedhof, ist dann aber ein Premium-Build-around.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Collective Brutality",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -5758,19 +5852,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Modale Interaktion, die Kreaturen schwächt, einen Instant/Sorcery aus der Hand nimmt oder Lebenspunkte verschiebt; durch"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Modale Interaktion, die Kreaturen schwächt, einen Instant/Sorcery aus der Hand nimmt oder Lebenspunkte verschiebt; durch Escalate kann sie mehrere Modi kombinieren. Der Discard kann Reanimator unterstützen, aber die Karte kostet dafür zusätzliche Handkarten. Flexibel und synergetisch, jedoch kein Ersatz für effizientes Hard-Removal.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Concealing Curtains",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.6,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -5782,19 +5884,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein günstiger defensiver Körper, der später transformieren und dem Gegner eine Karte aus der Hand nehmen kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein günstiger defensiver Körper, der später transformieren und dem Gegner eine Karte aus der Hand nehmen kann. Das bietet früh einen Blocker und später Disruption, kostet aber Mana und Zeit, bevor der volle Effekt kommt. Gut in grindigem Schwarz-Midrange, weniger attraktiv in aggressiven Decks, die sofort Druck aufbauen wollen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Crabomination",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -5806,19 +5916,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Oracle-Text und Manakurve prüfen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Die Karte kann je nach Kosten und ETB-/Combat-Text eine andere Rolle einnehmen. Ohne verifizierten Text keine eigene Picknote.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26"
+      ]
     },
     {
       "name": "Cut Down",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -5830,19 +5946,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein-Mana-Instant, der viele frühe Utility-Kreaturen und aggressive Starts effizient beantwortet"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein-Mana-Instant, der viele frühe Utility-Kreaturen und aggressive Starts effizient beantwortet. Die Stärke liegt im Tempo und in der niedrigen Kostenkurve; große Cube-Finisher und manche mittleren Kreaturen überleben jedoch die Einschränkung bei Stärke und Widerstandskraft. Solide frühe Interaktion, aber kein universelles Removal.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Dark Confidant",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.5,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -5854,19 +5978,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein günstiger Value-Engine-Body, der jede Runde zusätzliche Karten liefert, solange du den Lebenspunkteverlust verkrafte"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein günstiger Value-Engine-Body, der jede Runde zusätzliche Karten liefert, solange du den Lebenspunkteverlust verkraftest. In einem Cube mit niedriger Kurve und vielen billigen Spells ist Bob hervorragend; teure Reanimationsziele und hohe Manawerte machen ihn riskanter. Der Pickwert hängt daher stark von deiner Kurve ab, bleibt aber ein sehr starker schwarzer Zwei-Drop.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Dark Ritual",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -5878,19 +6010,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein Mana in drei schwarze Mana zu verwandeln ermöglicht explosive Starts mit Disruption, Tutoren oder teuren Engines"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein Mana in drei schwarze Mana zu verwandeln ermöglicht explosive Starts mit Disruption, Tutoren oder teuren Engines. Anders als ein dauerhaftes Mana-Artefakt ersetzt Ritual sich nicht und kann später ein schlechter Topdeck sein. In Combo- und Reanimator-Decks besonders stark, als generischer Ramp-Pick weniger verlässlich.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Dauthi Voidwalker",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.4,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -5912,19 +6052,27 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Ein effizienter Threat mit Shadow, der gegnerische Friedhofskarten exiliert und später einen davon kostenlos wirken kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein effizienter Threat mit Shadow, der gegnerische Friedhofskarten exiliert und später einen davon kostenlos wirken kann. Er kombiniert Druck mit Graveyard-Hate und kann gegnerische Bomben gegen sie selbst einsetzen. Besonders stark gegen Reanimator und Value-Decks; die Fähigkeit macht ihn auch ohne spezielle Synergie zu einem Premium-Midgame-Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Deep-Cavern Bat",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -5946,12 +6094,18 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Zwei-Mana-Evasion plus Hand-Disruption: Die Fledermaus nimmt eine Nichtland-Karte vorübergehend aus der gegnerischen Han"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Zwei-Mana-Evasion plus Hand-Disruption: Die Fledermaus nimmt eine Nichtland-Karte vorübergehend aus der gegnerischen Hand und zwingt den Gegner, sie zu entfernen oder zurückzuholen. Gut in Aggro/Tempo, weil der Flieger den Zeitgewinn nutzt; schwächer, wenn du hinten liegst oder der Gegner seine wichtigen Karten bereits ausgespielt hat.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "existingRole": "Günstige Handstörung mit Druck",
       "existingTags": [
@@ -5963,10 +6117,10 @@
     {
       "name": "Demonic Tutor",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 9.6,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -5978,25 +6132,33 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Zwei Mana, um jede Karte aus der Bibliothek auf die Hand zu nehmen, ist nahezu universeller Zugriff auf die stärkste Kar"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Zwei Mana, um jede Karte aus der Bibliothek auf die Hand zu nehmen, ist nahezu universeller Zugriff auf die stärkste Karte oder das fehlende Combo-Piece. Der Tutor passt in Aggro, Control, Reanimator und Combo, weil er sich an den Spielstand anpasst. Einer der besten schwarzen Picks und fast immer eine frühe Priorität.",
       "sourceIds": [
-        "REDDIT-POWERED-FEB26"
+        "REDDIT-POWERED-FEB26",
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "historicalCubeEvidence": "Frühere Powered-Cube-Daten/Community-Diskussion liefern Kontext zu Archetypen und Konsistenz. Nicht als aktuelle Einzelkartenbewertung übernehmen."
     },
     {
       "name": "Doomsday",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein sehr mächtiger Combo-Enabler, der die Bibliothek auf fünf Karten reduziert, aber dafür einen großen Teil der eigenen"
+      ],
       "synergies": [
         {
           "name": "Doomsday + Thassa's Oracle",
@@ -6010,16 +6172,22 @@
         }
       ],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein sehr mächtiger Combo-Enabler, der die Bibliothek auf fünf Karten reduziert, aber dafür einen großen Teil der eigenen Ressourcen kostet. Mit Thassa's Oracle und passend geplanten Zieheffekten kann er sofort gewinnen; ohne präzise Sequenzierung ist er riskant und kann die eigene Partie beenden. Nur hoch priorisieren, wenn du bereits Combo-Unterstützung und genügend Schutz hast.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Duress",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.4,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6031,19 +6199,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein-Mana-Disruption gegen Nichtkreatur-Karten, die gegnerische Removal-, Counter-, Tutor- oder Combo-Pläne treffen kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein-Mana-Disruption gegen Nichtkreatur-Karten, die gegnerische Removal-, Counter-, Tutor- oder Combo-Pläne treffen kann. Sie ist besonders gut, wenn du eine eigene Bombe schützen oder einen kritischen Zug vorbereiten musst. Gegen creature-lastige Aggro-Decks kann sie tote Karten treffen; solider Main-Deck-Pick, aber nicht universell.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Elegy Acolyte",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6055,19 +6231,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Oracle-Text und aktuelle Daten prüfen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Externe Community-Kommentare erwähnen die Karte als möglichen starken schwarzen Midrange-Baustein, aber für eine unabhängige Bewertung müssen Manakosten und genaue Fähigkeit verifiziert werden.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26"
+      ]
     },
     {
       "name": "Emperor of Bones",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6079,19 +6261,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein Reanimations- und Value-Baustein, der durch seine Fähigkeiten Kreaturen aus Friedhöfen oder Exil zurückbringen kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein Reanimations- und Value-Baustein, der durch seine Fähigkeiten Kreaturen aus Friedhöfen oder Exil zurückbringen kann. Er verbindet Disruption, Friedhofsplanung und einen eigenen Körper, ist aber auf die richtigen Ziele und Zeitfenster angewiesen. Historische Powered-Cube-Daten sahen ihn als einen der zuverlässigeren Cheat-Enabler; in Schwarz-Reanimator sehr attraktiv.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Entomb",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.6,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6114,19 +6304,27 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Ein-Mana-Instant, der gezielt jede Kreatur in den Friedhof legt und dadurch Reanimate, Animate Dead, Persist oder Necrom"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein-Mana-Instant, der gezielt jede Kreatur in den Friedhof legt und dadurch Reanimate, Animate Dead, Persist oder Necromancy vorbereitet. Ohne Reanimation ist Entomb kein Kartenvorteil und kann ein toter Tutor sein; mit mehreren Enablern ist es einer der effizientesten Setup-Picks. Früh nehmen, wenn die Reanimator-Signale offen sind.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Exhume",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6138,19 +6336,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Zwei-Mana-Reanimation, die beide Spieler eine Kreatur aus dem Friedhof zurückbringen lässt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Zwei-Mana-Reanimation, die beide Spieler eine Kreatur aus dem Friedhof zurückbringen lässt. Der symmetrische Nachteil ist im Cube real, weil der Gegner ebenfalls Bomben zurückholen kann; mit Entomb oder gezieltem Discard kannst du aber schneller und besser vorbereitet sein. Gute Reanimation, aber meist hinter Animate Dead und Reanimate.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Fatal Push",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6162,19 +6368,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein-Mana-Instant-Removal für viele kleine und mittlere Kreaturen, mit Revolt auch für größere Ziele"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein-Mana-Instant-Removal für viele kleine und mittlere Kreaturen, mit Revolt auch für größere Ziele. Im Powered Cube trifft es zahlreiche frühe Engines und Aggro-Threats, aber nicht jede Bombe. Sehr effizient und flexibel; ein früher Pick für praktisch jedes schwarze Deck.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Go for the Throat",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6186,19 +6400,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Zwei-Mana-Instant, der eine Nichtartefakt-Kreatur zerstört"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Zwei-Mana-Instant, der eine Nichtartefakt-Kreatur zerstört. Die Einschränkung ist im Artefakt-lastigen Powered Cube relevant, aber gegen viele normale Kreaturen bleibt es ein effizienter Hard-Removal-Spell. Solider Midrange-/Control-Pick, etwas hinter flexibleren Antworten.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Grave Titan",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6210,19 +6432,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein großes Reanimationsziel, das beim Eintritt und Angriff mehrere Zombies erzeugt und dadurch auch nach Removal Boardpr"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein großes Reanimationsziel, das beim Eintritt und Angriff mehrere Zombies erzeugt und dadurch auch nach Removal Boardpräsenz hinterlässt. Fair für sechs Mana spielbar, aber im Powered Cube häufig am besten über Reanimation oder Ramp. Sehr guter Finisher, wenn dein Deck Zeit oder Cheat-Effekte hat.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Grief",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6234,19 +6464,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kostenlose Hand-Disruption über Evoke kann gegnerische Combo- oder Removal-Pläne früh stören und mit Reanimation sogar w"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kostenlose Hand-Disruption über Evoke kann gegnerische Combo- oder Removal-Pläne früh stören und mit Reanimation sogar wiederholt werden. Der Kartentausch ist teuer, weil du eine schwarze Karte exilen musst und Grief ohne Reanimation stirbt. In Reanimator und Disruption-Aggro stark; ohne passende Unterstützung riskanter.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Griselbrand",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6269,22 +6507,28 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Ein herausragendes Reanimationsziel, weil er sofort eine enorme Kartenmenge gegen Lebenspunkte ziehen kann und als flieg"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Ein herausragendes Reanimationsziel, weil er sofort eine enorme Kartenmenge gegen Lebenspunkte ziehen kann und als fliegender Threat Spiele beendet. Acht Mana fair zu wirken ist nicht der Plan; Reanimate und andere Cheat-Effekte machen ihn zu einer echten Bombe. Die Lebenspunkte sind ein echter Kostenfaktor, aber der Kartenfluss ist im richtigen Moment überwältigend.",
       "sourceIds": [
-        "REDDIT-POWERED-FEB26"
+        "REDDIT-POWERED-FEB26",
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "historicalCubeEvidence": "Frühere Powered-Cube-Daten/Community-Diskussion liefern Kontext zu Archetypen und Konsistenz. Nicht als aktuelle Einzelkartenbewertung übernehmen."
     },
     {
       "name": "Hymn to Tourach",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6296,19 +6540,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Zwei-Mana-Disruption, die zwei zufällige Karten aus der gegnerischen Hand entfernt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Zwei-Mana-Disruption, die zwei zufällige Karten aus der gegnerischen Hand entfernt. Der Effekt kann Spiele früh komplett aus dem Gleichgewicht bringen, ist aber nicht zielgerichtet und benötigt BB. Stark in aggressivem Schwarz und gegen langsame Decks; weniger zuverlässig, wenn du spät ziehst oder die Manabasis nicht stabil ist.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Inquisition of Kozilek",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6320,19 +6572,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein-Mana-Hand-Disruption, die viele frühe Cube-Spells und Kreaturen trifft, aber teure Bomben oberhalb der Manawert-Gren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein-Mana-Hand-Disruption, die viele frühe Cube-Spells und Kreaturen trifft, aber teure Bomben oberhalb der Manawert-Grenze verfehlt. Besonders gut, um Removal oder Combo-Enabler zu entfernen und einen eigenen Threat zu schützen. Gute frühe Interaktion, aber nicht so umfassend wie Thoughtseize.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Lich's Relic",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6344,19 +6604,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Oracle-Text verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Der genaue Kartentext und die Draftrolle sind noch nicht ausreichend bestätigt. Keine Bewertung allein aus der Namensähnlichkeit oder einem externen Tier ableiten.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26"
+      ]
     },
     {
       "name": "Life // Death",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6368,19 +6634,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Die Death-Seite ist ein günstiger Reanimations-Effekt für eine Kreatur, während Life Länder kurzfristig zu Kreaturen mac"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Die Death-Seite ist ein günstiger Reanimations-Effekt für eine Kreatur, während Life Länder kurzfristig zu Kreaturen macht. Die Karte ist flexibel, aber die Reanimation ist temporär und kann den eigenen Lebenspunktestand beziehungsweise das Board gefährden. Eher ein zusätzlicher Reanimator-Slot als ein Premium-Enabler.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Mind Twist",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.7,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6392,19 +6666,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein skalierbarer Discard-Effekt, der mit genügend Mana die gegnerische Hand vollständig leeren kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein skalierbarer Discard-Effekt, der mit genügend Mana die gegnerische Hand vollständig leeren kann. Fast Mana macht Mind Twist besonders gefährlich, weil ein früher großer Twist dem Gegner jede Möglichkeit zum Comeback nehmen kann. Ohne Beschleunigung ist er teuer, aber das Ceiling im Powered Cube ist extrem hoch.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Moonshadow",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6416,19 +6698,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Oracle-Text verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Die Karte benötigt eine Textprüfung, bevor Stärke, Kurvenplatz und Synergie bewertet werden können.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26"
+      ]
     },
     {
       "name": "Necromancy",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.5,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6440,19 +6728,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Flexible Reanimation, die als Verzauberung oder mit Instant-Speed-Timing eingesetzt werden kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Flexible Reanimation, die als Verzauberung oder mit Instant-Speed-Timing eingesetzt werden kann. Sie holt die beste Kreatur aus einem Friedhof zurück und kann gegnerische Ziele stehlen; die zusätzlichen Kosten sind im Vergleich zum Effekt meist akzeptabel. Sehr starker Reanimator-Enabler und ein guter Grund, Schwarz früh zu draften.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Nethergoyf",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6464,19 +6760,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein effizienter Threat, dessen Stärke von der Kartentypen-Vielfalt im Friedhof abhängt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein effizienter Threat, dessen Stärke von der Kartentypen-Vielfalt im Friedhof abhängt. Er passt in Fetchland-, Removal- und Spells-lastige Decks und kann früh eine relevante Größe erreichen. Als Einzelkarte solide, aber im Vergleich zu den stärksten schwarzen Engines fehlt ihm unmittelbarer Kartenvorteil oder Evasion.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Orcish Bowmasters",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 9.2,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6498,19 +6802,27 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Flash-Body plus Punishment für gegnerisches zusätzliches Kartenziehen macht Bowmasters zu einer der stärksten schwarzen "
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Flash-Body plus Punishment für gegnerisches zusätzliches Kartenziehen macht Bowmasters zu einer der stärksten schwarzen Karten im Cube. Er erzeugt sofort Boardpräsenz, kann kleine Kreaturen entfernen und bestraft Wheels sowie Cantrips. Sehr hoher Pick in nahezu jedem schwarzen Deck; die Synergie mit gegnerischen Draw-Effekten ist ein Bonus.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Overlord of the Balemurk",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6522,19 +6834,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein flexibler Graveyard-Value-Permanent, der beim Eintritt Karten in den Friedhof legt und als spätere Bedrohung weiter "
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein flexibler Graveyard-Value-Permanent, der beim Eintritt Karten in den Friedhof legt und als spätere Bedrohung weiter Druck aufbauen kann. Er passt in Self-Mill, Reanimator und Midrange, braucht aber Zeit und eine passende Friedhofsstruktur. Gute Synergie-Karte, nicht so unmittelbar wie die besten schwarzen Drei-Drops.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Persist",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.6,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6546,19 +6866,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Zwei-Mana-Reanimation für eine Nichtlegendäre Kreatur, die mit einer -1/-1-Marke zurückkommt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Zwei-Mana-Reanimation für eine Nichtlegendäre Kreatur, die mit einer -1/-1-Marke zurückkommt. Der Malus ist bei großen ETB-Bomben oft irrelevant, und die niedrigen Kosten ermöglichen explosive Starts. Die Einschränkung auf Nichtlegendär begrenzt die Ziele; trotzdem ein sehr guter Reanimator-Enabler.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Preacher of the Schism",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.5,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6570,19 +6898,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Drei-Mana-Kreatur, die je nach Lebenspunktestand Karten oder zusätzliche Kreaturen erzeugt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Drei-Mana-Kreatur, die je nach Lebenspunktestand Karten oder zusätzliche Kreaturen erzeugt. Sie ist ein eigenständiger Midrange-Value-Body und belohnt sowohl stabile Boardpositionen als auch Angriffe. Im Cube attraktiv, weil sie ohne Combo-Support Value erzeugt und in Schwarz-Midrange eine gute Kurve füllt.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Reanimate",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 9.2,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6605,12 +6941,18 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Ein-Mana-Reanimation, die eine Kreatur aus jedem Friedhof zurückbringt und dafür Leben in Höhe ihres Manawerts kostet"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Ein-Mana-Reanimation, die eine Kreatur aus jedem Friedhof zurückbringt und dafür Leben in Höhe ihres Manawerts kostet. Der Lebenspunkteinsatz kann gegen Aggro gefährlich sein, aber ein früher Archon, Griselbrand oder gegnerischer Finisher rechtfertigt den Preis oft. Einer der besten Reanimator-Enabler und ein sehr früher Pick, wenn du die Strategie offen halten willst.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "existingRole": "Reanimator-Enabler",
       "existingTags": [
@@ -6623,10 +6965,10 @@
     {
       "name": "Recurring Nightmare",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6638,19 +6980,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Eine der stärksten langfristigen Reanimations-Engines: Kreaturen opfern, um andere aus dem Friedhof zurückzuholen, und d"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Eine der stärksten langfristigen Reanimations-Engines: Kreaturen opfern, um andere aus dem Friedhof zurückzuholen, und dabei das Enchantment wieder auf die Hand nehmen. Mit ETB-Kreaturen und Opferfutter kann sie das Spiel dominieren. Sie braucht Kreaturen und Friedhofsziele, ist aber in einem passenden Schwarz-Midrange/Reanimator-Deck ein Premium-Build-around.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Salt Vampire",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6662,13 +7012,17 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Neue Karte; Oracle-Text verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Ohne verifizierte Oracle-Fassung lässt sich nicht sicher sagen, ob die Karte Removal, Value, Aggro oder Combo unterstützt. Score bleibt offen.",
       "sourceIds": [
         "WIZ-DEC26",
-        "VICE-DEC26"
+        "VICE-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26"
       ],
       "existingRole": "Günstige Störung mit Druck",
       "existingTags": [
@@ -6682,10 +7036,10 @@
     {
       "name": "Sheoldred, the Apocalypse",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6708,7 +7062,9 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Vier-Mana-Body, der gegnerisches Ziehen bestraft und deine eigenen Draws in Lebenspunkte umwandelt"
+      ],
       "synergies": [
         {
           "name": "Wheel of Fortune + Sheoldred, the Apocalypse",
@@ -6722,9 +7078,13 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Vier-Mana-Body, der gegnerisches Ziehen bestraft und deine eigenen Draws in Lebenspunkte umwandelt. Sie stabilisiert gegen Aggro und kann mit Wheels oder wiederholtem Kartenziehen extrem schnell gewinnen. Sehr hoher Pick für Schwarz-Midrange und Control, ohne enge Synergieanforderung.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "existingRole": "Control-/Combo-Control-Payoff",
       "existingTags": [
@@ -6737,10 +7097,10 @@
     {
       "name": "Sheoldred's Edict",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6752,19 +7112,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Zwei-Mana-Instant, der den Gegner zwischen Opfer einer Kreatur, Planeswalker oder Token wählen lässt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Zwei-Mana-Instant, der den Gegner zwischen Opfer einer Kreatur, Planeswalker oder Token wählen lässt. Die Modi machen ihn gegen einzelne große Threats nützlich, aber Token und mehrere Permanents können die Wahl entschärfen. Solide flexible Interaktion, besonders in Control, aber nicht so sicher wie gezieltes Exile-Removal.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Snuff Out",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6776,19 +7144,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kostenloses Removal, wenn du ein Swamp kontrollierst, ist ein enormer Tempo-Vorteil"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kostenloses Removal, wenn du ein Swamp kontrollierst, ist ein enormer Tempo-Vorteil. Der Lebenspunktepreis ist relevant, aber im Powered Cube ist es oft wichtiger, eine gegnerische Bombe ohne Manaaufwand zu beantworten. Sehr hoher Pick in monoblack und schwarzen Decks mit stabiler Swamp-Basis; weniger gut in stark gesplashten Manabasen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Super Shredder",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6800,19 +7176,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Neue Karte; Oracle-Text verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Die genaue Fähigkeit und Manakurve müssen vor einer Draftnote geprüft werden. Ich trage keine spekulative Bewertung ein.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26"
+      ]
     },
     {
       "name": "Tainted Pact",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6824,34 +7206,50 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein Instant-Tutor, der in einer Singleton-Bibliothek sehr tief graben kann, aber Karten exiliert und dadurch genaue Deck"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein Instant-Tutor, der in einer Singleton-Bibliothek sehr tief graben kann, aber Karten exiliert und dadurch genaue Deckkonstruktion verlangt. In einem normalen Cube-Deck mit Singleton-Karten ist die Bedingung meist gut erfüllbar, doch die Farbanforderungen und die Gefahr, wichtige Karten zu exilen, bleiben. Stark in Combo-Control, nicht automatisch ein universeller Tutor.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Tenacious Underdog",
       "section": "Black",
-      "researchStatus": "pending",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.5,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein aggressiver Zwei-Mana-Body, der aus dem Friedhof wieder Druck machen kann und damit Removal-resistenten Value bietet"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein aggressiver Zwei-Mana-Body, der aus dem Friedhof wieder Druck machen kann und damit Removal-resistenten Value bietet. Die Blitz-Kosten und Lebenspunkte machen ihn eher zu einem Grind- und Aggro-Baustein als zu einem frühen Premium-Threat. Gut mit Discard und Self-Mill, aber nicht so explosiv wie die besten schwarzen Zwei-Drops.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Thoughtseize",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.7,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6863,19 +7261,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein-Mana-Hand-Disruption, die jede Nichtland-Karte gezielt entfernen kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein-Mana-Hand-Disruption, die jede Nichtland-Karte gezielt entfernen kann. Der Lebenspunkteverlust ist im schnellen Cube spürbar, aber die Präzision ist gegen Bomben und Combo-Pieces enorm wertvoll. Früher Pick für Disruption-Aggro, Control und Combo; besonders gut, wenn du einen eigenen Gameplan schützen musst.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Toxic Deluge",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6887,19 +7293,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Drei-Mana-Boardwipe, dessen Stärke du über Lebenspunkte steuerst"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Drei-Mana-Boardwipe, dessen Stärke du über Lebenspunkte steuerst. Es beantwortet nahezu jedes Kreaturenboard unabhängig von Größe oder Schutz und ist dadurch eine der flexibelsten schwarzen Stabilisierungskarten. Der Lebenspunktepreis ist real, aber Control und Midrange erhalten damit einen sehr starken Reset; hoher früher Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Troll of Khazad-dûm",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6911,19 +7325,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein großer Körper, der sich früh als Swamp cyclen lässt und dadurch die Manabasis stabilisiert, ohne später komplett tot"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein großer Körper, der sich früh als Swamp cyclen lässt und dadurch die Manabasis stabilisiert, ohne später komplett tot zu sein. Die Reanimation-/Friedhofs-Synergien machen ihn zusätzlich attraktiv, doch als Kreatur ist er ein eher langsamer Finisher. Besonders gut in Reanimator und mehrfarbigen Schwarz-Decks.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Unearth",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6935,19 +7357,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein-Mana-Reanimation für kleine Kreaturen, die im Cube zahlreiche Utility- und Value-Ziele zurückholen kann und sich bei"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein-Mana-Reanimation für kleine Kreaturen, die im Cube zahlreiche Utility- und Value-Ziele zurückholen kann und sich bei Bedarf cyclen lässt. Der niedrige Manawert macht sie effizient und reduziert das Risiko eines toten Draws. Sie ist kein Ersatz für große Reanimation, aber in Kreaturen- und ETB-lastigen Schwarz-Decks ein guter Value-Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Unmarked Grave",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.9,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6959,19 +7389,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Zwei-Mana-Tutor, der eine Nichtlegendäre Karte in den Friedhof legt und so Reanimation vorbereitet"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Zwei-Mana-Tutor, der eine Nichtlegendäre Karte in den Friedhof legt und so Reanimation vorbereitet. Die Einschränkung auf Nichtlegendär lässt einige der besten Cube-Ziele aus, macht den Spell aber mit Archon und anderen nichtlegendären Bomben weiterhin nützlich. Nur nehmen, wenn genügend Reanimation-Enabler und passende Ziele vorhanden sind.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Unstoppable Slasher",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -6983,19 +7421,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein aggressiver Threat, der durch seine Kampf- und Wiederkehrmechanik schwer zu handeln sein kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein aggressiver Threat, der durch seine Kampf- und Wiederkehrmechanik schwer zu handeln sein kann. Er braucht Angriffe und Zeit, bevor sein voller Wert entsteht, und ist gegen Exile- oder Bounce-Effekte weniger beeindruckend. In Schwarz-Aggro/Midrange spielbar, aber nicht auf dem Niveau der Premium-Value-Kreaturen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Vampiric Tutor",
       "section": "Black",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -7007,11 +7453,19 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein-Mana-Instant, der jede Karte oben auf die Bibliothek legt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein-Mana-Instant, der jede Karte oben auf die Bibliothek legt. Er findet die passende Bombe, das Combo-Piece oder die fehlende Antwort, ersetzt sich aber nicht selbst und kostet damit einen Draw-Step. Sehr hoher Pick in Combo-Control und auch in anderen Decks mit klaren Schlüssel-Karten; leicht unter Demonic Tutor, weil die Karte nicht direkt auf die Hand geht.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "SIMON-DEC26",
+        "UNTAPPED-DEC26",
+        "REDDIT-POWERED-FEB26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Abrade",
