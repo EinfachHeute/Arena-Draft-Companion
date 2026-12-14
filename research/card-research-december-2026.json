@@ -555,10 +555,10 @@
     "importedExistingNotes": 65,
     "importedArchetypeLinks": 81,
     "importedComboLinks": 42,
-    "independentNumericRatings": 253,
+    "independentNumericRatings": 311,
     "fullOracleVerification": 0,
-    "deepDraftAnalyses": 253,
-    "oracleReviewNeeded": 71,
+    "deepDraftAnalyses": 311,
+    "oracleReviewNeeded": 79,
     "whiteSection": {
       "total": 64,
       "independentRatings": 48,
@@ -590,6 +590,12 @@
       "independentRatings": 45,
       "analyses": 65,
       "oracleReviewNeeded": 20
+    },
+    "artifactSection": {
+      "total": 66,
+      "independentRatings": 58,
+      "analyses": 66,
+      "oracleReviewNeeded": 8
     }
   },
   "cards": [
@@ -11541,10 +11547,10 @@
     {
       "name": "Agatha's Soul Cauldron",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -11566,7 +11572,9 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Ein starker Buildaround, der Kreaturenfähigkeiten über Marken verteilt und zugleich Friedhöfe kontrollieren kann"
+      ],
       "synergies": [
         {
           "name": "Agatha's Soul Cauldron + Ability-Kreaturen",
@@ -11580,9 +11588,11 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Ein starker Buildaround, der Kreaturenfähigkeiten über Marken verteilt und zugleich Friedhöfe kontrollieren kann. Wizards nennt Walking Ballista, Vivi Ornitier und Grist als mögliche Partner. Ohne passende Kreaturen bleibt der Effekt zu langsam; die Synergie ist kein garantierter Combo-Kill.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "existingRole": "Ability-Counter / Buildaround",
       "existingTags": [
@@ -11596,10 +11606,10 @@
     {
       "name": "Batterskull",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -11611,19 +11621,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Stabilisierender Equipment-Finisher mit eigenständigem Körper und Lifegain"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Stabilisierender Equipment-Finisher mit eigenständigem Körper und Lifegain. Kann in fairen Spielen schwer zu überrennen sein, ist aber teuer und langsam gegenüber den explosiven Starts des Cubes.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Black Lotus",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 10,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -11645,19 +11661,25 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Der ultimative Tempo-Pick: kostenloses Mana in beliebigen Farben ermöglicht Züge, die sonst mehrere Runden später kämen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Der ultimative Tempo-Pick: kostenloses Mana in beliebigen Farben ermöglicht Züge, die sonst mehrere Runden später kämen. Funktioniert in praktisch jedem Deck und macht nahezu jeden starken Payoff gefährlicher.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Blightsteel Colossus",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -11669,34 +11691,46 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein extrem starker Cheat-/Tinker-Payoff, der Spiele mit einem Treffer beenden kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein extrem starker Cheat-/Tinker-Payoff, der Spiele mit einem Treffer beenden kann. Als fairer Zwölf-Mana-Zauber praktisch unspielbar; braucht Tinker, Sneak-Effekte oder andere Abkürzungen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Candelabra of Tawnos",
       "section": "Colorless / Artifacts",
-      "researchStatus": "pending",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Enttappt Länder und kann dadurch mit besonders starken Mana-Ländern wie Tolarian Academy oder Gaea's Cradle explosive Züge erzeugen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Enttappt Länder und kann dadurch mit besonders starken Mana-Ländern wie Tolarian Academy oder Gaea's Cradle explosive Züge erzeugen. Ohne solche Ziele ist der Effekt zu klein; klarer Synergie-Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Chromatic Star",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -11718,19 +11752,25 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Billiger Artefakt-Cantrip, der Farben fixiert, sich ersetzt und Artefakt-/Graveyard-Synergien unterstützt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Billiger Artefakt-Cantrip, der Farben fixiert, sich ersetzt und Artefakt-/Graveyard-Synergien unterstützt. Gute niedrige Kurve für Artifact-Decks, aber allein nur ein kleiner Effekt.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Chrome Mox",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.3,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -11742,19 +11782,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kostenlose Beschleunigung und Fixing, erkauft durch eine Karte aus der Hand"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kostenlose Beschleunigung und Fixing, erkauft durch eine Karte aus der Hand. Besonders gut mit hochwertigen Spells und in Combo-/Tempo-Decks; Kartennachteil ist der entscheidende Preis.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Coalition Relic",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -11766,19 +11812,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Drei-Mana-Ramp und Fixing, das in mehrfarbigen Decks hilft"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Drei-Mana-Ramp und Fixing, das in mehrfarbigen Decks hilft. Im Powered Cube ist der Startzug oft zu langsam und es konkurriert mit explosiverem Fast Mana.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Coveted Jewel",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -11790,19 +11842,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kann einen großen Kartenvorteil und Mana-Schub liefern, ist aber teuer und gibt dem Gegner beim Übernehmen ebenfalls Ressourcen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kann einen großen Kartenvorteil und Mana-Schub liefern, ist aber teuer und gibt dem Gegner beim Übernehmen ebenfalls Ressourcen. Eher ein langsamer Value-Payoff als ein früher Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Crucible of Worlds",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -11824,19 +11882,25 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Ermöglicht wiederholte Landdrops aus dem Friedhof und verstärkt Fetchlands, Strip Mine, Wasteland und Zuran Orb"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ermöglicht wiederholte Landdrops aus dem Friedhof und verstärkt Fetchlands, Strip Mine, Wasteland und Zuran Orb. Sehr stark in Land-Engines, aber ohne Land-Synergien ein langsamer Dreimana-Baustein.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Currency Converter",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -11848,19 +11912,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Verwertet abgeworfene Karten und kann daraus Treasure oder Kreaturen machen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Verwertet abgeworfene Karten und kann daraus Treasure oder Kreaturen machen. Unterstützt Looting und Graveyard-Pläne, braucht aber Zeit und wiederholte Abwürfe.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Deep Space 9",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -11872,19 +11942,23 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Für diese Karte muss der vollständige Oracle-Text geprüft werden, bevor ihre Rolle und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Dismember",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -11896,19 +11970,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Sehr flexible Kreatureninteraktion, die oft nur ein Mana kostet"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Sehr flexible Kreatureninteraktion, die oft nur ein Mana kostet. Lebenspunkte sind in schnellen Spielen ein realer Preis, aber die breite Zielauswahl macht die Karte in vielen Decks wertvoll.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Emrakul, the Aeons Torn",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -11920,22 +12000,27 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Einer der stärksten Cheat-/Reanimator-Payoffs und ein mächtiger Tinker-/Sneak-Angriff"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Einer der stärksten Cheat-/Reanimator-Payoffs und ein mächtiger Tinker-/Sneak-Angriff. Als fairer 15-Mana-Spell zu langsam; der Wert hängt stark von Enablern ab.",
       "sourceIds": [
-        "REDDIT-POWERED-FEB26"
+        "REDDIT-POWERED-FEB26",
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "historicalCubeEvidence": "Frühere Powered-Cube-Daten/Community-Diskussion liefern Kontext zu Archetypen und Konsistenz. Nicht als aktuelle Einzelkartenbewertung übernehmen."
     },
     {
       "name": "Engineered Explosives",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -11947,19 +12032,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Flexible Antwort auf mehrere günstige Permanents und besonders stark mit Mana-Fixing"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Flexible Antwort auf mehrere günstige Permanents und besonders stark mit Mana-Fixing. Kann ganze Boards aufräumen, ist aber nicht immer effizient und verlangt Planung beim X-Wert.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Expedition Map",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -11971,34 +12062,44 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Findet Utility- oder Power-Länder wie Strip Mine, Academy oder Cradle"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Findet Utility- oder Power-Länder wie Strip Mine, Academy oder Cradle. Ein guter Konsistenzbaustein für Land- und Artefaktstrategien, aber kostet Mana und ist ohne lohnendes Ziel schwach.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Ginger, Queen of Sweets",
       "section": "Colorless / Artifacts",
-      "researchStatus": "pending",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Für diese Karte muss der vollständige Oracle-Text geprüft werden, bevor ihre Rolle und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Gitaxian Probe",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12010,19 +12111,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kostenlose Information und ein ersetzter Karten-Slot helfen Combo- und Spells-Decks, ihre Züge zu planen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kostenlose Information und ein ersetzter Karten-Slot helfen Combo- und Spells-Decks, ihre Züge zu planen. Der Effekt ist klein, aber die fehlenden Manakosten sind im schnellen Cube relevant.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Golos, Tireless Pilgrim",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12034,19 +12141,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Sucht beim Eintritt ein Land und kann später große Value-Züge erzeugen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Sucht beim Eintritt ein Land und kann später große Value-Züge erzeugen. Fünf Mana und die Aktivierung sind langsam; besser in Ramp und mehrfarbigen Decks mit starkem Mana.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Grim Monolith",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.3,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12069,19 +12182,25 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Starker einmaliger Mana-Boost, der große Spells mehrere Züge früher ermöglicht und mit Untap-Effekten weiter skaliert"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Starker einmaliger Mana-Boost, der große Spells mehrere Züge früher ermöglicht und mit Untap-Effekten weiter skaliert. Das Enttappen kostet viel Mana, daher ist die Karte vor allem als Beschleuniger relevant.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Grindstone",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12093,19 +12212,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein enger Combo-Baustein mit Painter's Servant, der allein wenig Board-Einfluss hat"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein enger Combo-Baustein mit Painter's Servant, der allein wenig Board-Einfluss hat. Nur dann hoch priorisieren, wenn die andere Hälfte realistisch verfügbar ist; sonst kein früher Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Haywire Mite",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12117,19 +12242,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Billiger Artefaktkörper, der gegnerische Artefakte oder Verzauberungen beantworten kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Billiger Artefaktkörper, der gegnerische Artefakte oder Verzauberungen beantworten kann. Nützlich für Artifact-Synergien und als flexible Interaktion, aber der Effekt ist situativ.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Kaldra Compleat",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.3,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12141,19 +12272,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Starker Equipment-Payoff, der eine einzelne Kreatur zur großen Bedrohung macht"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Starker Equipment-Payoff, der eine einzelne Kreatur zur großen Bedrohung macht. Stoneforge Mystic und Cheat-Effekte erhöhen den Wert; ohne Unterstützung ist die Ausrüstung sehr teuer.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Lavaspur Boots",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12165,19 +12302,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Günstige Ausrüstung, die einer wichtigen Kreatur Schutz vor gezielter Interaktion geben und Druck erhöhen kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Günstige Ausrüstung, die einer wichtigen Kreatur Schutz vor gezielter Interaktion geben und Druck erhöhen kann. Solide in Aggro und Artifact-Decks, aber kein eigenständiger Kartenvorteil.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Lightning Greaves",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12189,19 +12332,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Schützt Schlüssel-Kreaturen und ermöglicht sofortige Angriffe oder Aktivierungen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Schützt Schlüssel-Kreaturen und ermöglicht sofortige Angriffe oder Aktivierungen. Gut mit großen Kreaturen, ETB-Payoffs und Combo-Pieces; die Ausrüstung selbst erzeugt keinen Kartenvorteil.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Lion's Eye Diamond",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12223,7 +12372,9 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Zentraler Combo-Mana-Baustein für Underworld Breach und Brain Freeze"
+      ],
       "synergies": [
         {
           "name": "Underworld Breach + Brain Freeze + Lion's Eye Diamond",
@@ -12237,9 +12388,11 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Zentraler Combo-Mana-Baustein für Underworld Breach und Brain Freeze. Erzeugt explosiv Mana, verlangt aber das Abwerfen der Hand; ohne passenden Friedhofs-/Combo-Plan deutlich weniger attraktiv.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "existingRole": "Mana-/Discard-Enabler",
       "existingTags": [
@@ -12252,10 +12405,10 @@
     {
       "name": "Lotus Petal",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12267,19 +12420,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kostenlose Einmal-Beschleunigung und Fixing, besonders wertvoll für Combo, Tinker und frühe starke Plays"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kostenlose Einmal-Beschleunigung und Fixing, besonders wertvoll für Combo, Tinker und frühe starke Plays. Im fairen Deck nur ein temporärer Mana-Vorteil, aber die Geschwindigkeit ist im Powered Cube entscheidend.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Mana Crypt",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 9.6,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12302,7 +12461,9 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Extrem starkes Fast Mana, das mächtige Vier- bis Sechs-Mana-Karten deutlich früher ermöglicht"
+      ],
       "synergies": [
         {
           "name": "Minsc & Boo + Ancient Tomb / Mana Crypt",
@@ -12316,9 +12477,11 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Extrem starkes Fast Mana, das mächtige Vier- bis Sechs-Mana-Karten deutlich früher ermöglicht. Der Lebenspunkteverlust ist real, aber der Tempo-Vorteil ist enorm. Einer der höchsten Picks im Cube.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "existingRole": "Fast Mana",
       "existingTags": [
@@ -12331,10 +12494,10 @@
     {
       "name": "Mana Vault",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.3,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12357,7 +12520,9 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Sehr schneller Mana-Schub für große Spells, der im Enttappen allerdings teuer ist"
+      ],
       "synergies": [
         {
           "name": "Upheaval + Mana Vault",
@@ -12371,16 +12536,20 @@
         }
       ],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Sehr schneller Mana-Schub für große Spells, der im Enttappen allerdings teuer ist. Besonders gut für einzelne explosive Züge und Artefakt-/Combo-Decks.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Manifold Key",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12392,19 +12561,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kann starke Artefakte oder Mana-Steine enttappen und damit zusätzliche Ressourcen erzeugen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kann starke Artefakte oder Mana-Steine enttappen und damit zusätzliche Ressourcen erzeugen. Braucht passende Ziele; allein ist es ein niedriger Impact-Slot.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Memnarch, the Warden",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12416,19 +12591,23 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Für diese Karte muss der vollständige Oracle-Text geprüft werden, bevor ihre Rolle und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Memory Jar",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12440,19 +12619,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Temporärer Draw-seven-Effekt, der Combo-Züge ermöglicht und schwache Hände neu aufstellt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Temporärer Draw-seven-Effekt, der Combo-Züge ermöglicht und schwache Hände neu aufstellt. Kann auch dem Gegner helfen; stark mit Breach und anderen Synergien, aber als Fünf-Mana-Artefakt langsam.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Mishra's Bauble",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12474,19 +12659,25 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Kostenloser Artefakt-Cantrip, der Delirium, Artifact-Count und Graveyard-Synergien unterstützt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kostenloser Artefakt-Cantrip, der Delirium, Artifact-Count und Graveyard-Synergien unterstützt. Ersetzt sich selbst, beeinflusst das Board aber kaum.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Mox Diamond",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12498,19 +12689,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kostenlose Beschleunigung und Fixing, wenn ein Land aus der Hand abgeworfen wird"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kostenlose Beschleunigung und Fixing, wenn ein Land aus der Hand abgeworfen wird. Besonders stark in Land-Engines und mehrfarbigen Decks; der Landverlust ist ein spürbarer Deckbaupreis.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Mox Emerald",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 9.2,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12533,19 +12730,25 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Kostenloses grünes Mana ohne Tempoverlust ermöglicht explosive Ramp-Starts und starke frühe Bedrohungen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kostenloses grünes Mana ohne Tempoverlust ermöglicht explosive Ramp-Starts und starke frühe Bedrohungen. Einer der besten Picks und besonders wertvoll in grünen Decks.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Mox Jet",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 9.2,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12557,19 +12760,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kostenloses schwarzes Mana beschleunigt Tutoren, Reanimation und Interaktion"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kostenloses schwarzes Mana beschleunigt Tutoren, Reanimation und Interaktion. Sehr hoher Pick in fast jedem schwarzen Deck.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Mox Opal",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12581,19 +12790,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kann kostenloses Mana liefern, sobald genügend Artefakte im Spiel sind"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kann kostenloses Mana liefern, sobald genügend Artefakte im Spiel sind. In Artifact-Decks stark, außerhalb davon wegen Metalcraft weniger verlässlich.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Mox Pearl",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 9,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12605,7 +12820,9 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kostenloses weißes Mana beschleunigt Aggro, Removal und Planeswalker"
+      ],
       "synergies": [
         {
           "name": "Balance + Mox Pearl",
@@ -12619,16 +12836,20 @@
         }
       ],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kostenloses weißes Mana beschleunigt Aggro, Removal und Planeswalker. Hoher universeller Tempo-Pick, besonders stark in weißen Kurven-Decks.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Mox Ruby",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 9.2,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12651,19 +12872,25 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Kostenloses rotes Mana beschleunigt Aggro, Removal und Combo-Spells"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kostenloses rotes Mana beschleunigt Aggro, Removal und Combo-Spells. Sehr hoher Pick, weil es praktisch ohne Tempoverlust einen Zug vorausbringt.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Mox Sapphire",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 9.4,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12685,19 +12912,25 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Kostenloses blaues Mana beschleunigt Countermagic, Cantrips und mächtige blaue Spells"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kostenloses blaues Mana beschleunigt Countermagic, Cantrips und mächtige blaue Spells. Einer der besten Moxen im Cube, da es frühe Interaktion und Tempo ermöglicht.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Nettlecyst",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.6,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12719,12 +12952,16 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Wizards nennt Nettlecyst ausdrücklich als Beispiel für Artifact-Aggro"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Wizards nennt Nettlecyst ausdrücklich als Beispiel für Artifact-Aggro. Wird mit der Artefaktzahl schnell zu einem großen Threat; besonders gut mit billigen Artefakten und Token-Erzeugern.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "existingRole": "Artifact-Aggro-Payoff",
       "existingTags": [
@@ -12737,40 +12974,50 @@
     {
       "name": "Nexus of Becoming",
       "section": "Colorless / Artifacts",
-      "researchStatus": "pending",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Für diese Karte muss der vollständige Oracle-Text geprüft werden, bevor ihre Rolle und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Painter's Servant",
       "section": "Colorless / Artifacts",
-      "researchStatus": "pending",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ermöglicht zusammen mit Grindstone einen engen Combo-Kill und kann weitere Farb-Synergien erzeugen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ermöglicht zusammen mit Grindstone einen engen Combo-Kill und kann weitere Farb-Synergien erzeugen. Allein nur ein kleiner Körper; nur dann früh nehmen, wenn Combo-Zugriff realistisch ist.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Pentad Prism",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12782,19 +13029,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Zwei-Mana-Artefakt-Ramp, das mehrere Mana-Farben für explosive Folgezüge bereitstellt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Zwei-Mana-Artefakt-Ramp, das mehrere Mana-Farben für explosive Folgezüge bereitstellt. Besonders gut in Combo und mehrfarbigen Decks; Einmal-Nutzung begrenzt den langfristigen Wert.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Portal to Phyrexia",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12806,19 +13059,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein gewaltiger Reanimator-/Tinker-Payoff, der beim Eintritt Kreaturen entfernt und danach gegnerische Kreaturen übernehmen kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein gewaltiger Reanimator-/Tinker-Payoff, der beim Eintritt Kreaturen entfernt und danach gegnerische Kreaturen übernehmen kann. Fair zu wirken ist extrem teuer; als Cheat-Ziel stark, aber nicht universell.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Reckoner Bankbuster",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12830,19 +13089,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Wiederholbarer Kartenvorteil und später ein Kreaturenkörper"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Wiederholbarer Kartenvorteil und später ein Kreaturenkörper. Gute Value-Karte für Midrange, aber benötigt Mana über mehrere Züge und konkurriert mit effizienteren Engines.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Relic of Sauron",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.9,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12854,19 +13119,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Artefakt-Mana und Kartenfilterung können mehrfarbige oder langsame Decks unterstützen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Artefakt-Mana und Kartenfilterung können mehrfarbige oder langsame Decks unterstützen. Für drei Mana ist der Impact im Powered Cube eher moderat.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Retrofitter Foundry",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12878,19 +13149,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Wiederholbare Token-Engine, die aus kleinen Artefaktkörpern größere Threats machen kann"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Wiederholbare Token-Engine, die aus kleinen Artefaktkörpern größere Threats machen kann. Passt in Artifact- und Control-Decks, benötigt aber mehrere Aktivierungen und Zeit.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Skullclamp",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12902,19 +13179,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Sehr starke Karten-Engine mit Token-Erzeugern und kleinen Kreaturen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Sehr starke Karten-Engine mit Token-Erzeugern und kleinen Kreaturen. Kann aus entbehrlichen Bodies echten Kartenvorteil machen; ohne passende Futterquellen ist sie deutlich schwächer.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Smuggler's Copter",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12926,19 +13209,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Effizienter fliegender Threat, der Hände filtert und Kreaturen mit Stärke zwei oder mehr als Crew nutzt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Effizienter fliegender Threat, der Hände filtert und Kreaturen mit Stärke zwei oder mehr als Crew nutzt. Stark in Aggro und Midrange, aber braucht Kreaturen zum Aktivieren.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Sol Ring",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 9.9,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -12970,7 +13259,9 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Ein-Mana-Artefakt, das zwei farblose Mana erzeugt und damit praktisch jeden starken Plan beschleunigt"
+      ],
       "synergies": [
         {
           "name": "Urza's Saga + Sol Ring",
@@ -12984,9 +13275,11 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Ein-Mana-Artefakt, das zwei farblose Mana erzeugt und damit praktisch jeden starken Plan beschleunigt. Wizards hebt es als eigenständig mächtige Karte hervor. Einer der besten Picks im Cube.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "existingRole": "Fast Mana",
       "existingTags": [
@@ -12999,10 +13292,10 @@
     {
       "name": "Soul-Guide Lantern",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -13014,19 +13307,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Günstige Friedhofsinteraktion, die sich bei Bedarf ersetzt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Günstige Friedhofsinteraktion, die sich bei Bedarf ersetzt. Flexibel gegen Reanimator und Breach, aber der Effekt ist situativ und kein großer Main-Deck-Payoff.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Talisman of Conviction",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -13038,19 +13337,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Zwei-Mana-Fixing und Ramp für Rot-Weiß"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Zwei-Mana-Fixing und Ramp für Rot-Weiß. Verlässlicher Baustein in mehrfarbigen Decks, aber langsamer als die besten Fast-Mana-Karten.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Talisman of Creativity",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -13062,19 +13367,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Zwei-Mana-Fixing und Ramp für Blau-Rot"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Zwei-Mana-Fixing und Ramp für Blau-Rot. Hilft Artefakt-, Spells- und Tempo-Decks, bleibt aber ein fairer Ramp-Stein.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Talisman of Dominance",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.3,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -13086,19 +13397,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Zwei-Mana-Fixing und Ramp für Blau-Schwarz"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Zwei-Mana-Fixing und Ramp für Blau-Schwarz. Unterstützt Control, Reanimator und Artefakt-Decks; guter stabiler Pick, aber kein Power-Outlier.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Talisman of Progress",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -13110,19 +13427,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Zwei-Mana-Fixing und Ramp für Weiß-Blau"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Zwei-Mana-Fixing und Ramp für Weiß-Blau. Nützlich in Control und Tempo, aber im Cube mit vielen kostenlosen Manaquellen nur ein solides Mittelstück.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Tezzeret, Cruel Captain",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -13134,19 +13457,23 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Für diese Karte muss der vollständige Oracle-Text geprüft werden, bevor ihre Rolle und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "The Echoverse Fulcrum",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -13158,10 +13485,12 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Noch keine eigene Punktzahl: Für diese Karte muss der vollständige Oracle-Text geprüft werden, bevor ihre Rolle und Synergien im aktuellen Cube belastbar bewertet werden können.",
       "sourceIds": [
         "WIZ-DEC26"
       ],
@@ -13176,10 +13505,10 @@
     {
       "name": "The Mightstone and Weakstone",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -13191,19 +13520,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Zwei Modi liefern entweder Kartenvorteil oder Kreatureninteraktion und der Körper kann später Mana erzeugen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Zwei Modi liefern entweder Kartenvorteil oder Kreatureninteraktion und der Körper kann später Mana erzeugen. Sieben Mana ist teuer, daher besser in Ramp, Tinker oder Reanimator.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "The One Ring",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -13226,19 +13561,25 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Schützt beim Eintritt und erzeugt danach wiederholten Kartenvorteil"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Schützt beim Eintritt und erzeugt danach wiederholten Kartenvorteil. Der Lebenspunkteverlust wächst, aber die Kartenmenge kann Spiele dominieren. Sehr starker Value-Pick, wenn das Deck die Zeit zum Aktivieren hat.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Together as One",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -13250,19 +13591,23 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Für diese Karte muss der vollständige Oracle-Text geprüft werden, bevor ihre Rolle und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Ugin, Eye of the Storms",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -13274,19 +13619,23 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Für diese Karte muss der vollständige Oracle-Text geprüft werden, bevor ihre Rolle und Synergien im aktuellen Cube belastbar bewertet werden können.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Umezawa's Jitte",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -13298,19 +13647,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Wenn sie einmal Kampfschaden durchbringt, liefert sie wiederholbare Removal-, Pump- und Lifegain-Modi"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Wenn sie einmal Kampfschaden durchbringt, liefert sie wiederholbare Removal-, Pump- und Lifegain-Modi. Sehr stark mit billigen evasiven Kreaturen, aber braucht einen Träger und Combat-Schritte.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Urza's Bauble",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.9,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -13322,19 +13677,25 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kostenloser Artefakt-Cantrip mit kleinem Informationswert"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kostenloser Artefakt-Cantrip mit kleinem Informationswert. Unterstützt Artifact-Count und Graveyard-Mechaniken, ist aber selbst kein relevanter Board-Effekt.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Walking Ballista",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -13356,7 +13717,9 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Flexibler Artifact-Threat, der Mana in Marken und wiederholbaren Schaden umwandelt"
+      ],
       "synergies": [
         {
           "name": "Agatha's Soul Cauldron + Ability-Kreaturen",
@@ -13370,9 +13733,11 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Flexibler Artifact-Threat, der Mana in Marken und wiederholbaren Schaden umwandelt. Passt zu Agatha's Soul Cauldron und kann kleine Kreaturen kontrollieren; ohne Mana-Investition nur ein kleiner Body.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
       ],
       "existingRole": "Artifact-/Ability-Synergie",
       "existingTags": [
@@ -13385,10 +13750,10 @@
     {
       "name": "Zuran Orb",
       "section": "Colorless / Artifacts",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -13400,11 +13765,17 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Opfert Länder für Lebenspunkte und wird mit Crucible, Fetchlands oder Land-Recursion zu einer Engine"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Opfert Länder für Lebenspunkte und wird mit Crucible, Fetchlands oder Land-Recursion zu einer Engine. Allein kaum Kartenvorteil, aber starke Synergie mit Land- und Balance-Plänen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "DRAFTSIM-VINTAGE-FEB26"
+      ]
     },
     {
       "name": "Aang, Swift Savior",
