@@ -555,10 +555,10 @@
     "importedExistingNotes": 65,
     "importedArchetypeLinks": 81,
     "importedComboLinks": 42,
-    "independentNumericRatings": 208,
+    "independentNumericRatings": 253,
     "fullOracleVerification": 0,
-    "deepDraftAnalyses": 208,
-    "oracleReviewNeeded": 51,
+    "deepDraftAnalyses": 253,
+    "oracleReviewNeeded": 71,
     "whiteSection": {
       "total": 64,
       "independentRatings": 48,
@@ -584,6 +584,12 @@
       "independentRatings": 48,
       "analyses": 63,
       "oracleReviewNeeded": 15
+    },
+    "greenSection": {
+      "total": 65,
+      "independentRatings": 45,
+      "analyses": 65,
+      "oracleReviewNeeded": 20
     }
   },
   "cards": [
@@ -9447,10 +9453,10 @@
     {
       "name": "Badgermole Cub",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -9462,19 +9468,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Früher Landfall-Payoff, der mit zusätzlichen Landdrops schnell zu einem relevanten Angreifer wird"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Früher Landfall-Payoff, der mit zusätzlichen Landdrops schnell zu einem relevanten Angreifer wird. Besonders gut mit Fetchlands, Ramp und Land-Value; ohne wiederholte Landdrops bleibt er eine faire Zweier-Kreatur.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Baloth Prime",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -9486,34 +9499,42 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Bejeweled Warg",
       "section": "Green",
-      "researchStatus": "pending",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Birds of Paradise",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -9525,19 +9546,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein-Mana-Fixing und Ramp in einer Karte"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein-Mana-Fixing und Ramp in einer Karte. Ermöglicht frühe Drei- und Vier-Drops und öffnet mehrfarbige Decks. Im Powered Cube anfällig für billiges Removal, aber die Beschleunigung ist stark genug für einen hohen Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Bristly Bill, Spine Sower",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.6,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -9549,34 +9577,45 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Landfall und +1/+1-Marken können aus kleinen Kreaturen schnell große Bedrohungen machen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Landfall und +1/+1-Marken können aus kleinen Kreaturen schnell große Bedrohungen machen. Besonders gut mit Fetchlands und zusätzlichen Landdrops; ohne Board oder Land-Engine weniger beeindruckend.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Cankerbloom",
       "section": "Green",
-      "researchStatus": "pending",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Captain Kathryn Janeway",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -9588,10 +9627,12 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
       "sourceIds": [
         "WIZ-DEC26",
         "VICE-DEC26"
@@ -9609,10 +9650,10 @@
     {
       "name": "Captain Pike, Fullness of Time",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -9624,10 +9665,12 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
       "sourceIds": [
         "WIZ-DEC26",
         "VICE-DEC26"
@@ -9645,25 +9688,29 @@
     {
       "name": "Carnivorous Cultivator",
       "section": "Green",
-      "researchStatus": "pending",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Channel",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.2,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -9686,19 +9733,26 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Extrem explosiver Ramp-Enabler, der große Bedrohungen mehrere Züge früher ermöglicht"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Extrem explosiver Ramp-Enabler, der große Bedrohungen mehrere Züge früher ermöglicht. Die Lebenspunkte sind ein echter Preis und die Karte braucht ein passendes Ziel auf der Hand. Hohe Decke, aber nicht jedes grüne Deck kann sie sinnvoll nutzen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Courser of Kruphix",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 6.9,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -9710,19 +9764,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Liefert wiederholte Land- und Lebenspunkte-Value und verbessert Landdrops"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Liefert wiederholte Land- und Lebenspunkte-Value und verbessert Landdrops. Im Cube aber langsam und ohne unmittelbaren großen Einfluss aufs Board; eher ein Land-Value-Baustein als ein Premium-Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Crop Rotation",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -9744,7 +9805,9 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Instant-Speed-Land-Tutor, der Utility-Länder wie Strip Mine oder Wasteland finden kann"
+      ],
       "synergies": [
         {
           "name": "Crop Rotation / Sylvan Scrying + Strip Mine / Wasteland",
@@ -9758,10 +9821,13 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Instant-Speed-Land-Tutor, der Utility-Länder wie Strip Mine oder Wasteland finden kann. Wizards hebt diese Land-Engine ausdrücklich hervor. Der Landtausch kostet Tempo und die Karte ist nur so gut wie die verfügbaren Ziele.",
       "sourceIds": [
         "WIZ-DEC26",
-        "VICE-DEC26"
+        "VICE-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
       ],
       "existingRole": "Land-Tutor",
       "existingTags": [
@@ -9774,10 +9840,10 @@
     {
       "name": "Delighted Halfling",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -9789,19 +9855,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein-Mana-Ramp, der legendäre Zauber besonders zuverlässig macht und dabei schwerer zu countern ist"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein-Mana-Ramp, der legendäre Zauber besonders zuverlässig macht und dabei schwerer zu countern ist. Sehr gut mit legendären Payoffs und Mehrfarbigkeit; als Mana-Dork bleibt er removal-anfällig.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Elder Gargaroth",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -9813,19 +9886,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Großer stabilisierender Körper mit mehreren Value-Modi im Combat"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Großer stabilisierender Körper mit mehreren Value-Modi im Combat. Kann gegen faire Decks dominieren, ist aber für fünf Mana im Powered Cube anfällig für effiziente Antworten und konkurriert mit explosiveren Payoffs.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Elvish Mystic",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -9837,19 +9917,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein-Mana-Ramp ist eine der wichtigsten Rollen grüner Decks: beschleunigt Planeswalker, Ramp-Payoffs und große Kreaturen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein-Mana-Ramp ist eine der wichtigsten Rollen grüner Decks: beschleunigt Planeswalker, Ramp-Payoffs und große Kreaturen. Der Körper ist fragil, aber der Tempo-Gewinn rechtfertigt einen soliden Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Elvish Reclaimer",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.3,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -9871,34 +9958,45 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Wird mit zusätzlichen Ländern schnell zu einem guten Body und findet wichtige Utility-Länder"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Wird mit zusätzlichen Ländern schnell zu einem guten Body und findet wichtige Utility-Länder. Passt zu Strip Mine/Wasteland und Land-Engines; braucht Zeit und ein passendes Landpaket, daher kein universeller First Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Emeritus of Abundance",
       "section": "Green",
-      "researchStatus": "pending",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Endurance",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -9910,19 +10008,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Flash-Kreatur mit relevanter Interaktion gegen Friedhofsstrategien"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Flash-Kreatur mit relevanter Interaktion gegen Friedhofsstrategien. Kann zugleich blocken und gegnerische Reanimator-/Breach-Pläne stören; als Evoke-Option flexibel, aber Kartentausch und begrenzte Größe sind echte Kosten.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Esika's Chariot",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -9934,19 +10039,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Erzeugt sofort zusätzliche Board-Präsenz und kann später Tokens kopieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Erzeugt sofort zusätzliche Board-Präsenz und kann später Tokens kopieren. Stark in go-wide- und Midrange-Decks, besonders mit Token-Payoffs; vier Mana und Artefakt-Removal sind die Grenzen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Fastbond",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.1,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -9958,19 +10070,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kann mit Fetchlands, Land-Value und Kartenziehen enorme Mana-Vorteile erzeugen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kann mit Fetchlands, Land-Value und Kartenziehen enorme Mana-Vorteile erzeugen. Das Lebenspunkte-Risiko ist relevant, aber der Explosionsfaktor ist hoch. Braucht eine passende Land- und Draw-Struktur statt einfach in jedes grüne Deck zu gehören.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Formidable Speaker",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -9982,34 +10101,42 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Garruk, Curse Breaker",
       "section": "Green",
-      "researchStatus": "pending",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Generous Ent",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10021,19 +10148,23 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Green Sun's Zenith",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.9,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10045,19 +10176,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Flexibler Tutor für grüne Kreaturen, der frühe Mana-Dorks oder später einen passenden Threat findet"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Flexibler Tutor für grüne Kreaturen, der frühe Mana-Dorks oder später einen passenden Threat findet. Die Toolbox wird durch die Qualität und Dichte grüner Kreaturen begrenzt; dennoch erhöht er Konsistenz und Deckbau-Flexibilität.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Hexdrinker",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10069,19 +10207,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Günstiger Threat, der überschüssiges Mana in einen schwer zu beantwortenden Finisher umwandelt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Günstiger Threat, der überschüssiges Mana in einen schwer zu beantwortenden Finisher umwandelt. Gut in Aggro und Tempo, weil er früh Druck macht und später skaliert; benötigt jedoch mehrere Mana-Investitionen.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Icetill Explorer",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10093,7 +10238,9 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [
         {
           "name": "Strip Mine + Icetill Explorer",
@@ -10107,16 +10254,18 @@
         }
       ],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Ignoble Hierarch",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10128,19 +10277,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein-Mana-Ramp und Fixing für Jund-Farben mit Exalted-Bonus"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein-Mana-Ramp und Fixing für Jund-Farben mit Exalted-Bonus. Sehr nützlich für mehrfarbige Aggro- und Midrange-Decks, aber anfällig für Removal und nicht in jeder Farbkombination optimal.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Jadzia Dax, Living Legacy",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10152,19 +10308,23 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Jet Collector",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10176,19 +10336,23 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Kogla, the Titan Ape",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10200,19 +10364,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Großer Körper mit eingebauter Interaktion gegen Artefakte/Verzauberungen und Kampfoptionen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Großer Körper mit eingebauter Interaktion gegen Artefakte/Verzauberungen und Kampfoptionen. Stark, wenn der Eintrittseffekt ein Ziel trifft; sechs Mana ist teuer und die Karte ist eher ein Ramp-Payoff als ein früher Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Leatherhead, Swamp Stalker",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10224,19 +10395,23 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Llanowar Elves",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10248,34 +10423,45 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Der klassische Ein-Mana-Ramp-Drop"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Der klassische Ein-Mana-Ramp-Drop. Ermöglicht schnellere Planeswalker und große Bedrohungen, ist aber fragil und im Powered Cube oft ein schlechter später Draw. Hohe Priorität in grünen Ramp-Decks.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Malevolent Rumble",
       "section": "Green",
-      "researchStatus": "pending",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Mole Man, Moloid Master",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10287,19 +10473,23 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Natural Order",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.1,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10322,7 +10512,9 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Opfert eine grüne Kreatur, um eine große grüne Kreatur direkt aus der Bibliothek zu holen"
+      ],
       "synergies": [
         {
           "name": "Natural Order + Worldspine Wurm",
@@ -10336,10 +10528,12 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Opfert eine grüne Kreatur, um eine große grüne Kreatur direkt aus der Bibliothek zu holen. Wizards nennt sie als Cheaty-Enabler. Stark mit billigen grünen Bodies und erstklassigen Zielen; ohne Futter oder Ziel im Deck deutlich riskanter.",
       "sourceIds": [
         "WIZ-DEC26",
-        "REDDIT-POWERED-FEB26"
+        "REDDIT-POWERED-FEB26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
       ],
       "existingRole": "Green Cheaty-Enabler",
       "existingTags": [
@@ -10353,10 +10547,10 @@
     {
       "name": "Nature's Lore",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10368,19 +10562,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Zwei-Mana-Ramp, der zugleich Farben fixiert und das Land direkt ins Spiel bringt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Zwei-Mana-Ramp, der zugleich Farben fixiert und das Land direkt ins Spiel bringt. Verlässlicher als ein Kreaturen-Mana-Dork gegen Removal, aber im sehr schnellen Powered Cube muss das Deck genug starke Drei- bis Fünf-Mana-Payoffs haben.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Nissa, Who Shakes the World",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10392,19 +10593,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kann grünes Mana vervielfachen und große Land- oder Kreaturenbedrohungen ermöglichen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kann grünes Mana vervielfachen und große Land- oder Kreaturenbedrohungen ermöglichen. Stark in Ramp und Land-Value, aber fünf Mana und der Bedarf an ausreichend Wäldern machen sie weniger flexibel als generische Value-Karten.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Noble Hierarch",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10416,19 +10624,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Ein-Mana-Fixing für Bant-Farben plus Exalted, das frühe Angriffe verbessert"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein-Mana-Fixing für Bant-Farben plus Exalted, das frühe Angriffe verbessert. Besonders gut in mehrfarbigen Tempo- und Aggro-Decks; wie alle Mana-Dorks anfällig für Removal.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Oath of Druids",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10451,7 +10666,9 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Kann eine große Kreatur aus der Bibliothek ins Spiel bringen, wenn der Gegner mehr Kreaturen kontrolliert"
+      ],
       "synergies": [
         {
           "name": "Raph & Mikey, Troublemakers + Oath of Druids",
@@ -10465,9 +10682,12 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Kann eine große Kreatur aus der Bibliothek ins Spiel bringen, wenn der Gegner mehr Kreaturen kontrolliert. Mit Raph & Mikey laut Wizards ein gezielter neuer Payoff. Sehr stark, wenn das Deck die Bedingung kontrolliert; riskant ohne verlässliche Ziele und passende Board-Situation.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
       ],
       "existingRole": "Creature-Cheaty-Enabler",
       "existingTags": [
@@ -10480,10 +10700,10 @@
     {
       "name": "Once Upon a Time",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.6,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10495,19 +10715,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kostenlose oder günstige Auswahl nach Kreatur/Land erhöht die Konsistenz von Ramp- und Kreaturendecks"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kostenlose oder günstige Auswahl nach Kreatur/Land erhöht die Konsistenz von Ramp- und Kreaturendecks. Besonders gut, wenn die ersten Züge entscheidend sind; findet aber keine Nichtkreatur-Interaktion und ist später weniger stark.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Ouroboroid",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10519,19 +10746,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kann ein breites Board in eine große Bedrohung verwandeln und belohnt viele Kreaturen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kann ein breites Board in eine große Bedrohung verwandeln und belohnt viele Kreaturen. Besonders passend in go-wide und Token-Decks; ohne Board-Präsenz ist der Effekt deutlich schwächer.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Outland Liberator",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10543,19 +10777,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Frühe Kreatur mit späterer Möglichkeit, Artefakte oder Verzauberungen zu zerstören"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Frühe Kreatur mit späterer Möglichkeit, Artefakte oder Verzauberungen zu zerstören. Gute flexible Antwort, aber der Body ist klein und die Transformation kostet Zeit. Eher ein Meta- und Sideboard-ähnlicher Main-Deck-Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Pest Infestation",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10567,19 +10808,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Skalierbare Antwort auf Artefakte und Verzauberungen, die gleichzeitig Board-Präsenz erzeugt"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Skalierbare Antwort auf Artefakte und Verzauberungen, die gleichzeitig Board-Präsenz erzeugt. Sehr gut gegen mehrere Ziele und in Ramp-Decks; ohne passende Ziele ist sie teuer und ineffizient.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Primeval Titan",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10591,19 +10839,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Großer Ramp-Payoff, der beim Eintritt und Angriff Länder sucht und damit Utility-Land-Engines aufbaut"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Großer Ramp-Payoff, der beim Eintritt und Angriff Länder sucht und damit Utility-Land-Engines aufbaut. Mit Strip Mine, Wasteland oder starken Mana-Ländern besonders gefährlich. Sechs Mana und Removal-Anfälligkeit sind die Kosten.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Questing Beast",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10615,19 +10870,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Schneller, schwer zu blockender Druckmacher mit mehreren relevanten Combat-Fähigkeiten"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Schneller, schwer zu blockender Druckmacher mit mehreren relevanten Combat-Fähigkeiten. Gut in grüner Aggro und Midrange, aber vier Mana und die Konkurrenz durch effizientere Threats halten die Bewertung unter Premium-Niveau.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Rofellos, Llanowar Emissary",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.3,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10650,19 +10912,26 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Kann mit mehreren Wäldern sehr schnell große Mana-Mengen erzeugen und ist einer der explosivsten grünen Ramp-Drops"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Kann mit mehreren Wäldern sehr schnell große Mana-Mengen erzeugen und ist einer der explosivsten grünen Ramp-Drops. Besonders stark mit vielen Forests und großen Payoffs; stirbt allerdings an fast jedem Removal.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Scythecat Cub",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10674,19 +10943,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Landfall-Kreatur, die mit Fetchlands und zusätzlichen Landdrops schnell Druck aufbaut"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Landfall-Kreatur, die mit Fetchlands und zusätzlichen Landdrops schnell Druck aufbaut. Gute Kurvenkarte in Land-Value/Aggro, aber als einzelner Threat ohne Landfall-Unterstützung eher durchschnittlich.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Sentinel of the Nameless City",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10698,34 +10974,45 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Erzeugt Value und Board-Präsenz über Erkundung und passt damit in Midrange- und Land-Value-Decks"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Erzeugt Value und Board-Präsenz über Erkundung und passt damit in Midrange- und Land-Value-Decks. Solide, aber drei Mana und der langsamere Value-Plan konkurrieren mit explosiveren Cube-Karten.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Six",
       "section": "Green",
-      "researchStatus": "pending",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Sowing Mycospawn",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10737,19 +11024,23 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Springheart Nantuko",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10761,19 +11052,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Landfall kann zusätzliche Kreaturen erzeugen und so ein Board aufbauen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Landfall kann zusätzliche Kreaturen erzeugen und so ein Board aufbauen. Besonders stark mit Fetchlands, großen Kreaturen und Token-Payoffs; braucht allerdings ein Ziel oder genügend Landdrops, um wirklich überdurchschnittlich zu werden.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Surrak, Elusive Hunter",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10785,19 +11083,23 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Sylvan Caryatid",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.3,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10809,19 +11111,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Fixing und Ramp auf einem schwer zu entfernenden Body"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Fixing und Ramp auf einem schwer zu entfernenden Body. Gut für mehrfarbige Ramp- und Control-Decks, aber defensiv und langsam; im Powered Cube zählt der fehlende Angriffsdruck.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Sylvan Library",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 8.5,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10833,19 +11142,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Eine der besten langfristigen Kartenqualitäts-Engines: verbessert jeden Draw und kann mit Lebenspunkten echte Karten ziehen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Eine der besten langfristigen Kartenqualitäts-Engines: verbessert jeden Draw und kann mit Lebenspunkten echte Karten ziehen. Sehr stark in Midrange und Control, benötigt aber Zeit und Lebenspunkte. Premium-Value-Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Sylvan Safekeeper",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.1,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10857,19 +11173,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Schützt Schlüssel-Kreaturen vor Removal, indem Länder geopfert werden"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Schützt Schlüssel-Kreaturen vor Removal, indem Länder geopfert werden. Besonders gut mit Reanimator-Zielen, großen Threats und Land-Recursion; ohne passende Kreatur ist der Effekt zu situativ.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Sylvan Scrying",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.3,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [
         {
@@ -10882,7 +11205,9 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Findet ein beliebiges Land und erhöht so den Zugriff auf Strip Mine, Wasteland oder starke Utility-Länder"
+      ],
       "synergies": [
         {
           "name": "Crop Rotation / Sylvan Scrying + Strip Mine / Wasteland",
@@ -10896,10 +11221,13 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Findet ein beliebiges Land und erhöht so den Zugriff auf Strip Mine, Wasteland oder starke Utility-Länder. Wizards nennt es als Teil der Land-Engine. Ohne lohnendes Ziel nur ein langsamer Tutor.",
       "sourceIds": [
         "WIZ-DEC26",
-        "VICE-DEC26"
+        "VICE-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
       ],
       "existingRole": "Land-Tutor",
       "existingTags": [
@@ -10912,10 +11240,10 @@
     {
       "name": "Tear Asunder",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10927,19 +11255,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Flexible Antwort auf Artefakte und Verzauberungen, mit Kicker auch gegen andere permanente Karten"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Flexible Antwort auf Artefakte und Verzauberungen, mit Kicker auch gegen andere permanente Karten. Die Flexibilität ist gut, aber vier Mana für die breite Antwort ist im Powered Cube teuer.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Tireless Tracker",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.3,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10951,19 +11286,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Verwandelt Landdrops in Clues und wächst dabei zu einer Bedrohung"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Verwandelt Landdrops in Clues und wächst dabei zu einer Bedrohung. Gut mit Fetchlands und längeren Spielen, aber braucht mehrere Züge und Mana zum Aktivieren; eher Midrange-Value als Tempo-Pick.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Titan of Industry",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10975,19 +11317,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Großer Ramp-/Reanimator-Payoff mit mehreren Modi, der beim Eintritt sofort das Board beeinflusst"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Großer Ramp-/Reanimator-Payoff mit mehreren Modi, der beim Eintritt sofort das Board beeinflusst. Besonders gut, wenn er früh ins Spiel kommt; sieben Mana fair zu bezahlen ist im Powered Cube deutlich weniger attraktiv.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Titania, Protector of Argoth",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.6,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10999,34 +11348,45 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Verwandelt Länder im Friedhof und Landopfer in große Elementar-Kreaturen"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Verwandelt Länder im Friedhof und Landopfer in große Elementar-Kreaturen. Synergiert mit Fetchlands, Strip Mine, Wasteland und Land-Recursion; ohne diese Elemente bleibt sie ein teurer Threat.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Ursine Monstrosity",
       "section": "Green",
-      "researchStatus": "pending",
+      "researchStatus": "oracle-review-needed",
       "oracleVerified": false,
       "ownRating": null,
-      "confidence": null,
+      "confidence": "low",
       "externalRatings": [],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Kartentext vor Bewertung verifizieren"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "sourceIds": [
+        "WIZ-DEC26"
+      ]
     },
     {
       "name": "Utopia Sprawl",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -11049,19 +11409,26 @@
           ]
         }
       ],
-      "roles": [],
+      "roles": [
+        "Ein-Mana-Ramp, der zugleich die Farbe fixiert und besonders gut mit Forests und Land-Engines funktioniert"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Ein-Mana-Ramp, der zugleich die Farbe fixiert und besonders gut mit Forests und Land-Engines funktioniert. Enchantment-Removal ist seltener als Kreaturen-Removal; benötigt aber einen Forest und ist ein schwächerer später Draw.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Vaultborn Tyrant",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.8,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -11073,7 +11440,9 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Großer Threat, der durch Kreaturen- und Token-Interaktionen Kartenwert erzeugen kann"
+      ],
       "synergies": [
         {
           "name": "Flash + Vaultborn Tyrant",
@@ -11087,16 +11456,21 @@
         }
       ],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Großer Threat, der durch Kreaturen- und Token-Interaktionen Kartenwert erzeugen kann. Besonders attraktiv in Ramp und Reanimator; fair auf sieben Mana zu wirken ist langsam, aber als Cheat-Ziel stark.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Woodfall Primus",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -11108,19 +11482,26 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Große Kreatur mit direkter Antwort auf ein Nichtkreatur-Permanent und Persist als zusätzlichem Value"
+      ],
       "synergies": [],
       "combos": [],
-      "analysis": null,
-      "sourceIds": []
+      "analysis": "Große Kreatur mit direkter Antwort auf ein Nichtkreatur-Permanent und Persist als zusätzlichem Value. Gut als Natural-Order- oder Reanimator-Ziel; acht Mana fair zu bezahlen ist zu langsam.",
+      "sourceIds": [
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26",
+        "REDDIT-POWERED-FEB26"
+      ]
     },
     {
       "name": "Worldspine Wurm",
       "section": "Green",
-      "researchStatus": "existing-data-needs-review",
+      "researchStatus": "draft-analysis-provisional",
       "oracleVerified": false,
-      "ownRating": null,
-      "confidence": null,
+      "ownRating": 7.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -11132,7 +11513,9 @@
         }
       ],
       "archetypes": [],
-      "roles": [],
+      "roles": [
+        "Massiver Cheat-/Reanimator-Payoff, der beim Verlassen des Spielfelds weitere Körper hinterlässt"
+      ],
       "synergies": [
         {
           "name": "Natural Order + Worldspine Wurm",
@@ -11146,9 +11529,12 @@
         }
       ],
       "combos": [],
-      "analysis": null,
+      "analysis": "Massiver Cheat-/Reanimator-Payoff, der beim Verlassen des Spielfelds weitere Körper hinterlässt. Sehr gut mit Natural Order, Sneak-Effekten oder Reanimation; als normale Zehn-Mana-Karte kaum realistisch.",
       "sourceIds": [
-        "REDDIT-POWERED-FEB26"
+        "REDDIT-POWERED-FEB26",
+        "WIZ-DEC26",
+        "UNTAPPED-DEC26",
+        "SIMON-DEC26"
       ],
       "historicalCubeEvidence": "Frühere Powered-Cube-Daten/Community-Diskussion liefern Kontext zu Archetypen und Konsistenz. Nicht als aktuelle Einzelkartenbewertung übernehmen."
     },
