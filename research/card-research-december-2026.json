@@ -555,10 +555,10 @@
     "importedExistingNotes": 65,
     "importedArchetypeLinks": 81,
     "importedComboLinks": 42,
-    "independentNumericRatings": 499,
+    "independentNumericRatings": 508,
     "fullOracleVerification": 0,
-    "deepDraftAnalyses": 499,
-    "oracleReviewNeeded": 40,
+    "deepDraftAnalyses": 508,
+    "oracleReviewNeeded": 31,
     "whiteSection": {
       "total": 64,
       "independentRatings": 60,
@@ -587,9 +587,9 @@
     },
     "greenSection": {
       "total": 65,
-      "independentRatings": 56,
+      "independentRatings": 65,
       "analyses": 65,
-      "oracleReviewNeeded": 9
+      "oracleReviewNeeded": 0
     },
     "artifactSection": {
       "total": 66,
@@ -9551,10 +9551,10 @@
     {
       "name": "Baloth Prime",
       "section": "Green",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -9567,13 +9567,14 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Vier-Mana-10/10, kommt getappt mit sechs Betäubungsmarken ins Spiel"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "analysis": "Vier-Mana-10/10, kommt getappt mit sechs Betäubungsmarken ins Spiel. Immer wenn du ein Land opferst, erzeugst du einen getappten 4/4-Beast-Token und enttappst Baloth Prime; für vier Mana kannst du ein Land opfern, um zwei Leben zu erhalten. Das ist ein starker Land-Sacrifice-Payoff mit Fetchlands, Strip Mine/Wasteland und Land-Recursion, aber ohne Landopfer bleibt er mehrere Züge untätig.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -9759,20 +9760,21 @@
     {
       "name": "Carnivorous Cultivator",
       "section": "Green",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Zwei-Mana-2/3 mit Deathtouch, kommt vorbereitet ins Spiel"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "analysis": "Zwei-Mana-2/3 mit Deathtouch, kommt vorbereitet ins Spiel. Wenn sie einem Spieler Kampfschaden zufügt, kannst du ein Land aus deinem Friedhof auf die Hand zurückholen. Die vorbereitete Rückseite ist Enroot: Für ein grünes Mana suchst du ein Land aus der Bibliothek und legst es in den Friedhof. Sehr gute Land-Engine-Karte, die gleichzeitig Land-Futter vorbereitet; braucht aber Combat-Schaden für den Rückholmodus.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -10045,20 +10047,21 @@
     {
       "name": "Emeritus of Abundance",
       "section": "Green",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Drei-Mana-3/4 mit Vigilance, kommt vorbereitet ins Spiel"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "analysis": "Drei-Mana-3/4 mit Vigilance, kommt vorbereitet ins Spiel. Die vorbereitete Rückseite ist Regrowth für {1}{G}; bei acht oder mehr Ländern wird sie beim Angriff erneut vorbereitet. Das liefert früh einen starken Körper plus sofortigen Friedhof-Value und später wiederholte Regrowth-Effekte. Sehr gut in Ramp/Land-Value, ohne Friedhofsziel aber weniger explosiv.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -10397,10 +10400,10 @@
     {
       "name": "Jet Collector",
       "section": "Green",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.6,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10413,13 +10416,14 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Zwei-Mana-2/2"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "analysis": "Zwei-Mana-2/2. Wenn du zu Beginn deiner zweiten Hauptphase mindestens vier Karten im Friedhof hast, conjure einmalig einen Mox Jet auf die Hand. Für {X}{B} kann sie außerdem eine Kreatur mit Manawert X aus dem Friedhof mit Finality-Marke zurückbringen. Starker Graveyard-Value und Ramp, aber der Reanimationsmodus braucht schwarzes Mana und passende Ziele.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -10456,10 +10460,10 @@
     {
       "name": "Leatherhead, Swamp Stalker",
       "section": "Green",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10472,13 +10476,14 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Vier-Mana-5/4 mit Trample und einem Hexproof-Zähler"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "analysis": "Vier-Mana-5/4 mit Trample und einem Hexproof-Zähler. Wenn sie einem Spieler Kampfschaden zufügt, kannst du einen Zähler entfernen, um ein Artefakt oder eine Verzauberung dieses Spielers zu zerstören. Gute offensive Antwort auf gegnerische Noncreature-Permanents; braucht aber einen erfolgreichen Angriff und hat nur einen Schutz-Zähler.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -10535,10 +10540,10 @@
     {
       "name": "Mole Man, Moloid Master",
       "section": "Green",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.8,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10551,13 +10556,14 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Drei-Mana-1/1, der Länder aus dem Friedhof spielen lässt"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "analysis": "Drei-Mana-1/1, der Länder aus dem Friedhof spielen lässt. Jeder Landfall erzeugt zusätzlich einen 1/1-Moloid-Token, der beim Angriff millen kann. Mit Fetchlands, zusätzlichen Landdrops und Land-Recursion entsteht schnell ein breites Board und Friedhof-Futter. Der kleine Körper ist fragil, aber die Engine ist stark.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -11067,20 +11073,21 @@
     {
       "name": "Six",
       "section": "Green",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 8,
+      "confidence": "high",
       "externalRatings": [],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Drei-Mana-2/4 mit Reach"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "analysis": "Drei-Mana-2/4 mit Reach. Beim Angriff millt Six drei Karten und kann ein Land davon auf die Hand nehmen. Während deines Zuges haben Nichtland-Permanents im Friedhof Retrace, sodass du sie durch Abwerfen eines Landes erneut wirken kannst. Sehr starke Value-Engine für Land- und Graveyard-Decks, besonders mit Fetchlands und billigen Permanents.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -11146,10 +11153,10 @@
     {
       "name": "Surrak, Elusive Hunter",
       "section": "Green",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.5,
+      "confidence": "high",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -11162,13 +11169,14 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Drei-Mana-4/3, kann nicht neutralisiert werden und hat Trample"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "analysis": "Drei-Mana-4/3, kann nicht neutralisiert werden und hat Trample. Immer wenn eine eigene Kreatur oder ein eigener Kreaturenzauber zum Ziel eines gegnerischen Zaubers oder einer gegnerischen Fähigkeit wird, ziehst du eine Karte. Guter Druckmacher, der Removal des Gegners in Kartenvorteil umwandelt; der Effekt ist besonders stark in kreaturenreichen Decks.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -11442,20 +11450,21 @@
     {
       "name": "Ursine Monstrosity",
       "section": "Green",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.3,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "Drei-Mana-3/3 mit Trample"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "analysis": "Drei-Mana-3/3 mit Trample. Zu Beginn des eigenen Combats millt sie eine Karte und greift einen zufällig bestimmten Gegner an, falls möglich. Bis zum Zugende erhält sie Indestructible und +1/+1 für jeden Kartentyp im eigenen Friedhof. In einem 1-gegen-1-Draft ist die Zufallsauswahl bedeutungslos; die Karte wird mit Delirium und Selbstmill zu einem sehr großen, schwer zu entfernenden Angreifer.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
