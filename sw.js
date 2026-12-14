@@ -1,4 +1,4 @@
-const CACHE_NAME = "arena-cube-companion-alpha-02";
+const CACHE_NAME = "arena-cube-companion-alpha-03";
 const APP_SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon.svg"];
 
 self.addEventListener("install", event => {
