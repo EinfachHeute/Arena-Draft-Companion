@@ -556,7 +556,7 @@
     "importedArchetypeLinks": 81,
     "importedComboLinks": 42,
     "independentNumericRatings": 540,
-    "fullOracleVerification": 0,
+    "fullOracleVerification": 99,
     "deepDraftAnalyses": 540,
     "oracleReviewNeeded": 0,
     "whiteSection": {
@@ -611,9 +611,42 @@
     },
     "landsSection": {
       "total": 94,
-      "independentRatings": 93,
+      "independentRatings": 94,
       "analyses": 94,
-      "oracleReviewNeeded": 1
+      "oracleReviewNeeded": 0
+    },
+    "oracleVerifiedCards": 99,
+    "oracleUnverifiedCards": 441,
+    "ownRatingCoverage": {
+      "total": 540,
+      "present": 540,
+      "missing": 0,
+      "scale": "1–10"
+    },
+    "oracleTextCoverage": {
+      "total": 540,
+      "verified": 99,
+      "unverified": 441,
+      "fullyVerified": false,
+      "notes": "oracleVerified=true only where the card's exact text was explicitly checked during this research pass. Unverified ratings remain provisional."
+    },
+    "externalUntappedTierCoverage": {
+      "present": 491,
+      "missing": 49
+    },
+    "importedIndividualNoteCoverage": {
+      "present": 65,
+      "missing": 475
+    },
+    "methodology": {
+      "ownRatingScale": "1–10 independent draft-pick assessment; not a conversion of Untapped tiers",
+      "sourcePriority": [
+        "current December 2026 Arena Powered Cube list and Wizards design notes",
+        "current MTG Simon and Untapped data where available",
+        "older Arena/Vintage Cube comparisons for overlapping cards only",
+        "Reddit and community draft reports as supporting context"
+      ],
+      "caveat": "All 540 cards have provisional own ratings and individual analyses. Only the count in oracleTextCoverage.verified has exact Oracle text explicitly cross-checked in this research pass. Historical cube data is contextual, not a current individual grade."
     }
   },
   "cards": [
