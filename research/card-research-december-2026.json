@@ -555,10 +555,10 @@
     "importedExistingNotes": 65,
     "importedArchetypeLinks": 81,
     "importedComboLinks": 42,
-    "independentNumericRatings": 456,
+    "independentNumericRatings": 460,
     "fullOracleVerification": 0,
-    "deepDraftAnalyses": 456,
-    "oracleReviewNeeded": 83,
+    "deepDraftAnalyses": 460,
+    "oracleReviewNeeded": 79,
     "whiteSection": {
       "total": 64,
       "independentRatings": 48,
@@ -2997,10 +2997,10 @@
     {
       "name": "Chandra, Chill of Compliance",
       "section": "Blue",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.7,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3013,15 +3013,16 @@
       ],
       "archetypes": [],
       "roles": [
-        "Oracle-Text und Farbidentität verifizieren"
+        "Drei-Mana-Planeswalker mit drei Loyalität"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Die Karte steht im blauen Abschnitt der Datenbank. Vor einer eigenen Bewertung muss die genaue Oracle-Fassung und ihre Rolle im aktuellen Cube bestätigt werden; eine Farbsortierung allein reicht nicht für eine seriöse Analyse.",
+      "analysis": "Drei-Mana-Planeswalker mit drei Loyalität. Eine +1-Fähigkeit surveilt und kann eine Nichtkreatur-/Nichtlandkarte direkt auf die Hand nehmen; die andere erzeugt blaues Mana für Nichtkreaturzauber. −X tappt ein Artefakt oder eine Kreatur und legt X Betäubungsmarken darauf. Stark in Spells-/Control-Decks, weil sie Kartenqualität, Ramp und Interaktion kombiniert; sie schützt sich aber nicht unmittelbar vor mehreren Angreifern.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
-        "UNTAPPED-DEC26"
+        "UNTAPPED-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -3059,10 +3060,10 @@
     {
       "name": "Consult the Star Charts",
       "section": "Blue",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.3,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3075,15 +3076,16 @@
       ],
       "archetypes": [],
       "roles": [
-        "Oracle-Text und aktuelle Draftrolle prüfen"
+        "Zwei-Mana-Instant mit Kicker"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Die Karte ist als blauer Kartenauswahl-/Draw-Slot plausibel, aber ohne verifizierte Oracle-Fassung will ich weder Effizienz noch Vergleich zu Ponder/Preordain behaupten. Score bleibt offen.",
+      "analysis": "Zwei-Mana-Instant mit Kicker. Du siehst so viele Karten von oben an, wie du Länder kontrollierst, und nimmst eine auf die Hand; mit Kicker nimmst du zwei. Gute Kartenqualität für Control und Land-Value, aber ohne Kicker nur ein einzelner Treffer und die Stärke steigt erst mit vielen Ländern.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
-        "UNTAPPED-DEC26"
+        "UNTAPPED-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -3800,10 +3802,10 @@
     {
       "name": "Lieutenant Commander Data",
       "section": "Blue",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -3816,15 +3818,16 @@
       ],
       "archetypes": [],
       "roles": [
-        "Neue Karte; Oracle-Text prüfen"
+        "Drei-Mana-2/2-Artefaktkreatur"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Die Karte ist Teil des aktuellen Star-Trek-Pakets. Ohne bestätigte Oracle-Fassung kann ich Artefakt-, Value- oder Combo-Rolle nicht sauber bewerten; Score bleibt offen.",
+      "analysis": "Drei-Mana-2/2-Artefaktkreatur. Immer wenn irgendein Spieler einen Nichtkreaturzauber wirkt, erhält Data eine +1/+1-Marke. Für ein Mana kannst du drei Marken von Kreaturen, die du kontrollierst, entfernen, um eine Karte zu ziehen. In Spells- und Artefakt-Decks kann Data schnell wachsen und Marken in Karten umwandeln; er triggert allerdings auch durch gegnerische Zauber.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
-        "UNTAPPED-DEC26"
+        "UNTAPPED-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -4447,23 +4450,24 @@
     {
       "name": "Scotty, Miracle Worker",
       "section": "Blue",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [],
       "archetypes": [],
       "roles": [
-        "Neue Karte; Oracle-Text und Combo-Funktion prüfen"
+        "Drei-Mana-2/3-Artefaktkreatur"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Wizards hebt Scotty als möglichen blauen Engine-/Combo-Baustein hervor. Das ist ein relevantes Signal, aber für eine Picknote brauche ich die genaue Fähigkeit und ihre tatsächliche Abhängigkeit von anderen Spells.",
+      "analysis": "Drei-Mana-2/3-Artefaktkreatur. Während deiner Hauptphase erhalten alle Spontanzauber und Hexereien im Friedhof eine alternative Wirkweise: Du zahlst ihre normalen Manakosten und nimmst zusätzlich eine andere Kreatur auf deine Hand; danach wird der Zauber ins Exil geschickt. Das ermöglicht wiederholte Spells und ETB-Wiederverwendung, braucht aber Kreaturen als Rückgabe-Futter und ist auf die Hauptphase beschränkt.",
       "sourceIds": [
         "WIZ-DEC26",
         "VICE-DEC26",
         "SIMON-DEC26",
-        "UNTAPPED-DEC26"
+        "UNTAPPED-DEC26",
+        "CARD-ORACLE-DEC26"
       ],
       "existingRole": "Blauer Engine-/Combo-Baustein",
       "existingTags": [
