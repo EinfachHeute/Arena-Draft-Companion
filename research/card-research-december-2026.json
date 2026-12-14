@@ -555,10 +555,10 @@
     "importedExistingNotes": 65,
     "importedArchetypeLinks": 81,
     "importedComboLinks": 42,
-    "independentNumericRatings": 441,
+    "independentNumericRatings": 446,
     "fullOracleVerification": 0,
-    "deepDraftAnalyses": 441,
-    "oracleReviewNeeded": 98,
+    "deepDraftAnalyses": 446,
+    "oracleReviewNeeded": 93,
     "whiteSection": {
       "total": 64,
       "independentRatings": 48,
@@ -569,15 +569,15 @@
     "historicalCardContext": 19,
     "blueSection": {
       "total": 71,
-      "independentRatings": 60,
+      "independentRatings": 61,
       "analyses": 71,
-      "oracleReviewNeeded": 11
+      "oracleReviewNeeded": 10
     },
     "blackSection": {
       "total": 62,
-      "independentRatings": 52,
+      "independentRatings": 53,
       "analyses": 61,
-      "oracleReviewNeeded": 10
+      "oracleReviewNeeded": 8
     },
     "redSection": {
       "total": 63,
@@ -587,9 +587,9 @@
     },
     "greenSection": {
       "total": 65,
-      "independentRatings": 45,
+      "independentRatings": 48,
       "analyses": 65,
-      "oracleReviewNeeded": 20
+      "oracleReviewNeeded": 17
     },
     "artifactSection": {
       "total": 66,
@@ -604,6 +604,12 @@
       "oracleReviewNeeded": 18
     },
     "landSection": {
+      "total": 94,
+      "independentRatings": 93,
+      "analyses": 94,
+      "oracleReviewNeeded": 1
+    },
+    "landsSection": {
       "total": 94,
       "independentRatings": 93,
       "analyses": 94,
@@ -2845,10 +2851,10 @@
     {
       "name": "Bilbo, Thief in the Night",
       "section": "Blue",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.5,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -2861,15 +2867,16 @@
       ],
       "archetypes": [],
       "roles": [
-        "Neue/ungewöhnliche Karte; vollständigen Oracle-Text prüfen"
+        "2/2 für zwei Mana; Zauber, die nicht aus der Hand gewirkt werden, kosten ein generisches Mana weniger"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Die Karte ist in der aktuellen Liste enthalten, aber die konkrete Manakurve, Typzeile und Fähigkeit müssen vor einer belastbaren Draftbewertung verifiziert werden. Ich lasse den Score offen, statt aus dem Namen oder einem allgemeinen Tier abzuleiten.",
+      "analysis": "2/2 für zwei Mana; Zauber, die nicht aus der Hand gewirkt werden, kosten ein generisches Mana weniger. Beim Angriff kann Bilbo ein Artefakt, einen Spontanzauber oder eine Hexerei aus dem Friedhof wirken. Das passt zu Underworld Breach, Selbstmill und Spells-Decks, braucht aber einen sicheren Angriff und passende Friedhofskarten.",
       "sourceIds": [
         "WIZ-DEC26",
         "SIMON-DEC26",
-        "UNTAPPED-DEC26"
+        "UNTAPPED-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -5447,10 +5454,10 @@
     {
       "name": "Armus, Skin of Evil",
       "section": "Black",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -5474,16 +5481,17 @@
         }
       ],
       "roles": [
-        "Neue Karte; Oracle-Text verifizieren"
+        "6/6 für sieben Mana mit Menace; am Ende jedes eigenen Zuges wirft ein Gegner zwei Karten ab"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Die Karte gehört zum aktuellen Star-Trek-Paket. Ohne vollständigen Oracle-Text kann ich ihre konkrete Draftrolle, Kosten und Synergien nicht seriös bewerten.",
+      "analysis": "6/6 für sieben Mana mit Menace; am Ende jedes eigenen Zuges wirft ein Gegner zwei Karten ab. Zusätzlich kann Armus aus der Hand abgeworfen werden, um eine Kreatur bis zum Ende des Zuges -4/-4 zu geben. Das macht ihn zu einem ungewöhnlich selbstständigen Reanimator-Ziel: Er kann vor dem Reanimieren bereits Interaktion liefern. Als fairer Sieben-Drop ist er langsam, im Cheaty-Deck deutlich besser.",
       "sourceIds": [
         "WIZ-DEC26",
         "VICE-DEC26",
         "SIMON-DEC26",
-        "UNTAPPED-DEC26"
+        "UNTAPPED-DEC26",
+        "CARD-ORACLE-DEC26"
       ],
       "existingRole": "Reanimator-Payoff mit Selbst-Enabler",
       "existingTags": [
@@ -9630,10 +9638,10 @@
     {
       "name": "Captain Kathryn Janeway",
       "section": "Green",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.4,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -9646,14 +9654,15 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "4-Mana-Grün-Kreatur, die einen zusätzlichen Landdrop pro Zug erlaubt"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "analysis": "4-Mana-Grün-Kreatur, die einen zusätzlichen Landdrop pro Zug erlaubt. Wenn Janeway oder eine andere Kreatur ins Spiel kommt, erkundet diese Kreatur. Das verbindet Land-Value mit Kreaturen- und Token-Strategien; der Effekt kann viele Karten und Marken erzeugen, braucht aber ein Board und ist für vier Mana nicht sofort defensiv.",
       "sourceIds": [
         "WIZ-DEC26",
-        "VICE-DEC26"
+        "VICE-DEC26",
+        "CARD-ORACLE-DEC26"
       ],
       "existingRole": "Grüne Land-Value-Strategie",
       "existingTags": [
@@ -9668,10 +9677,10 @@
     {
       "name": "Captain Pike, Fullness of Time",
       "section": "Green",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.3,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -9684,14 +9693,15 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "3-Mana-Grün-Kreatur, deren Stärke und Widerstandskraft der Zahl unterschiedlicher Länder entsprechen"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "analysis": "3-Mana-Grün-Kreatur, deren Stärke und Widerstandskraft der Zahl unterschiedlicher Länder entsprechen. Du darfst jederzeit die oberste Bibliothekskarte ansehen und Länder von dort spielen. Das ist ein echter Land-Value-Engine-Piece, besonders mit Fetchlands und zusätzlichen Landdrops; die Größe skaliert aber erst mit einer breiten Landbasis.",
       "sourceIds": [
         "WIZ-DEC26",
-        "VICE-DEC26"
+        "VICE-DEC26",
+        "CARD-ORACLE-DEC26"
       ],
       "existingRole": "Grüne Land-Value-Strategie",
       "existingTags": [
@@ -10311,10 +10321,10 @@
     {
       "name": "Jadzia Dax, Living Legacy",
       "section": "Green",
-      "researchStatus": "oracle-review-needed",
-      "oracleVerified": false,
-      "ownRating": null,
-      "confidence": "low",
+      "researchStatus": "oracle-verified-provisional-rating",
+      "oracleVerified": true,
+      "ownRating": 7.2,
+      "confidence": "medium",
       "externalRatings": [
         {
           "provider": "Untapped.gg",
@@ -10327,13 +10337,14 @@
       ],
       "archetypes": [],
       "roles": [
-        "Kartentext vor Bewertung verifizieren"
+        "2-Mana-Grün-Kreatur, die zu Beginn der ersten Hauptphase eine +1/+1-Marke erhält und anschließend grünes Mana in Höhe ihrer Marken erzeugt"
       ],
       "synergies": [],
       "combos": [],
-      "analysis": "Noch keine eigene Punktzahl: Der vollständige Oracle-Text und die genaue Funktion im aktuellen Cube müssen geprüft werden. Der externe Tier allein reicht nicht, um eine zuverlässige Pick-Priorität abzuleiten.",
+      "analysis": "2-Mana-Grün-Kreatur, die zu Beginn der ersten Hauptphase eine +1/+1-Marke erhält und anschließend grünes Mana in Höhe ihrer Marken erzeugt. Aus der Hand abgeworfen kann sie für drei Mana zwei Marken auf eine Kreatur legen. Das ist ein Ramp-Payoff mit zusätzlicher Marken-Synergie, aber der Mana-Effekt wächst erst über mehrere Züge.",
       "sourceIds": [
-        "WIZ-DEC26"
+        "WIZ-DEC26",
+        "CARD-ORACLE-DEC26"
       ]
     },
     {
@@ -18608,6 +18619,17 @@
       "url": "https://draftsim.com/vintage_cube-pick-order.php",
       "use": "Vergleich von Power Nine, Fast Mana, Premium-Interaktion und klassischen Cube-Karten; nur für Schnittmengen-Karten verwenden.",
       "limit": "Vintage-Cube-Tier darf nicht 1:1 als Arena-Powered-Cube-Rating übernommen werden."
+    },
+    {
+      "id": "CARD-ORACLE-DEC26",
+      "title": "Einzelkarten-Oracle-Texte: Star Trek / The Hobbit",
+      "publisher": "Card database cross-check (Scryfall-derived references)",
+      "date": "14.12.2026",
+      "kind": "Kartentext-Verifikation",
+      "reliability": "Oracle-Text anhand mehrerer aktueller Kartendatenbanken gegengeprüft",
+      "url": "https://www.scryfall.com/",
+      "use": "Verifiziert konkrete Kartentexte für neuere Karten, bevor eigene Draft-Bewertungen vergeben werden.",
+      "limit": "Oracle-Text belegt die Regeln, nicht die Draft-Stärke. Die Punktzahl bleibt eine separate Cube-Einschätzung."
     }
   ],
   "historicalCubeFindings": [
